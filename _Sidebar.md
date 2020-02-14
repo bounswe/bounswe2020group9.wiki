@@ -1,6 +1,6 @@
 - [Home](https://github.com/bounswe/bounswe2020group9/wiki)
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
-- [Git Research](https://github.com/bounswe/bounswe2020group9/wiki/Git-Research) 
+- [Useful Links](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
 
 ### 352 Meeting Notes
