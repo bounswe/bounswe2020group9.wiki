@@ -7,6 +7,3 @@
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
 ### Group Members
 - [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/sadiuysal)
-
-### Templates
-- [Meeting Notes Template](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-Notes-Template)
