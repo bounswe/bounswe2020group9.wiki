@@ -6,7 +6,7 @@ Hello and welcome to our GitHub Wiki Page.
 
 ### Additional Reports and Researches
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
-- [Git Research](https://github.com/bounswe/bounswe2020group9/wiki/Git-Research)
+- [Useful Links](https://github.com/bounswe/bounswe2020group9/wiki/useful-links)
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
 
 ### Communication Plan and Meeting Notes
