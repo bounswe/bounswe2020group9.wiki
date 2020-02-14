@@ -2,7 +2,7 @@ welcome to my wiki page
 ***
 text example  
 **bold example**  
-****bolder example****  
+_italic example_
 ```
 #include <stdio.h>
 
