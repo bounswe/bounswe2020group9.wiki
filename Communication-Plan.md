@@ -1,1 +1,1 @@
-communication plan will be here
+![](/Users/muhsinetki/Desktop/business-communication-icon-vector-21023755.jpg) communication plan will be here
