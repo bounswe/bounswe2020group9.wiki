@@ -8,4 +8,4 @@
 ### Group Members
 - [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/sadiuysal)
 ### Communication Plan
-- /Users/muhsinetki/Desktop/business-communication-icon-vector-21023755.jpg[Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
+- [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
