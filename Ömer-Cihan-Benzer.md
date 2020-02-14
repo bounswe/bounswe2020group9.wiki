@@ -1,4 +1,4 @@
-welcome to my page
+welcome to my wiki page
 ***
 text example  
 **bold example**  
