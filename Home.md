@@ -9,7 +9,7 @@ Hello and welcome to our GitHub Wiki Page.
 - [Useful Links](https://github.com/bounswe/bounswe2020group9/wiki/useful-links)
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
 
-### Communication Plan and Meeting Notes
+### Communication Plan
 
 [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
 
