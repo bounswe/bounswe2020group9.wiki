@@ -11,4 +11,4 @@ int main(){
    return 0;
 }
 ```
-[Link example](https://www.youtube.com/watch?v=dQw4w9WgXcQ)
+[Link example](https://github.com/bounswe/bounswe2020group9/wiki)
