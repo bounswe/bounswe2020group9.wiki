@@ -7,5 +7,5 @@
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
 ### Group Members
 - [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/sadiuysal)
-### ![56560](https://user-images.githubusercontent.com/44210081/74559424-6c99ad00-4f75-11ea-9b88-dfe9c797ddbf.jpg)Communication Plan
+### <img width="45" alt="Ekran Resmi 2020-02-14 22 04 58" src="https://user-images.githubusercontent.com/44210081/74560012-b636c780-4f76-11ea-84da-35004abe30ba.png">Communication Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
