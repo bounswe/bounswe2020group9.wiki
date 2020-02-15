@@ -1,2 +1,11 @@
 Hello,
-Welcome to my Wiki page. I am 
+Welcome to my Wiki page
+### Education
+Junior degree in Bogazici University Computer Engineering
+### Interest
+Molecular Communication
+Artificial Intelligence
+Android Development 
+### Contact
+- [LınkedIn](https://www.linkedin.com/in/ibrahim-orhan-130289145/)
+- [GitHub](https://github.com/ibrahimorhan)
