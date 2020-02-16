@@ -1,10 +1,22 @@
-## [Scikit-Learn](https://github.com/scikit-learn/scikit-learn)
-It is a machine learning library for Python.
+## [CCXT](https://github.com/ccxt/ccxt)
+A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce with support for many bitcoin/ether/altcoin exchange markets and merchant APIs.
 ### What I like:
-- It is simple, you can build a model in a couple of lines.
-- It is also very efficient for data analysis, model selection, preprocessing, and dimensionality reduction.
-- Built on popular libraries such as NumPy, SciPy, and matplotlib. So it can be used with them and this feature gives us a great opportunity for data visualization, scientific computing such as matrix manipulation and so on.
-- It has very good documentation for beginners.
+- Support for many cryptocurrency exchanges.
+- Fully implemented public and private APIs.
+- Optional normalized data for cross-exchange analytics and arbitrage.
+### Added by:
+_Şadi Uysal_
+
+## [Freqtrade](https://github.com/freqtrade/freqtrade)
+Freqtrade is a free and open source crypto trading bot written in Python. It is designed to support all major exchanges and . It contains backtesting, plotting and money management tools as well as strategy optimization by machine learning.
+### What I like:
+- It is designed to support all major exchanges.
+- It can be controlled via Telegram.
+- It contains backtesting, plotting and money management tools.
+- It also contains strategy optimization by machine learning.
+### Added by:
+_Şadi Uysal_
+
 
 ## [Pingpog](https://github.com/tsoding/pinpog)
 It is a simple game written in assembly that fits in 512 bytes.
