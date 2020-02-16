@@ -7,7 +7,7 @@
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
 ### Group Members
 - [Muhsin ETKİ](https://github.com/bounswe/bounswe2020group9/wiki/Muhsin-ETKİ)
-- [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/sadiuysal)
+- [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/Şadi-Uysal)
 - [Ömer Cihan Benzer](https://github.com/bounswe/bounswe2020group9/wiki/%C3%96mer-Cihan-Benzer)
 - [Ahmet Bilal Uçan](https://github.com/bounswe/bounswe2020group9/wiki/abu)
 - [Beste Göger](https://github.com/bounswe/bounswe2020group9/wiki/Beste-Göger)
