@@ -1,11 +1,7 @@
-- [Home](https://github.com/bounswe/bounswe2020group9/wiki)
-- [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
-- [Useful Links](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
 
+<img width="36" alt="resim3" src="https://www.shareicon.net/data/32x32/2015/03/04/1806_home_128x128.png">[Home](https://github.com/bounswe/bounswe2020group9/wiki)
 
-### Meeting Notes
-- [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
-### Group Members
+### <img width="36" alt="resim0" src="https://www.shareicon.net/data/32x32/2015/05/19/40894_group_48x48.png">Group Members
 - [Muhsin ETKİ](https://github.com/bounswe/bounswe2020group9/wiki/Muhsin-ETKİ)
 - [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/Şadi-Uysal)
 - [Ömer Cihan Benzer](https://github.com/bounswe/bounswe2020group9/wiki/%C3%96mer-Cihan-Benzer)
@@ -13,5 +9,11 @@
 - [Beste Göger](https://github.com/bounswe/bounswe2020group9/wiki/Beste-Göger)
 - [Hasan Demirkiran](https://github.com/bounswe/bounswe2020group9/wiki/Hasan-Demirkiran)
 - [Halil İbrahim Orhan](https://github.com/bounswe/bounswe2020group9/wiki/Halil-İbrahim-Orhan)
+### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png">Meeting Notes
+- [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
+### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
+- [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
+- [Useful Info](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
+
 ### <img width="36" alt="Ekran Resmi 2020-02-14 22 04 58" src="https://user-images.githubusercontent.com/44210081/74560012-b636c780-4f76-11ea-84da-35004abe30ba.png">Communication Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
