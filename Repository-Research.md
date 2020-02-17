@@ -79,13 +79,6 @@ Awesome cheatsheets for popular programming languages, frameworks and developmen
 ### Added by:
 _Emine Alcan Ünsal_
 
-## [Awesome Cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
-Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. 
-### What I like:
-- It is useful when coding with programming languages that a person has just learned, because it offers everything you need to know in a concentrated manner, therefore relieving you of constant Google and StackOverflow searching.
-### Added by:
-_Emine Alcan Ünsal_
-
 ## [Free programming books](https://github.com/EbookFoundation/free-programming-books)
 A repository that collects all freely available programming books.
 ### What I like:
