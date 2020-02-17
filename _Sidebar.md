@@ -9,6 +9,7 @@
 - [Beste Göger](https://github.com/bounswe/bounswe2020group9/wiki/Beste-Göger)
 - [Hasan Demirkiran](https://github.com/bounswe/bounswe2020group9/wiki/Hasan-Demirkiran)
 - [Halil İbrahim Orhan](https://github.com/bounswe/bounswe2020group9/wiki/Halil-İbrahim-Orhan)
+- [Emine Alcan Unsal](https://github.com/bounswe/bounswe2020group9/wiki/Emine-Alcan-Unsal)
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png">Meeting Notes
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
