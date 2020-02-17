@@ -17,7 +17,6 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
 ### Added by:
 _Şadi Uysal_
 
-
 ## [Pingpog](https://github.com/tsoding/pinpog)
 It is a simple game written in assembly that fits in 512 bytes.
 ### What I like:
@@ -42,5 +41,14 @@ Billed as a “curated list of awesome Python frameworks, libraries, software an
 - Command line interface development. 
 - Data Analysis.
 - Third-party APIs.
+### Added by:
+_Hasan Demirkıran_
+
+## [Bootstrap](https://github.com/twbs/bootstrap)
+The Github account of Bootstrap, the well-known responsive web design framework. The repository provides mostly technical information, but also has additional links to other useful sites. If you’re looking for more detailed documentation about the framework, you should also visit getbootstrap.com.
+### What I like:
+- Sleek, intuitive, and powerful front-end framework for faster and easier web development.  
+- Bootstrap is the most popular framework for creating layouts.
+- Bootstrap is a great choice for making a responsive website.
 ### Added by:
 _Hasan Demirkıran_
