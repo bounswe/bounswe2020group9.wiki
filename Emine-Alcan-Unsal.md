@@ -8,8 +8,8 @@
 * Digital design
 
 ## Contact Information
-[GitHub](github.com/alcanunsal)
-[LinkedIn](linkedin.com/alcanunsal)
+* [GitHub](github.com/alcanunsal)
+* [LinkedIn](linkedin.com/alcanunsal)
 
 
 
