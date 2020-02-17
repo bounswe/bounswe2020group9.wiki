@@ -1,4 +1,11 @@
 ## A Brief Introduction to Git
 
+
+***
+Shortly, git helps storing the entire history of a software project in a repository, and making changes to that repository in a controlled manner, allowing coordination between crowded teams.
+
+> Git is the most commonly used version control system (VCS). Git tracks the changes you make to files, so you have a record of what has been done, and you can revert to specific versions should you ever need to. Git also makes collaboration easier, allowing changes by multiple people to all be merged into one source. 
+
+
 * [An introduction to Git: what it is, and how to use it - by Aditya Sridhar](https://www.freecodecamp.org/news/what-is-git-and-how-to-use-it-c341b049ae61/)
 * [How to Use Git Efficiently - by Aditya Sridhar](https://www.freecodecamp.org/news/how-to-use-git-efficiently-54320a236369/)
