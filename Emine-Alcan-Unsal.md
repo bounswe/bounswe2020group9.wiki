@@ -10,7 +10,7 @@
 ## Contact Information
 * [GitHub](github.com/alcanunsal)
 * [LinkedIn](linkedin.com/alcanunsal)
-* [E-mail] (alcanunsal@gmail.com)
+* [alcanunsal@gmail.com](E-mail)
 
 
 
