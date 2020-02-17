@@ -62,3 +62,34 @@ Node.js is an open source server-side Javascript environment. This performant to
 - Node.js uses non-blocking I/O system.
 ### Added by:
 _Halil İbrahim Orhan_
+
+## [🤓 Build your own (insert technology here)](https://github.com/danistefanovic/build-your-own-x)
+This is a repository that gathers up information about how to build any technology you want.
+### What I like:
+- It is very useful for learning with examples.
+- I am especially interested in "build your own bot" and "build your own game" parts.
+- It offers many examples from beginner level technologies to advanced technologies.
+### Added by:
+_Emine Alcan Ünsal_
+
+## [Awesome Cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
+Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. 
+### What I like:
+- It is useful when coding with programming languages that a person has just learned, because it offers everything you need to know in a concentrated manner, therefore relieving you of constant Google and StackOverflow searching.
+### Added by:
+_Emine Alcan Ünsal_
+
+## [Awesome Cheatsheets](https://github.com/LeCoupa/awesome-cheatsheets)
+Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. 
+### What I like:
+- It is useful when coding with programming languages that a person has just learned, because it offers everything you need to know in a concentrated manner, therefore relieving you of constant Google and StackOverflow searching.
+### Added by:
+_Emine Alcan Ünsal_
+
+## [Free programming books](https://github.com/EbookFoundation/free-programming-books)
+A repository that collects all freely available programming books.
+### What I like:
+- It has books written in many languages, including Turkish.
+- It also contains podcasts, interactive programming resources and problem sets.
+### Added by:
+_Emine Alcan Ünsal_
