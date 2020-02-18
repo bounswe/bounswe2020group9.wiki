@@ -1,5 +1,7 @@
-welcome to my wiki page
-***
+### Welcome to my wiki page
+# Ömer Cihan Benzer
+* Undergrad Student at Boğazici University, Computer Engineering
+----
 text example  
 **bold example**  
 _italic example_
