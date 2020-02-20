@@ -14,3 +14,4 @@ Group plans to communicate through face-to-face or online meetings at designated
 
 ### CMPE352 Meeting Notes	
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
+- [Meeting #2 - 20.02.2020](https://github.com/bounswe/bounswe2020group9/wiki)
