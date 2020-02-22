@@ -4,6 +4,9 @@ A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce wi
 - Support for many cryptocurrency exchanges.
 - Fully implemented public and private APIs.
 - Optional normalized data for cross-exchange analytics and arbitrage.
+### About Repository:
+- The Guide to install CCTX is pretty easy to follow.
+- _TODO_
 ### Added by:
 _Şadi Uysal_
 
@@ -14,6 +17,8 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
 - It can be controlled via Telegram.
 - It contains backtesting, plotting and money management tools.
 - It also contains strategy optimization by machine learning.
+### About Repository:
+- _TODO_
 ### Added by:
 _Şadi Uysal_
 
@@ -23,6 +28,8 @@ It is a simple game written in assembly that fits in 512 bytes.
 - Super small
 - Works without an OS
 - Fun
+### About Repository:
+- _TODO_
 
 ## [Vanilla JS](https://github.com/nefe/You-Dont-Need-jQuery)
 This is a well-known repository that focus on solving typical programming problems with the use of vanilla JavaScript. This repository’s rise has been closely tied with the rise of React.
@@ -30,6 +37,8 @@ This is a well-known repository that focus on solving typical programming proble
 - It designed for using the core of JS.
 - Faster than any JS framework. 
 - Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
+### About Repository:
+- _TODO_
 ### Added by:
 _Hasan Demirkıran_
 
@@ -41,6 +50,8 @@ Billed as a “curated list of awesome Python frameworks, libraries, software an
 - Command line interface development. 
 - Data Analysis.
 - Third-party APIs.
+### About Repository:
+- _TODO_
 ### Added by:
 _Hasan Demirkıran_
 
@@ -50,6 +61,8 @@ The Github account of Bootstrap, the well-known responsive web design framework.
 - Sleek, intuitive, and powerful front-end framework for faster and easier web development.  
 - Bootstrap is the most popular framework for creating layouts.
 - Bootstrap is a great choice for making a responsive website.
+### About Repository:
+- _TODO_
 ### Added by:
 _Hasan Demirkıran_
 
@@ -60,6 +73,8 @@ Node.js is an open source server-side Javascript environment. This performant to
 - It is very performant and scalable.
 - Since all of your product will be written in same language.
 - Node.js uses non-blocking I/O system.
+### About Repository:
+- _TODO_
 ### Added by:
 _Halil İbrahim Orhan_
 
@@ -69,6 +84,8 @@ This is a repository that gathers up information about how to build any technolo
 - It is very useful for learning with examples.
 - I am especially interested in "build your own bot" and "build your own game" parts.
 - It offers many examples from beginner level technologies to advanced technologies.
+### About Repository:
+- _TODO_
 ### Added by:
 _Emine Alcan Ünsal_
 
@@ -76,6 +93,8 @@ _Emine Alcan Ünsal_
 Awesome cheatsheets for popular programming languages, frameworks and development tools. They include everything you should know in one single file. 
 ### What I like:
 - It is useful when coding with programming languages that a person has just learned, because it offers everything you need to know in a concentrated manner, therefore relieving you of constant Google and StackOverflow searching.
+### About Repository:
+- _TODO_
 ### Added by:
 _Emine Alcan Ünsal_
 
@@ -84,5 +103,7 @@ A repository that collects all freely available programming books.
 ### What I like:
 - It has books written in many languages, including Turkish.
 - It also contains podcasts, interactive programming resources and problem sets.
+### About Repository:
+- _TODO_
 ### Added by:
 _Emine Alcan Ünsal_
