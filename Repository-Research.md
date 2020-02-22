@@ -2,11 +2,12 @@
 A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce with support for many bitcoin/ether/altcoin exchange markets and merchant APIs.
 ### What I like:
 - Support for many cryptocurrency exchanges.
-- Fully implemented public and private APIs.
+- Fully implemented public and private APIs that are easy to use.
 - Optional normalized data for cross-exchange analytics and arbitrage.
 ### About Repository:
-- The Guide to install CCTX is pretty easy to follow.
-- _TODO_
+- The Guide to use CCTX is pretty easy to follow.
+- Wiki page of the repository is an advanced guide of the library.
+- Listing all supported markets could've been done better.
 ### Added by:
 _Şadi Uysal_
 
@@ -29,7 +30,10 @@ It is a simple game written in assembly that fits in 512 bytes.
 - Works without an OS
 - Fun
 ### About Repository:
-- _TODO_
+- The game was written for entertainment hence the repository is rather petty.
+- There is even a guide to create a bootable usb, despite it might corrupt the device.
+- Pretty good example to show how flexible GitHub repositories can be.
+
 
 ## [Vanilla JS](https://github.com/nefe/You-Dont-Need-jQuery)
 This is a well-known repository that focus on solving typical programming problems with the use of vanilla JavaScript. This repository’s rise has been closely tied with the rise of React.
