@@ -82,6 +82,18 @@ Node.js is an open source server-side Javascript environment. This performant to
 ### Added by:
 _Halil İbrahim Orhan_
 
+## [Notepad++](https://github.com/notepad-plus-plus/notepad-plus-plus/)
+Notepad++ is a free (as in "free speech" and also as in "free beer") source code editor and Notepad replacement that supports several languages. Running in the MS Windows environment, its use is governed by GPL License.
+### What I like:
+- It provides Syntax Highlighting and Syntax Folding
+- GUI entirely customizable: minimalist, tab with close button, multi-line tab, vertical tab and vertical document list 
+- It supports Multi-Language environment
+- It provides Auto-completion: Word completion, Function completion and Function parameters hint
+### About Repository:
+- Based on the powerful editing component Scintilla, Notepad++ is written in C++ and uses pure Win32 API and STL which ensures a higher execution speed and smaller program size. By optimizing as many routines as possible without losing user friendliness, Notepad++ is trying to reduce the world carbon dioxide emissions. When using less CPU power, the PC can throttle down and reduce power consumption, resulting in a greener environment.
+### Added by:
+_Muhsin ETKI_
+
 ## [🤓 Build your own (insert technology here)](https://github.com/danistefanovic/build-your-own-x)
 This is a repository that gathers up information about how to build any technology you want.
 ### What I like:
