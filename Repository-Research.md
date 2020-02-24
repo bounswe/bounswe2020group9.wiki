@@ -12,7 +12,7 @@ A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce wi
 _Şadi Uysal_
 
 ## [DOSBox](https://github.com/dreamlayers/em-dosbox)
-DOSBox is an old PC Emulator that can be used to run old apps from all the way up to mid 90's, especially old video games.
+DOSBox is an old PC Emulator that can be used to run old programs from all the way up to mid 90's, especially old video games.
 ### What I like:
 - Even if it is hard, it is possible to run ancient programs with DOSBox. This way, these programs are compatible with current operating systems.
 - The emulator is "equivalent of a Pentium I PC" which is fast enough for anything for that age.
@@ -90,7 +90,9 @@ Node.js is an open source server-side Javascript environment. This performant to
 - Since all of your product will be written in same language.
 - Node.js uses non-blocking I/O system.
 ### About Repository:
-- _TODO_
+- The project is open-source and they list current contributing members. Very unique.
+- **Table of Contents**. Most repositories dont have one despite **Table of Contents** is so easy to create.
+- The [website](https://nodejs.org/en/) is used often, from downloads to releases.
 ### Added by:
 _Halil İbrahim Orhan_
 
@@ -103,7 +105,7 @@ Notepad++ is a free (as in "free speech" and also as in "free beer") source code
 - It provides Auto-completion: Word completion, Function completion and Function parameters hint
 - "Notepad++ is trying to reduce the world carbon dioxide emissions. When using less CPU power, the PC can throttle down and reduce power consumption, resulting in a greener environment."
 ### About Repository:
-- Since Notepad++ is bigger than just a repository, the GihHub wiki is not used much. Instead, they use the [webpage](https://notepad-plus-plus.org/) for documentation.
+- Since Notepad++ is bigger than just a repository, the GitHub wiki is not used much. Instead, they use the [webpage](https://notepad-plus-plus.org/) for documentation.
 ### Added by:
 _Muhsin ETKI_
 
@@ -114,7 +116,7 @@ This is a repository that gathers up information about how to build any technolo
 - I am especially interested in "build your own bot" and "build your own game" parts.
 - It offers many examples from beginner level technologies to advanced technologies.
 ### About Repository:
-- _TODO_
+- The repository is a big README page that has **a lot** of guides
 ### Added by:
 _Emine Alcan Ünsal_
 
@@ -123,16 +125,18 @@ Awesome cheatsheets for popular programming languages, frameworks and developmen
 ### What I like:
 - It is useful when coding with programming languages that a person has just learned, because it offers everything you need to know in a concentrated manner, therefore relieving you of constant Google and StackOverflow searching.
 ### About Repository:
-- _TODO_
+- Main page is a long README page, consisting guides on various languages.
+- Each language has its own cheatsheet.
 ### Added by:
 _Emine Alcan Ünsal_
 
 ## [Free programming books](https://github.com/EbookFoundation/free-programming-books)
 A repository that collects all freely available programming books.
 ### What I like:
+- You can easily search any topic.
+- It even forwards you to other Git Repositories if they can be useful.
+### About Repository:
 - It has books written in many languages, including Turkish.
 - It also contains podcasts, interactive programming resources and problem sets.
-### About Repository:
-- _TODO_
 ### Added by:
 _Emine Alcan Ünsal_
