@@ -95,7 +95,12 @@ In this project, different types of users exist. There are customers who wish to
 * **1.1.16.2.** Admins shall be able to communicate with vendors about orders.
 
 ## 1.2. System Requirements
-* ** Semantic search eklenmeli
+###  **1.2.1. Search**
+* **1.2.1.1.** Searching
+* **1.2.1.2.** Filtering
+* **1.2.1.3.** Sorting
+
+
 
 # 2. Non-functional Requirements
 
