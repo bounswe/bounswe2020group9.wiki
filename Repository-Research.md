@@ -7,9 +7,21 @@ A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce wi
 ### About Repository:
 - The Guide to use CCTX is pretty easy to follow.
 - Wiki page of the repository is an advanced guide of the library.
-- Listing all supported markets could've been done better.
+- Listing all supported markets on README page might've been done better.
 ### Added by:
 _Şadi Uysal_
+
+## [DOSBox](https://github.com/dreamlayers/em-dosbox)
+DOSBox is an old PC Emulator that can be used to run old apps from all the way up to mid 90's, especially old video games.
+### What I like:
+- Even if it is hard, it is possible to run ancient programs with DOSBox. This way, these programs are compatible with current operating systems.
+- The emulator is "equivalent of a Pentium I PC" which is fast enough for anything for that age.
+### About Repository:
+- Readme page consists of short, general information around the emulator. In fact, GitHub is used mostly as the open-source code repository. 
+- For other things such as the instructions manual, they have their own [website](https://www.dosbox.com/information.php?page=0)
+### Added by:
+_Ömer Benzer_
+
 
 ## [Freqtrade](https://github.com/freqtrade/freqtrade)
 Freqtrade is a free and open source crypto trading bot written in Python. It is designed to support all major exchanges and . It contains backtesting, plotting and money management tools as well as strategy optimization by machine learning.
@@ -43,7 +55,6 @@ This is a well-known repository that focus on solving typical programming proble
 - Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
 ### About Repository:
 - README page has more than 10 translations, each handwritten.
-- Pretty easy to follow, documentation is decent.
 ### Added by:
 _Hasan Demirkıran_
 
@@ -90,8 +101,9 @@ Notepad++ is a free (as in "free speech" and also as in "free beer") source code
 - GUI entirely customizable: minimalist, tab with close button, multi-line tab, vertical tab and vertical document list 
 - It supports Multi-Language environment
 - It provides Auto-completion: Word completion, Function completion and Function parameters hint
+- "Notepad++ is trying to reduce the world carbon dioxide emissions. When using less CPU power, the PC can throttle down and reduce power consumption, resulting in a greener environment."
 ### About Repository:
-- Based on the powerful editing component Scintilla, Notepad++ is written in C++ and uses pure Win32 API and STL which ensures a higher execution speed and smaller program size. By optimizing as many routines as possible without losing user friendliness, Notepad++ is trying to reduce the world carbon dioxide emissions. When using less CPU power, the PC can throttle down and reduce power consumption, resulting in a greener environment.
+- Since Notepad++ is bigger than just a repository, the GihHub wiki is not used much. Instead, they use the [webpage](https://notepad-plus-plus.org/) for documentation.
 ### Added by:
 _Muhsin ETKI_
 
