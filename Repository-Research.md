@@ -67,7 +67,8 @@ Billed as a “curated list of awesome Python frameworks, libraries, software an
 - Data Analysis.
 - Third-party APIs.
 ### About Repository:
-- _TODO_
+- Easy for work with exiciting topics such as Machine Learning,Natural Language Processing.
+- Good list of libraries for any area.
 ### Added by:
 _Hasan Demirkıran_
 
