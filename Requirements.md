@@ -93,25 +93,31 @@ In this project, different types of users exist. There are customers who wish to
 ### 1.1.16. Admin Panel
 * **1.1.16.1.** Admins shall have an admin panel to administrate the platform.
 * **1.1.16.2.** Admins shall be able to communicate with vendors about orders. 
-
-## 1.2. System Requirements  
-
+## 1.2. System Requirements
+ 
 ### 1.2.1. Searching/ Filtering/ Sorting
-* **1.2.1.1.** The system shall let users search for products and vendors, and filter and sort them. (see **[1.1.6](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#116-search)**)
-* **1.2.1.3.** The system shall support semantic search, which is used for finding semantically similar products and vendors based on the context information. 
-
-
+* **1.2.1.1.** The system shall let users search for products by all the properties given in the product pages.
+* **1.2.1.2.** The system shall let users search for vendors by all the properties given in the vendor profiles.
+* **1.2.1.3.** The system shall support semantic search, which is used for finding semantically similar products and vendors based on the context information.
+* **1.2.1.4.** The system shall let users filter the searched products or the products of a certain category. The filtering shall be based on several properties: average customer review, brand, vendor, and price range.
+* **1.2.1.5.** The system shall let users sort the searched products or the products of a certain category. The sorting shall be based on several properties: bestsellers, newest arrivals, price, average customer reviews number of comments, and rating.
+ 
+ 
 ### 1.2.2. Transaction
 * **1.2.2.1.** The system shall support transactions from customers’ banking account to the sellers’ account.
-
+* **1.2.2.2.** The system shall provide a secure medium for the transactions.
+ 
 ### 1.2.3. Recommendation
 * **1.2.3.1.** The system shall be able to give recommendations to the customers based on their interactions on the platform.
-
-### 1.2.2. Notification
-* **1.2.4.1.** The system shall be able to notify the customers of the price changes of products that they wish to get notified.
-
-### 1.2.3. Interactions
+ 
+### 1.2.4. Notification
+* **1.2.4.1.** The system shall be able to notify the customers for the price changes of products that they wish to get notified.
+* **1.2.4.2.** The system shall be able to notify the customers if a product they ordered is out of stock or the order is cancelled for any other reason.
+* **1.2.4.3.** The system shall be able to notify the vendors if an active order to buy their product is cancelled by the customer.
+ 
+### 1.2.5. Interactions
 * **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
+* **1.2.5.2.** The system shall provide necessary means for users to get administrator assistance.
 
 
 # 2. Non-Functional Requirements
