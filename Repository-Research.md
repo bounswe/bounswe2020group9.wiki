@@ -31,7 +31,9 @@ Freqtrade is a free and open source crypto trading bot written in Python. It is 
 - It contains backtesting, plotting and money management tools.
 - It also contains strategy optimization by machine learning.
 ### About Repository:
-- _TODO_
+- Helpful community for errors.
+- Slack channel for sharing strategy and discuss them. 
+- Uses widely used libraries such as CCXT.
 ### Added by:
 _Şadi Uysal_
 
