@@ -57,6 +57,8 @@ This is a well-known repository that focus on solving typical programming proble
 - Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
 ### About Repository:
 - README page has more than 10 translations, each handwritten.
+- Suggests alternative/similar repos
+
 ### Added by:
 _Hasan Demirkıran_
 
@@ -81,7 +83,9 @@ The Github account of Bootstrap, the well-known responsive web design framework.
 - Bootstrap is the most popular framework for creating layouts.
 - Bootstrap is a great choice for making a responsive website.
 ### About Repository:
-- _TODO_
+- Display all the backers in the README page with icons 
+- More than 1000 contributors
+- Always recently opened issues, active everyday 
 ### Added by:
 _Hasan Demirkıran_
 
