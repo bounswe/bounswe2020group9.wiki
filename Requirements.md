@@ -94,15 +94,10 @@ In this project, different types of users exist. There are customers who wish to
 * **1.1.16.1.** Admins shall have an admin panel to administrate the platform.
 * **1.1.16.2.** Admins shall be able to communicate with vendors about orders.
 
-## 1.2. System Requirements
-###  **1.2.1. Search**
-* **1.2.1.1.** Searching
-* **1.2.1.2.** Filtering
-* **1.2.1.3.** Sorting
-
-
-
-# 2. Non-functional Requirements
+# 2. Non-Functional Requirements
+* **2.1.** The platform should follow the standards introduced by the World Wide Web Consortium (W3C), as well as the W3C Activity Streams Protocol.
+* **2.2.**  The platform should follow the rules defined by GDPR and KVKK in terms of collecting and storing any personal information, contact information, copyrighted contents and everything related to these paradigms.
+* **2.3** The platform should be available for use as a web application and iOS/Android application.
 
 
  
