@@ -2,7 +2,7 @@
 # Ömer Cihan Benzer
 * Undergrad Student at Boğazici University, Computer Engineering
 ----
-# Here are some useful examples of Markdown I found:
+## Here are some useful examples of Markdown I found:
 
 - text example  
 - **bold example**  
