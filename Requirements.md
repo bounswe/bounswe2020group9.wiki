@@ -31,7 +31,7 @@ In this project, different types of users exist. There are customers who wish to
 * **1.1.3.3.**  Users shall be able to see and manage their direct messages on the ‘Messages’ page.
 
 ### 1.1.4. Products
-* **1.1.4.1.** Customers and guests shall be able to display a product’s page including the following information: image, label, price, vendor info, stock status, comments, rating, price.
+* **1.1.4.1.** Customers and guests shall be able to display a product’s page including the following information: image, label, brand, price, vendor info, stock status, comments, rating, price.
 * **1.1.4.2.** Customers shall be able to comment on the products.
 * **1.1.4.3.**  Customers shall be able to rate the products.
 
@@ -41,7 +41,7 @@ In this project, different types of users exist. There are customers who wish to
 
 ### 1.1.6. Search
 * **1.1.6.1.** Customers shall be able to search for products by all the information available in product pages.
-* **1.1.6.2.** Customers shall be able to filter searched products based on the information available in product pages.
+* **1.1.6.2.** Customers shall be able to filter searched products based on several properties: average customer review, brand, vendor, and price range.
 * **1.1.6.3.** Customers shall be able to sort searched products based on several properties: bestsellers, newest arrivals, price, average customer review, number of comments, ratings.
 * **1.1.6.4.** Customers shall be able to search for vendors by all the information available in vendor profiles.
 
@@ -92,7 +92,27 @@ In this project, different types of users exist. There are customers who wish to
 
 ### 1.1.16. Admin Panel
 * **1.1.16.1.** Admins shall have an admin panel to administrate the platform.
-* **1.1.16.2.** Admins shall be able to communicate with vendors about orders.
+* **1.1.16.2.** Admins shall be able to communicate with vendors about orders. 
+
+## 1.2. System Requirements  
+
+### 1.2.1. Searching/ Filtering/ Sorting
+* **1.2.1.1.** The system shall let users search for products and vendors, and filter and sort them. (see **[1.1.6](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#116-search)**)
+* **1.2.1.3.** The system shall support semantic search, which is used for finding semantically similar products and vendors based on the context information. 
+
+
+### 1.2.2. Transaction
+* **1.2.2.1.** The system shall support transactions from customers’ banking account to the sellers’ account.
+
+### 1.2.3. Recommendation
+* **1.2.3.1.** The system shall be able to give recommendations to the customers based on their interactions on the platform.
+
+### 1.2.2. Notification
+* **1.2.4.1.** The system shall be able to notify the customers of the price changes of products that they wish to get notified.
+
+### 1.2.3. Interactions
+* **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
+
 
 # 2. Non-Functional Requirements
 * **2.1.** The platform should follow the standards introduced by the World Wide Web Consortium (W3C), as well as the W3C Activity Streams Protocol.
