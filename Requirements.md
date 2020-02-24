@@ -7,7 +7,7 @@
 * **Order Processing:** A sequence of processes starting from the customer creating an order request and ending at customer receiving the order.
 * **Shopping Cart:** A list of items on the platform that contains the goods selected by a customer or a guest for purchase until the transaction is completed. 
 * **Wishlist:** A list of items on the platform that a customer is interested in but is not ready to purchase them yet.
-* **Transaction:** A financial interchange of money for goods between a vendor and a customer/guest, completion of payment for goods.
+* **Transaction:** A financial interchange of money for goods between a vendor and a customer, completion of payment for goods.
 
 
 
