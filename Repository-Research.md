@@ -42,6 +42,7 @@ This is a well-known repository that focus on solving typical programming proble
 - Faster than any JS framework. 
 - Examples of how to do query, style, dom, ajax, event etc like jQuery with plain javascript.
 ### About Repository:
+- README page has more than 10 translations, each handwwritten.
 - _TODO_
 ### Added by:
 _Hasan Demirkıran_
