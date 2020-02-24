@@ -1,0 +1,96 @@
+# Glossary
+
+
+
+
+# 1. Functional Requirements
+## 1.1. User Requirements
+In this project, different types of users exist. There are customers who wish to buy products, sellers who wish to sell their products, guests who wish to see the products and sellers without signing in, and admins. The platform should have different functionalities for different types of users. For the requirements below, if it is not specified as customer/vendor/guest/admin, "users" stand for both the customers and vendors, i.e. it is used to state the functionalities that are common for both parties.
+
+### 1.1.1. Sign Up
+* **1.1.1.1.** Guests shall be able to sign up by providing their email address, name, surname and by also providing a valid username-password pair. In order to fulfill the registration process, users shall verify their email addresses.
+* **1.1.1.2.** Guests shall be able to sign up either as a vendor or a customer.
+* **1.1.1.3.** Guests who want to register as a vendor shall be expected to specify the location of their store through Google Maps.
+* **1.1.1.4.** Guests should be able to sign up with their Google account.
+
+### 1.1.2. Sign In
+* **1.1.2.1.** Users shall be able to sign in with their email address and password.
+* **1.1.2.2.** Users should be able to sign in with their Google account.
+
+### 1.1.3. Social Interactions and Communication
+* **1.1.3.1.** Customers shall be able to communicate with vendors via a direct messaging system. Vendors shall be able to receive the messages and answer the customers.
+* **1.1.3.2.** Customers should be able to start a conversation with the vendor of a certain product from that product’s page.
+* **1.1.3.3.**  Users shall be able to see and manage their direct messages on the ‘Messages’ page.
+
+### 1.1.4. Products
+* **1.1.4.1.** Customers and guests shall be able to display a product’s page including the following information: image, label, price, vendor info, stock status, comments, rating, price.
+* **1.1.4.2.** Customers shall be able to comment on the products.
+* **1.1.4.3.**  Customers shall be able to rate the products.
+
+### 1.1.5. Categories
+* **1.1.5.1.** Customers shall be able to discover the categories.
+* **1.1.5.2.** Customers shall be able to search for products in the given category and filter/sort a category.
+
+### 1.1.6. Search
+* **1.1.6.1.** Customers shall be able to search for products by all the information available in product pages.
+* **1.1.6.2.** Customers shall be able to filter searched products based on the information available in product pages.
+* **1.1.6.3.** Customers shall be able to sort searched products based on several properties: bestsellers, newest arrivals, price, average customer review, number of comments, ratings.
+* **1.1.6.4.** Customers shall be able to search for vendors by all the information available in vendor profiles.
+
+### 1.1.7. Lists
+* **1.1.7.1.** Customers shall be able to create a list.
+* **1.1.7.2.** Customers shall be able to name, edit and delete a list.
+* **1.1.7.3.** Customers shall be able to add a product to a list.
+* **1.1.7.4.** Customers should be able to search for products in a list and filter/ sort the lists.
+
+### 1.1.8. Cart
+* **1.1.8.1.** Customers shall be able to add products to their cart.
+* **1.1.8.2.** Customers shall be able to remove the products from their cart.
+* **1.1.8.3.** Customers should be able to change the amount of products in their cart.
+
+### 1.1.9. Buying
+* **1.1.9.1.** Customers shall be able to buy the products in their cart by proceeding to the ‘Payment’ page.
+* **1.1.9.2.** Customers shall provide valid payment information and shipping address in order to complete the payment.
+* **1.1.9.3.** Customers should be able to select their address as the shipping address.
+
+### 1.1.10. Vendor Profile
+* **1.1.10.1.** Vendors shall have a profile page that provides all sufficient information about the vendor: name, address, products.
+* **1.1.10.2.** Customers and guests shall be able to see all the products of the vendor in his profile. And they shall be able to reach a certain product page via the vendor’s profile.
+
+### 1.1.11. Selling
+* **1.1.11.1.** Vendors shall be able to put their products on their profile by providing all the information which is given to the customers and which is displayed on the product’s page.
+* **1.1.11.2.** Vendors shall be able to receive an order with all sufficient information: customer name, address and product ids.
+
+### 1.1.12. Recommendations
+* **1.1.12.1.** Customers shall be able to get recommendations based on their interactions on the platform.
+
+### 1.1.13. Orders (Customers)
+* **1.1.13.1.** Customers shall have an ‘Orders’ page. On this page, customers shall be able to follow their orders.
+* **1.1.13.2.** Customers shall be able to see their active orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; estimated delivery time.
+* **1.1.13.3.** Customers shall be able to cancel their active orders.
+* **1.1.13.4.** Customers shall be able to see their delivered orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; delivery time.
+* **1.1.13.5.** Customers shall be able to return their delivered orders.
+
+### 1.1.14. Orders (Vendors)
+* **1.1.14.1.** Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
+* **1.1.14.2.** Vendors should be able to modify the order status as ‘in preparation’ and ‘shipped’.
+* **1.1.14.3.** Vendors shall be able to cancel an order during the order processing stage in case of a problem.
+* **1.1.14.4.** Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
+* **1.1.14.5.** Vendors shall be able to communicate with the platform admins about a certain order.
+
+### 1.1.15. Notification
+* **1.1.15.1.** Customers shall be able to choose to get notifications for price changes of a certain product.
+* **1.1.15.2.** Customers shall be able to set alerts for a certain price of a certain product. Customers shall be notified if the price of that product goes below the chosen amount.
+
+### 1.1.16. Admin Panel
+* **1.1.16.1.** Admins shall have an admin panel to administrate the platform.
+* **1.1.16.2.** Admins shall be able to communicate with vendors about orders.
+
+## 1.2. System Requirements
+* ** Semantic search eklenmeli
+
+# 2. Non-functional Requirements
+
+
+ 
+
