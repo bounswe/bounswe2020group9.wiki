@@ -1,7 +1,7 @@
 # Glossary
 * **User:** A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, seller, guest or admin.
 * **Customer:** A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has specific privileges.
-* **Seller:** A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has some specific privileges.
+* **Vendor:** A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has some specific privileges.
 * **Guest:** A type of user who is not logged-in and has the following privileges: searching products and sellers, filtering through products, reading comments. 
 * **Admin:** A type of user who has special privileges to maintain the order of the e-commerce platform. 
 * **Order Processing:** A sequence of processes starting from the buyer creating an order request and ending at customer receiving the order.
