@@ -2,7 +2,7 @@
 ***
 **Date**: 20.02.2020
 <br>**Time**: 13:00 
-<br>**Location**: Computer Engineering Building, A5
+<br>**Location**: Computer Engineering Building, A6
 
 ###  Attendees
 ***
