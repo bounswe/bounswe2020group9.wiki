@@ -1,13 +1,13 @@
 # Glossary
-*** User:** A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, seller, guest or admin.
-*** Customer:** A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has the following privileges: ....
-*** Seller: **A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has the following privileges: ...
-*** Guest:** A type of user who is not logged-in and has the following privileges: searching products and sellers, filtering through products, reading comments. ...
-*** Admin:** A type of user who has special privileges to maintain the order of the e-commerce platform. Admins have the following privileges:
-*** Order Processing:** A sequence of processes starting from the buyer creating an order request and ending at customer receiving the order.
-*** Shopping Cart:** A list of items on the platform that contains the goods selected by a customer or a guest for purchase until the transaction is completed. 
-*** Wishlist:** A list of items on the platform that a customer is interested in but is not ready to purchase them yet.
-*** Transaction:** A financial interchange of money for goods between a buyer and a customer/guest, completion of payment for goods.
+User: A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, seller, guest or admin.
+Customer: A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has the following privileges: ....
+Seller: A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has the following privileges: ...
+Guest: A type of user who is not logged-in and has the following privileges: searching products and sellers, filtering through products, reading comments. ...
+Admin: A type of user who has special privileges to maintain the order of the e-commerce platform. Admins have the following privileges:
+Order Processing: A sequence of processes starting from the buyer creating an order request and ending at customer receiving the order.
+Shopping Cart: A list of items on the platform that contains the goods selected by a customer or a guest for purchase until the transaction is completed. 
+Wishlist: A list of items on the platform that a customer is interested in but is not ready to purchase them yet.
+Transaction: A financial interchange of money for goods between a buyer and a customer/guest, completion of payment for goods.
 
 
 
