@@ -5,6 +5,7 @@
 Hello and welcome to our GitHub Wiki Page.
 ## Project
 - [Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements)
+- [Questions](https://github.com/bounswe/bounswe2020group9/wiki/Questions)
 
 ## Additional Researches
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
