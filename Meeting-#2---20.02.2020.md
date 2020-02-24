@@ -41,7 +41,7 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	|  Mehmet	|  24.02.2019 23.59	|
-|  2	|  Requirements  	|  Beste, Alcan, Fırat, İbrahim	| 24.02.2019 23.59 	|
+|  2	|  Requirements&Glossary |  Beste, Alcan, Fırat, İbrahim	| 24.02.2019 23.59 	|
 |  3	|  Github Repository Research 	|  Ömer, Hasan, Şadi, Muhsin	   | 24.02.2019 23.59	|
 |  4	|  GitHub Research	|  Ahmet	|  24.02.2019 23.59	|
 |  5	|  Requirements Review	|  Everyone	|  24.02.2019 23.59	|
