@@ -1,8 +1,12 @@
-### Welcome to my wiki page
 # Ömer Cihan Benzer
+### Welcome to my wiki page
 * Undergrad Student at Boğazici University, Computer Engineering
-----
-## Here are some useful examples of Markdown I found:
+
+
+## Contact
+- [Email](omer.benzer@boun.edu.tr)
+- [GitHub](https://github.com/ocebenzer)
+## Here are some useful examples of Markdown I found
 
 - text example  
 - **bold example**  
