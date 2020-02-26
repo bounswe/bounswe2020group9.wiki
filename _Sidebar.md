@@ -2,12 +2,12 @@
 <img width="36" alt="resim3" src="https://www.shareicon.net/data/32x32/2015/03/04/1806_home_128x128.png">[Home](https://github.com/bounswe/bounswe2020group9/wiki)
 
 ### <img width="36" alt="resim0" src="https://www.shareicon.net/data/32x32/2015/05/19/40894_group_48x48.png">Group Members
+- [**Hasan Demirkiran**](https://github.com/bounswe/bounswe2020group9/wiki/Hasan-Demirkiran)
 - [Muhsin ETKİ](https://github.com/bounswe/bounswe2020group9/wiki/Muhsin-ETKİ)
 - [Şadi Uysal](https://github.com/bounswe/bounswe2020group9/wiki/Şadi-Uysal)
 - [Ömer Cihan Benzer](https://github.com/bounswe/bounswe2020group9/wiki/%C3%96mer-Cihan-Benzer)
 - [Ahmet Bilal Uçan](https://github.com/bounswe/bounswe2020group9/wiki/abu)
 - [Beste Göger](https://github.com/bounswe/bounswe2020group9/wiki/Beste-Göger)
-- [Hasan Demirkiran](https://github.com/bounswe/bounswe2020group9/wiki/Hasan-Demirkiran)
 - [Halil İbrahim Orhan](https://github.com/bounswe/bounswe2020group9/wiki/Halil-İbrahim-Orhan)
 - [Emine Alcan Unsal](https://github.com/bounswe/bounswe2020group9/wiki/Emine-Alcan-Unsal)
 - [Mehmet Berk Kemaloğlu](https://github.com/bounswe/bounswe2020group9/wiki/Mehmet-Berk-Kemalo%C4%9Flu)
