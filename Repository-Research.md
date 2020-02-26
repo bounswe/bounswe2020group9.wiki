@@ -24,11 +24,11 @@ _Ömer Benzer_
 
 
 ## [Freqtrade](https://github.com/freqtrade/freqtrade)
-Freqtrade is a free and open source crypto trading bot written in Python. It is designed to support all major exchanges and . It contains backtesting, plotting and money management tools as well as strategy optimization by machine learning.
+Freqtrade is a open source crypto-currency algorithmic trading software. It is supported on Windows, macOS and Linux. In addition to that,It has many useful tools for algorithmic trading such as backtesting, parameter optimization and Dry-Run mode for simulating trades. 
 ### What I like:
-- It is designed to support all major exchanges.
-- It can be controlled via Telegram.
-- It contains backtesting, plotting and money management tools.
+- It is designed to support all major exchanges such as Bittrex, Binance, Kraken.
+- It can be controlled via Telegram bot, managing your budget becomes super easy.
+- It contains plotting and money management tools.
 - It also contains strategy optimization by machine learning.
 ### About Repository:
 - Helpful community for errors.
