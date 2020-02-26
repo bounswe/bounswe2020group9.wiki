@@ -15,7 +15,7 @@ _Şadi Uysal_
 DOSBox is an old PC Emulator that can be used to run old programs from all the way up to mid 90's, especially old video games.
 ### What I like:
 - Even if it is hard, it is possible to run ancient programs with DOSBox. This way, these programs are compatible with current operating systems.
-- The emulator is "equivalent of a Pentium I PC" which is fast enough for anything for that age.
+- The emulator is "equivalent of a Pentium I PC" which is fast enough for anything of that age.
 ### About Repository:
 - Readme page consists of short, general information around the emulator. In fact, GitHub is used mostly as the open-source code repository. 
 - For other things such as the instructions manual, they have their own [website](https://www.dosbox.com/information.php?page=0)
@@ -24,16 +24,17 @@ _Ömer Benzer_
 
 
 ## [Freqtrade](https://github.com/freqtrade/freqtrade)
-Freqtrade is a open source crypto-currency algorithmic trading software. It is supported on Windows, macOS and Linux. In addition to that,It has many useful tools for algorithmic trading such as backtesting, parameter optimization and Dry-Run mode for simulating trades. 
+Freqtrade is a open source trading software based on Python. It is supported on Windows, macOS and Linux. In addition to that, it has many useful tools for algorithmic trading such as backtesting, parameter optimization and Dry-Run mode for simulating trades. 
 ### What I like:
 - It is designed to support all major exchanges such as Bittrex, Binance, Kraken.
 - It can be controlled via Telegram bot, managing your budget becomes super easy.
 - It contains plotting and money management tools.
 - It also contains strategy optimization by machine learning.
 ### About Repository:
-- Helpful community for errors.
-- Slack channel for sharing strategy and discuss them. 
-- Uses widely used libraries such as CCXT.
+- The community is quite helpful for errors.
+- Slack channel is used to share strategies and discuss them. 
+- Uses popular libraries such as CCXT which eases the utilization.
+- Interestingly, for documentation they do not use wiki page. Instead they have an additional [docs](https://github.com/freqtrade/freqtrade/blob/develop/docs/index.md) folder.
 ### Added by:
 _Şadi Uysal_
 
