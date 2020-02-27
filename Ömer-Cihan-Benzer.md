@@ -26,4 +26,9 @@ int main(){
 
 [//]: # "This is my comment"
 
+<!---
+multiple comment example
+it works
+-->
+
 [Link example](https://github.com/bounswe/bounswe2020group9/wiki)
