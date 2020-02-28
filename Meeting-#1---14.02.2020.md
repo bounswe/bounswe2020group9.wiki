@@ -6,16 +6,16 @@
 
 ###  Attendees
 ***
-* Ömer Cihan Benzer
-* Fırat Bulut
-* Hasan Demirkıran
-* Muhsin Etki
-* Beste Göger
-* Mehmet Berk Kemaloğlu
-* Halil İbrahim Orhan
-* Ahmet Bilal Uçan
-* Şadi Uysal
-* Emine Alcan Ünsal
+* [x] Ömer Cihan Benzer
+* [x] Fırat Bulut
+* [x] Hasan Demirkıran
+* [x] Muhsin Etki
+* [x] Beste Göger
+* [x] Mehmet Berk Kemaloğlu
+* [x] Halil İbrahim Orhan
+* [x] Ahmet Bilal Uçan
+* [x] Şadi Uysal
+* [x] Emine Alcan Ünsal
 
 
 ###  Agenda
