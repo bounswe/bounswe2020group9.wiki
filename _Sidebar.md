@@ -11,6 +11,8 @@
 - [Halil İbrahim Orhan](https://github.com/bounswe/bounswe2020group9/wiki/Halil-İbrahim-Orhan)
 - [Emine Alcan Unsal](https://github.com/bounswe/bounswe2020group9/wiki/Emine-Alcan-Unsal)
 - [Mehmet Berk Kemaloğlu](https://github.com/bounswe/bounswe2020group9/wiki/Mehmet-Berk-Kemalo%C4%9Flu)
+- Fırat Bulut
+
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png">Meeting Notes
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
 - [Meeting #2 - 20.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%232---20.02.2020)
