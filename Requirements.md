@@ -1,3 +1,14 @@
+# Shortcuts
+- [Glossary](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#glossary)
+- [Functional Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#1-functional-requirements)
+    - [User Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#11-user-requirements)
+    - [System Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#12-system-requirements)
+- [Non-Functional Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#2-non-functional-requirements)
+    - [Availability](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#21-availability)
+    - [Reliability](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#22-reliability)
+    - [Security](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#23-security)
+    - [Response](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#24-response)
+    - [Annotation](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#25-annotation)
 # Glossary
 * **Admin:** A type of user who has special privileges to maintain the order of the e-commerce platform. 
 * **Customer:** A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has specific privileges.
@@ -144,15 +155,11 @@ In this project, different types of users exist. There are customers who wish to
 
 ### **2.4.** Response
 * **2.4.1.** The server should respond to every request under 5 seconds.
-* **2.5.1.** The server should be able to handle up to 100 requests every minute.
+* **2.4.2.** The server should be able to handle up to 100 requests every minute.
 
-### **2.5.** 
-* **2.5.1.**
-
-
-### **2.99999.** Annotation
-* **2.99999.1.**  The platform should follow the rules defined by GDPR and KVKK in terms of collecting and storing any personal information, contact information, copyrighted contents and everything related to these paradigms.
-* **2.99999.2.** The platform should follow the standards introduced by the World Wide Web Consortium (W3C), as well as the W3C Activity Streams Protocol.
+### **2.5.** Annotation
+* **2.5.1.**  The platform should follow the rules defined by GDPR and KVKK in terms of collecting and storing any personal information, contact information, copyrighted contents and everything related to these paradigms.
+* **2.5.2.** The platform should follow the standards introduced by the World Wide Web Consortium (W3C), as well as the W3C Activity Streams Protocol.
 
 
  
