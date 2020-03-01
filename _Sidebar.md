@@ -26,3 +26,6 @@
 ## Project
 - [Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements)
 - [Questions](https://github.com/bounswe/bounswe2020group9/wiki/Questions)
+- [User Scenario 1](https://github.com/bounswe/bounswe2020group9/wiki/Scenario1)
+- [User Scenario 2](https://github.com/bounswe/bounswe2020group9/wiki/Scenario2)
+- [User Scenario 3](https://github.com/bounswe/bounswe2020group9/wiki/Scenario3)
