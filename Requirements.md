@@ -95,7 +95,7 @@ In this project, different types of users exist. There are customers who wish to
 
 ### 1.1.14. Orders (Vendors)
 * **1.1.14.1.** Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
-* **1.1.14.2.** Vendors should be able to modify the order status as ‘in preparation’ and ‘shipped’.
+* **1.1.14.2.** Vendors should be able to modify the order status as ‘in preparation’,‘cancelled’ ,‘shipped’ and ‘delivered’.
 * **1.1.14.3.** Vendors shall be able to cancel an order during the order processing stage in case of a problem.
 * **1.1.14.4.** Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
 * **1.1.14.5.** Vendors shall be able to communicate with the platform admins about a certain order.
