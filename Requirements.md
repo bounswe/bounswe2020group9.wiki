@@ -153,6 +153,7 @@ In this project, different types of users exist. There are customers who wish to
 * **2.3.1.** All website interactions shall use **SSL**.
 * **2.3.2.** All money transactions shall use **3-D Secure**.
 * **2.3.3.** All user data, especially username-password shall be encrypted.
+* **2.3.4.** Admins can keep track of transaction in case of a problem
 
 ### **2.4.** Response
 * **2.4.1.** The server should respond to every request under 5 seconds.
