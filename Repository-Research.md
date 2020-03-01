@@ -1,5 +1,5 @@
 ## [CCXT](https://github.com/ccxt/ccxt)
-A JavaScript / Python / PHP library for cryptocurrency trading and e-commerce with support for many bitcoin/ether/altcoin exchange markets and merchant APIs.
+A JavaScript / Python / PHP library for cryptocurrency trading.It supports mostly used exchange market's API's. 
 ### What I like:
 - Support for many cryptocurrency exchanges.
 - Fully implemented public and private APIs that are easy to use.
