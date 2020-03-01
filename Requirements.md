@@ -129,7 +129,7 @@ In this project, different types of users exist. There are customers who wish to
 * **1.2.4.1.** The system shall be able to notify the customers for the price changes of products that they wish to get notified.
 * **1.2.4.2.** The system shall be able to notify the customers if a product they ordered is out of stock or the order is cancelled for any other reason.
 * **1.2.4.3.** The system shall be able to notify the vendors if an active order to buy their product is cancelled by the customer.
-* ** 1.2.4.4.** The system shall be able to notify the vendors if admins report a problem about selling 
+* **1.2.4.4.** The system shall be able to notify the vendors if admins report a problem about selling 
  
 ### 1.2.5. Interactions
 * **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
