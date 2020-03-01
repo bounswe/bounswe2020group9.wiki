@@ -48,7 +48,7 @@
 |  5	|  Setting up meeting for further questions about requirement elicitation	|  İbrahim Orhan	|  02.03.2019 23.59	|
 |  6	|  Setting up Slack channel	        |  Ömer	|  02.03.2019 23.59	|
 |  7	|   Requirements Review     |  Beste 	|  02.03.2019 23.59	|
-|  8	|  Scenario-Mockup 1 (Supplier-out of stock)	        |  Alcan, Hasan, İbrahim 	|  02.03.2019 23.59	|
+|  8	|  Scenario-Mockup 1 (Supplier-Cargo problem)	        |  Alcan, Hasan, İbrahim 	|  02.03.2019 23.59	|
 |  9	|  Scenario-Mockup 2 (Customer-searching a product and recommendation)	        |  Beste, Şadi, Fırat, Mehmet 	|  02.03.2019 23.59	|
 |  10	|  Scenario-Mockup 3 (Customer-Returning of a product)	        |  Ömer, Ahmet, Muhsin	|  02.03.2019 23.59	|
 |  11	|    Project Name and Logo Discussion	|  Everyone	   | 02.03.2019 23.59	|
