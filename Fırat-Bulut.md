@@ -4,7 +4,8 @@ I am a junior Computer Engineering student at Bogazici University. My interests 
 * Data science and machine learning
 * Mobile app development
 
-### Contacts
+### Contact
 
 * [GitHub](https://github.com/firatbulut19)
 * [LinkedIn](https://www.linkedin.com)
+* firatbulut19@gmail.com
