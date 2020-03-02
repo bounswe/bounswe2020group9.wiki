@@ -1,14 +1,14 @@
 # Shortcuts
-- [Glossary](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#glossary)
-- [Functional Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#1-functional-requirements)
-    - [User Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#11-user-requirements)
-    - [System Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#12-system-requirements)
-- [Non-Functional Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#2-non-functional-requirements)
-    - [Availability](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#21-availability)
-    - [Reliability](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#22-reliability)
-    - [Security](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#23-security)
-    - [Response](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#24-response)
-    - [Annotation](https://github.com/bounswe/bounswe2020group9/wiki/Requirements#25-annotation)
+- [Glossary](#glossary)
+- [1. Functional Requirements](#1-functional-requirements)
+    - [1.1. User Requirements](#11-user-requirements)
+    - [1.2. System Requirements](#12-system-requirements)
+- [2. Non-Functional Requirements](#2-non-functional-requirements)
+    - [2.1. Availability](#21-availability)
+    - [2.2. Reliability](#22-reliability)
+    - [2.3. Security](#23-security)
+    - [2.4. Response](#24-response)
+    - [2.5. Annotation](#25-annotation)
 # Glossary
 * **Admin:** A type of user who has special privileges to maintain the order of the e-commerce platform. 
 * **Customer:** A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has specific privileges.
@@ -19,15 +19,11 @@
 * **Transaction:** A financial interchange of money for goods between a vendor and a customer, completion of payment for goods.
 * **User:** A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, vendor, guest or admin.
 * **Vendor:** A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has some specific privileges.
-* **Wishlist:** A list of items on the platform that a customer is interested in but is not ready to purchase them yet.
+* **List:** A list of items on the platform that a customer is interested in but is not ready to purchase them yet.
 
 
 # 1. Functional Requirements
 ## 1.1. User Requirements
-<!---
-Commented out for now
-In this project, different types of users exist. There are customers who wish to buy products, sellers who wish to sell their products, guests who wish to see the products and sellers without signing in, and admins. The platform should have different functionalities for different types of users. For the requirements below, if it is not specified as customer/vendor/guest/admin, "users" stand for both the customers and vendors, i.e. it is used to state the functionalities that are common for both parties.
--->
 
 ### 1.1.1. Sign Up
 * **1.1.1.1.** Guests shall be able to sign up by providing their email address, name, surname and by also providing a valid username-password pair. In order to fulfill the registration process, users shall verify their email addresses.
@@ -36,28 +32,28 @@ In this project, different types of users exist. There are customers who wish to
 * **1.1.1.4.** Guests should be able to sign up with their Google account.
 
 ### 1.1.2. Sign In
-* **1.1.2.1.** Users shall be able to sign in with their email address and password.
-* **1.1.2.2.** Users should be able to sign in with their Google account if they have signed up via their Google account.
+* **1.1.2.1.** Customers and vendors shall be able to sign in with their email address and password.
+* **1.1.2.2.** Customers and vendors should be able to sign in with their Google account if they have signed up via their Google account.
 
 ### 1.1.3. Social Interactions and Communication
 * **1.1.3.1.** Customers shall be able to communicate with vendors via a direct messaging system. Vendors shall be able to receive the messages and answer the customers.
 * **1.1.3.2.** Customers should be able to start a conversation with the vendor of a certain product from that product’s page.
-* **1.1.3.3.**  Users shall be able to see and manage their direct messages on the ‘Messages’ page.
+* **1.1.3.3.**  Customers and vendors shall be able to see and manage their direct messages on the ‘Messages’ page.
 
 ### 1.1.4. Products
-* **1.1.4.1.** Customers and guests shall be able to display a product’s page including the following information: image, label, brand, price, vendor info, stock status, comments, rating and price.
+* **1.1.4.1.** Guests and customers shall be able to display a product’s page including the following information: image, label, brand, price, vendor info, stock status, comments, rating.
 * **1.1.4.2.** Customers shall be able to comment on the products.
-* **1.1.4.3.**  Customers shall be able to rate the products.
+* **1.1.4.3.** Customers shall be able to rate the products.
 
 ### 1.1.5. Categories
-* **1.1.5.1.** Customers shall be able to discover the categories.
-* **1.1.5.2.** Customers shall be able to search for products in the given category and filter/sort a category.
+* **1.1.5.1.** Guests and customers shall be able to discover the categories.
+* **1.1.5.2.** Guests and customers shall be able to search for products in the given category and filter/sort a category.
 
 ### 1.1.6. Search
-* **1.1.6.1.** Customers shall be able to search for products by their name, label or brand.
-* **1.1.6.2.** Customers shall be able to filter searched products based on several properties: average customer review, brand, vendor, price range.
-* **1.1.6.3.** Customers shall be able to sort searched products based on several properties: bestsellers, newest arrivals, price, average customer review, number of comments, ratings.
-* **1.1.6.4.** Customers shall be able to search for vendors by vendors' name and location.
+* **1.1.6.1.** Guests and customers shall be able to search for products by their name, label or brand.
+* **1.1.6.2.** Guests and customers shall be able to filter searched products based on several properties: average customer review, brand, vendor, price range.
+* **1.1.6.3.** Guests and customers shall be able to sort searched products based on several properties: bestsellers, newest arrivals, price, average customer review, number of comments, ratings.
+* **1.1.6.4.** Guests and customers shall be able to search for vendors by vendors' name and location.
 
 ### 1.1.7. Lists
 * **1.1.7.1.** Customers shall be able to create private lists.
@@ -111,11 +107,11 @@ In this project, different types of users exist. There are customers who wish to
 ## 1.2. System Requirements
  
 ### 1.2.1. Searching/ Filtering/ Sorting
-* **1.2.1.1.** The system shall let users search for products by all the properties given in the product pages.
-* **1.2.1.2.** The system shall let users search for vendors by all the properties given in the vendor profiles.
+* **1.2.1.1.** The system shall let guests and customers search for products by the properties: label, brand, price.
+* **1.2.1.2.** The system shall let guests and customers search for vendors the properties: name, location.
 * **1.2.1.3.** The system shall support semantic search, which is used for finding semantically similar products and vendors based on the context information.
-* **1.2.1.4.** The system shall let users filter the searched products or the products of a certain category. The filtering shall be based on several properties: average customer review, brand, vendor, and price range.
-* **1.2.1.5.** The system shall let users sort the searched products or the products of a certain category. The sorting shall be based on several properties: bestsellers, newest arrivals, price, average customer reviews, number of comments, rating.
+* **1.2.1.4.** The system shall let guests and customers filter the searched products or the products of a certain category. The filtering shall be based on several properties: average customer review, brand, vendor, and price range.
+* **1.2.1.5.** The system shall let guests and customers sort the searched products or the products of a certain category. The sorting shall be based on several properties: bestsellers, newest arrivals, price, average customer reviews, number of comments, rating.
  
  
 ### 1.2.2. Transaction
@@ -133,7 +129,8 @@ In this project, different types of users exist. There are customers who wish to
  
 ### 1.2.5. Interactions
 * **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
-* **1.2.5.2.** The system shall provide necessary means for users to get administrator assistance.
+* **1.2.5.2.** The system shall provide a messaging mechanism for vendors to communicate with admins about an order or a product.
+
 
 
 # 2. Non-Functional Requirements
