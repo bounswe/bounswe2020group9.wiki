@@ -41,7 +41,7 @@ Today, Erdal has the capacity to sell to more than 300 people per day. There are
 7. He realized that the order having id 34457 is requested by a customer, therefore he checked the stock of the products.  
 8. He saw that there is enough stock for the desired product and he changed the order status to "in preparation". 
 ![order-detail-1](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details.png)
-9. He realized that there is another order with id 34458 and he checked the stocks.
+9. He realized that there is another order with id 34459 and he checked the stocks.
 10. He realized that a product is out of stock, therefore he cancelled the order.
 ![order-details-2](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%202.png)
 11. He saw a notification coming from the admin and clicked on the notification.The notification read that the product has not been delivered to the customer.
