@@ -3,13 +3,14 @@
 
 ## Person: ##
 ### Clark Kent ###
-* Customer
+* The Customer
 * 75 years old, lives in Metropolis.
 * He is the identity Superman chose to fit in with Human Society.
 * Stores his secret clothing compressed in a secret pouch, this harms the cape often.
 * He has the Herculean strength thanks to protein powders and strength workout.
 
-### Edna Vendor ###
+### Edna Mode ###
+* The Vendor.
 * Fashion Designer.
 * Far From Cities so she uses websites to sell stuff.
 * Hates capes but still sells them for some reason.
