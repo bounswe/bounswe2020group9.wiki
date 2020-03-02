@@ -1,6 +1,6 @@
 ![Clarkkent-secretorigin](https://user-images.githubusercontent.com/44210081/75694987-71bb6380-5cba-11ea-9471-3fcfc334ee66.jpg)
 
-## Persona: ##
+## Person: ##
 * Clark Kent
 * 75 years old 
 * He is the identity Superman chose to fit in with Human Society
