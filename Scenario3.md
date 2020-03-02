@@ -4,11 +4,10 @@ Skeleton:
 
 ## Preconditions: ##
 
-
 ## Goals: ##
 
 ## User Story: ##
-
+Clark ripped his old cape and needs a new one. While he is on the way to his job, he uses his phone to buy one from Bazaar.
 ## Scenario: ##
 
 1. Bazzar Mobil e girdi
