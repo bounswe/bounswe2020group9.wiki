@@ -36,17 +36,24 @@ Today, Erdal has the capacity to sell to more than 300 people per day. There are
 4. He entered to his own profile and added a new product that he bought newly from the wholeseller.
 ![add-product](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/add%20product.png)
 5. He saw a notification and clicked on it, then he visited the Orders page. 
-6. He realized that the product having id 34456 is cancelled by a customer.
-7. He realized that the product having id 34457 is purchased by a customer, therefore he checked the stock of that product.  
+![orders](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/orders.png)
+6. He realized that the order having id 34456 is cancelled by a customer.
+7. He realized that the order having id 34457 is requested by a customer, therefore he checked the stock of the products.  
 8. He saw that there is enough stock for the desired product and he changed the order status to "in preparation". 
-9. He realized that there is another product with id 34458 that is purchased by a customer and he checked the stocks.
-10. He realized that the product is out of stock, therefore he cancelled the order.
-11. He saw a notification coming from the admin and clicked on the notification.The notification reads that the product has not been delivered to the customer.
+![order-detail-1](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details.png)
+9. He realized that there is another order with id 34458 and he checked the stocks.
+10. He realized that a product is out of stock, therefore he cancelled the order.
+![order-details-2](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%202.png)
+11. He saw a notification coming from the admin and clicked on the notification.The notification read that the product has not been delivered to the customer.
+![notifications](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/notifications.png)
 13. He clicked on the order status page and saw that the order is still in shipment phase.
+![order-details-3](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%203.png)
 14. He also received a message from the customer that says the shipment is late by 10 days.
 15. Then he checked the shipping company's page and realized that he have sent the product to the wrong address.
 16. He answered the customer's direct message, explaining the situation and saying that the order will be shipped as soon as possible.
+![contact-customer](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/contact%20customer.png)
 17. He sent the same message to the admin as well.
+![contact-admin](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/contact%20admin.png)
 18. Then, he shipped the new product to the right address.
 
 ## Accepted Criteria: ## 
