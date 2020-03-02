@@ -34,13 +34,22 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 
 ### Customer Section: ###
 1. Clark enters the mobile application Bazaar.
+![1](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/order.png)
 2. He sees the log-in screen.
+![2](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/menu%200.png)
 3. He logs into his account.
+![3](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/login.png)
 4. He clicks on the My Orders tab.
+![4](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/menu.png)
 5. He proceeds to cancel the order #34578, Red cape.
+![5](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/my-orders.png)
 7. He clicks the cancel button.
+![6](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/cancel%20order.png)
 8. Cancellation request approved by the mobile application Bazaar.
+![7](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/confirmation.png)
 9. Regarding this situation, the vendor was notified.
+![8](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/notification.png)
+![9](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/notifications.png)
 10. Money return transactions have been made successfully.
 
 ### Vendor Section: ###
