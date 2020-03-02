@@ -33,7 +33,7 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 ## Scenario: ##
 
 ### Customer Section: ###
-1. Clark enters the mobile application Bazaar.
+1.  Clark enters the mobile application Bazaar.
 ![1](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/order.png)
 2. He sees the log-in screen.
 ![2](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/menu%200.png)
