@@ -29,7 +29,7 @@ Before he registered this application he was hanging with his friends Ismail Kes
 ## Scenario: ##
 
 1. Erdal enter the website Bazaar 
-2. He confronts with the sing-in table 
+2. He confronts with the sign-in table 
 3. He signed in with his google account 
 4. Move his own profile and add a new product that he buy from wholeseller
 5. He sees a notification and click it then visit the Orders page 
