@@ -1,4 +1,4 @@
-#  Welcome group9 wiki!
+#  Welcome to group9 wiki!
 
 
 
