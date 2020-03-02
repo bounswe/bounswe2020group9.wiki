@@ -4,7 +4,7 @@
 
 * Cansu Serbest
 *  26 years old
-*  lives in Sarıyer, Istanbul
+*  Lives in Sarıyer, Istanbul
 *  Job: Consultant
 *  Financial situation: middle - high
 *  Need: Wireless headphones?
