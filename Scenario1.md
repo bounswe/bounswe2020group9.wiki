@@ -31,16 +31,38 @@ Before he registered this application he was hanging with his friends Ismail Kes
 1. Erdal enter the website Bazaar 
 2. He confronts with the sing-in table 
 3. He signed in with his google account 
-4. He sees a notification and click it then visit the Orders page 
-5. He realizes a product with id 34457 wanted by a customer and he checks the stocks  
-6. Found that there are desirable products enough and he changed the status of the order as `in preparation`  
-7. He realizes another notification coming from admin and click the notification   
-8. It says the product has not been delivered to the customer
-9. He clicked the order status page and sees that the order is stil shipped 
-10. He also received a message from the customer that explains the situation that customer has not been received the product
-11. Then he checked the cargos page and realized that he have sent the product to the wrong address
-12. Then he answers the customer's direct message that he is going to send the product again
-13. Send the same message for the admin 
+4. Move his own profile and add a new product that he buy from wholeseller
+5. He sees a notification and click it then visit the Orders page 
+6. He realized that a product with id 34456 is cancelled by a customer
+7. He realizes a product with id 34457 wanted by a customer and he checks the stocks  
+8. Found that there are desirable products enough and he changed the status of the order as `in preparation` 
+9. He realizes another product with id 34458 wanted by a customer and he checks the stocks 
+10. He realizes that the product is out of stock then he cancelled the order 
+11. He realizes another notification coming from admin and click the notification   
+12. It says the product has not been delivered to the customer
+13. He clicked the order status page and sees that the order is stil shipped 
+14. He also received a message from the customer that explains the situation that customer has not been received the product
+15. Then he checked the cargos page and realized that he have sent the product to the wrong address
+16. Then he answers the customer's direct message that he is going to send the product again
+17. Send the same message for the admin 
+18. Then, he shipped the new product to the right address 
 
+## Accepted Criteria: ## 
+1. 1.1.2.2
+2. 1.1.3.1
+3. 1.1.3.3
+4. 1.1.11.1
+5. 1.1.14.1
+6. 1.1.14.2
+7. 1.1.14.3
+8. 1.1.14.4
+9. 1.1.14.5
+10. 1.2.4.3
+11. 1.2.4.4
+12. 1.2.5.1
+13. 1.2.5.2
+14. 2.1.1
+15. 2.1.3
+16. 2.3.4
 
  
