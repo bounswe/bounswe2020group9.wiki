@@ -1,7 +1,7 @@
 ![Clarkkent-secretorigin](https://user-images.githubusercontent.com/44210081/75694987-71bb6380-5cba-11ea-9471-3fcfc334ee66.jpg)
 ![Edna Mode](https://upload.wikimedia.org/wikipedia/en/0/09/Edna_Mode_promotional_image.jpg)
 
-## Person: ##
+## Persona: ##
 ### Clark Kent ###
 * The Customer
 * 75 years old, lives in Metropolis.
