@@ -1,40 +1,52 @@
 ![Clarkkent-secretorigin](https://user-images.githubusercontent.com/44210081/75694987-71bb6380-5cba-11ea-9471-3fcfc334ee66.jpg)
+![Edna Mode](https://upload.wikimedia.org/wikipedia/en/0/09/Edna_Mode_promotional_image.jpg)
 
 ## Person: ##
-* Clark Kent
-* 75 years old 
-* He is the identity Superman chose to fit in with Human Society
-* Superman usually stores his Clark Kent clothing compressed in a secret pouch within his cape
-* He has the Herculean strength thanks to protein powders and strength workout
+### Clark Kent ###
+* Customer
+* 75 years old, lives in Metropolis.
+* He is the identity Superman chose to fit in with Human Society.
+* Stores his secret clothing compressed in a secret pouch, this harms the cape often.
+* He has the Herculean strength thanks to protein powders and strength workout.
+
+### Edna Vendor ###
+* Fashion Designer.
+* Far From Cities so she uses websites to sell stuff.
+* Hates capes but still sells them for some reason.
 
 ## Preconditions: ##
+* Clark used the website but not the mobile app.
+* Edna uses the mobile app often.
+* The cape is still **in preparation** but not **on the way**.
 
 ## Goals: ##
 
-* He realizes that he does not need new cape.
-* He wants to cancel order .
+* Clark realizes that he does not need new cape so he needs to cancel the order.
+* Edna needs to be notified that the transaction is cancelled.
 
-## User Story: ##
-Clark ripped his old cape and needs a new one. While he is on the way to his job, he uses his phone to buy one from Bazaar.
+## Customer Story: ##
+Clark ripped his old cape and needs a new one. While he is on the way to his job, he used Bazaar to buy one. Later that day, he realised that he had a spare one and doesn't need another one. He proceeds to cancel his order but he has no internet connection but his phone. Thankfully Bazaar has a mobile application so he can use it to cancel his order. Luckily, his cape is still in preparation so he can easily cancel the order.
+## Vendor Story ##
+Edna had a bad day, all her customers were rude to her today. She saw the notification on the Bazaar mobile app and opened it. She got a bit happy as she saw Clark decided not to buy a cape. Superheroes should not use cape, she muttered. She didnt know that Clark had a spare cape.
 
 ## Scenario: ##
 
--Customer Section:
-1. Clark enters the mobile application Bazaar .
+### Customer Section: ###
+1. Clark enters the mobile application Bazaar.
 2. He sees the log-in screen.
-3. Since he has already logged in, the login information comes to him in a recorded form.
+3. He logs into his account.
 4. He clicks on the My Orders tab.
-5. He wants to cancel order. 
-6. The order has been processed but can be canceled because it is not on the road.
+5. He proceeds to cancel the order #34578, Red cape.
 7. He clicks the cancel button.
 8. Cancellation request approved by the mobile application Bazaar.
-9. Regarding this situation, the admin was notified.
-10.Money back transactions have been made successfully.
+9. Regarding this situation, the vendor was notified.
+10. Money return transactions have been made successfully.
 
--Vendor Section:
-1. Cancellation request has been sent to the vendor.
-2. Vendor stopped the ongoing transactions.
+### Vendor Section: ###
+1. Cancellation notification has been sent to the vendor, Edna's phone got a notification.
+2. Edna opens the app and clicks on the notification.
+3. Edna sees the cancelled transaction.
 
-
-
+## Acceptance Criteria ##
+* 
  
