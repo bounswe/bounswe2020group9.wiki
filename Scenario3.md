@@ -34,19 +34,48 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 
 ### Customer Section: ###
 1.  Clark enters the mobile application Bazaar.
+
+![Guest Homepage](https://user-images.githubusercontent.com/44210081/75713385-c5d64000-5cda-11ea-8c9e-2641c1841883.png)
+![Guest Home](https://user-images.githubusercontent.com/44210081/75713401-ca025d80-5cda-11ea-8b6c-5d3906556671.png)
+
 2. He sees the log-in screen.
+
+![Login Home](https://user-images.githubusercontent.com/44210081/75713409-cbcc2100-5cda-11ea-8981-63c290ab7f3e.png)
+
 3. He logs into his account.
+
+![Clark Home](https://user-images.githubusercontent.com/44210081/75713411-cd95e480-5cda-11ea-9f85-06b8491897b0.png)
+
 4. He clicks on the My Orders tab.
+
+![Clark My Orders](https://user-images.githubusercontent.com/44210081/75713413-cec71180-5cda-11ea-8077-9fd00767cd1c.png)
+
+
 5. He proceeds to cancel the order #34578, Red cape.
+
 6. He clicks the cancel button.
-7. Cancellation request approved by the mobile application Bazaar.
+
+![Clark Cancel Confirmation](https://user-images.githubusercontent.com/44210081/75713423-d090d500-5cda-11ea-80a9-430687877620.png)
+![Clark Succesfully Cancelled the order](https://user-images.githubusercontent.com/44210081/75713428-d2f32f00-5cda-11ea-80d2-e8400a853ca9.png)
+
+7. Cancellation request confirmed by the mobile application Bazaar.
+
 8. Regarding this situation, the vendor was notified.
+
 9. Money return transactions have been made successfully.
+
 
 ### Vendor Section: ###
 1. Cancellation notification has been sent to the vendor, Edna's phone got a notification.
+
 2. Edna opens the app and clicks on the notification.
+
+![Edna Home](https://user-images.githubusercontent.com/44210081/75713436-d686b600-5cda-11ea-965a-a41567a6e753.png)
+
 3. Edna sees the cancelled transaction.
+
+![Edna Notifications](https://user-images.githubusercontent.com/44210081/75713443-da1a3d00-5cda-11ea-9e79-99cc94728304.png)
+
 
 ## Acceptance Criteria ##
 * 
