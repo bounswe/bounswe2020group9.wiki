@@ -19,3 +19,10 @@
 17. Are there any other social interactions besides user-vendor DMs and vendor-admin communication? 
 18. Will vendors get notified when customers order their products?
 19. What kind of information should be on the vendors' profile besides the name, location, and products? Should there be such a thing as 'vendor rating'?
+20. Should the platform notify customers related to their purchased product's shipment progress?
+21. Can platform show ads based on cookies with permission?
+22. Can platform notify customers via e-mail related to products they may like?
+23. Should the platform have detailed cookie policy link?
+24. Should the platform have FAQ part?
+25. Should the platform have social media support?(share options etc.)
+26. Should the platform have personal assistant for user sessions?
