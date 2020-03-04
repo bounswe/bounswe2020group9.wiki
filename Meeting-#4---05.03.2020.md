@@ -19,7 +19,8 @@
 
 ###  Agenda
 ***
-1. Assessment of Customer Meeting
-2. Documentation of Customer Meeting
-3. Adding New Requirements 
-4. Revision of Requirements 
+1. Assessment of last week
+2. Assessment of Customer Meeting
+3. Documentation of Customer Meeting
+4. Adding new Requirements 
+5. Revision of Requirements 
