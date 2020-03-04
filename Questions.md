@@ -9,3 +9,10 @@
 7. Will users' paying options be saved?
 8. How many paying options our platform needs to support?
 9. Will users be able to delete their profiles?
+10. How long should the system lock the product while the product is being purchased by a customer?
+11. Can a vendor cancel a sale of his/her product?
+12. Will the platform allow the vendors to sell anything legally possible?
+13.  Should the admin control every product before they put on to sale?
+14. Should the platform protect customer rights or vendor rights?
+15. Should the platform save user history (clicks, searches, and purchases) to make better recommendations to the users?
+16. Which languages will the platform support?
