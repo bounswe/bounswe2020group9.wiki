@@ -9,6 +9,7 @@ Hello and welcome to our GitHub Wiki Page.
 - [User Scenario 1](https://github.com/bounswe/bounswe2020group9/wiki/Scenario1)
 - [User Scenario 2](https://github.com/bounswe/bounswe2020group9/wiki/Scenario2)
 - [User Scenario 3](https://github.com/bounswe/bounswe2020group9/wiki/Scenario3)
+- [Customer Meeting](https://github.com/bounswe/bounswe2020group9/wiki/Answers-from-the-Customer-Meeting)
 
 ## Additional Researches
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
