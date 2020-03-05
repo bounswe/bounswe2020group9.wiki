@@ -29,8 +29,8 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Assessment of last week **  |  Discussed last week's work and assigned some people to review them.  |
-| **2- Assessment of Customer Meeting **  | Go over all details of customer meeting.   | 
+| **1- Assessment of last week**  |  Discussed last week's work and assigned some people to review them.  |
+| **2- Assessment of Customer Meeting**  | Go over all details of customer meeting.   | 
 | **3- Documentation of Customer Meeting**  | Go over all details of customer's answers and responsibilities related to documentation.    | 
 | **4- Adding new Requirements**  | Analyzed what to do and discussed plan for them. |
 | **5- Revision of Requirements**  | Assigned people for revision of requirements. |
