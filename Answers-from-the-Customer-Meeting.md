@@ -1,4 +1,4 @@
-1-) Androit`de olacak fxontende olacak backend`i develop etmeniz gerekecek IOS beklemiyoruz ama talep gelirse degerlendirebiliriz. Frontend ve Androit`de native olması lazım. Tek bir kodda ikisine çıkarmanızı istemiyoruz
+1-) Androit de olacak fxontende olacak backend i develop etmeniz gerekecek IOS beklemiyoruz ama talep gelirse degerlendirebiliriz. Frontend ve Androit`de native olması lazım. Tek bir kodda ikisine çıkarmanızı istemiyoruz
 
 2-) Kullanıcı profillerinin kimse tarafından görülmesine gerek yok. 
 
