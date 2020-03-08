@@ -16,8 +16,9 @@
 * Hates capes but still sells them for some reason.
 
 ## Preconditions: ##
-* Clark used the website but not the mobile app.
-* Edna uses the mobile app often.
+* Clark has been using the website but not the mobile app.
+* Edna uses the both website and mobile app often.
+* Edna enables Bazaar mobile to send notifications.
 * The cape is still **in preparation** but not **on the way**.
 
 ## Goals: ##
@@ -45,7 +46,7 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 
 ![Login Home](https://user-images.githubusercontent.com/44210081/75713409-cbcc2100-5cda-11ea-8981-63c290ab7f3e.png)
 
-3. He logs into his account.
+3. He enters his username and password, logs into his account.
 
 ![Clark Home](https://user-images.githubusercontent.com/44210081/75713411-cd95e480-5cda-11ea-9f85-06b8491897b0.png)
 
@@ -76,44 +77,47 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 
 ![Edna Home](https://user-images.githubusercontent.com/44210081/75713436-d686b600-5cda-11ea-965a-a41567a6e753.png)
 
-3. Edna sees the cancelled transaction.
+3. Edna clicks on the "Details".
 
 ![Edna Notifications](https://user-images.githubusercontent.com/44210081/75713443-da1a3d00-5cda-11ea-9e79-99cc94728304.png)
 
+4. Now that Edna is informed about the cancelled transaction, she is going to cancel her cargo that she was going to send to Clark, She informs Clark via "Message to Customer".
 
+![Edna Details](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/Edna_Details.png)
+
+5. They message each other and happily live ever after.
+
+![Mobile DM](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario3/DM%20Mobile.png)
 ## Acceptance Criteria ##
 
-1. 1.1.2.1 
+1. **1.1.2.1.** Customers and vendors shall be able to sign in with their email address and password.
 
-2. 1.1.6.1
+2. **1.1.11.1.** Vendors shall be able to put their products on their profile by providing all the information which is given to the customers and which is displayed on the product’s page.
 
-3. 1.1.11.1
+3. **1.1.13.1.** Customers shall have an ‘Orders’ page. On this page, customers shall be able to follow their orders.
 
-4. 1.1.11.2
+4. **1.1.13.2.** Customers shall be able to see their active orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; estimated delivery time.
 
-5. 1.1.13.1
+5. **1.1.13.3.** Customers shall be able to cancel their active orders.
 
-6. 1.1.13.2
+6. **1.1.13.4.** Customers shall be able to see their delivered orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; delivery time.
 
-7. 1.1.13.3
+7. **1.1.14.1.** Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
 
-8. 1.1.13.4
+8. **1.1.14.2.** Vendors should be able to modify the order status as ‘in preparation’,‘cancelled’ ,‘shipped’ and ‘delivered’.
 
-9. 1.1.14.1
+9. **1.1.14.3.** Vendors shall be able to cancel an order during the order processing stage in case of a problem.
 
-10. 1.1.14.2
+10. **1.1.14.4.** Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
 
-11. 1.1.14.3
+11. **1.1.14.5.** Vendors shall be able to communicate with the platform admins about a certain order.
 
-12. 1.1.14.4
+12. **1.2.4.3.** The system shall be able to notify the vendors if an active order to buy their product is cancelled by the customer.
 
-13. 1.1.14.5
+13. **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
 
-14. 1.2.4.3
+14. **1.2.5.2.** The system shall provide a messaging mechanism for vendors to communicate with admins about an order or a product.
 
-15. 1.2.5.2
+15. **2.1.2.** The platform should be available for use as an Android application.
 
-16. 2.1.2
-
-17. 2.1.3
- 
+16. **2.1.3.** The platform should be in English.
