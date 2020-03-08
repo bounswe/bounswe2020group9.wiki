@@ -137,8 +137,8 @@
 
 ### **2.1.** Availability
 * **2.1.1.** The platform shall work as a web site via **modern web browsers**.
-* **2.1.2.** The platform should be available for use as an iOS/Android application.
-* **2.1.3.** The platform shall be based upon english.
+* **2.1.2.** The platform should be available for use as an Android application.
+* **2.1.3.** The platform should be in English.
 
 ### **2.2.** Reliability
 * **2.2.1.** Unless intentionally shut down, the system should be able to run 24/7.
