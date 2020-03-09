@@ -40,19 +40,19 @@ Today, Erdal has the capacity to sell to more than 300 people per day. There are
 6. He realized that the order having id 34456 is cancelled by a customer.
 7. He realized that the order having id 34457 is requested by a customer and he changed the order status to "in preparation". 
 ![order-detail-1](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details.png)
-9. He realized that there is another order with id 34459, but the requested item in stock was defected. Therefore, he canceled the order.
+8. He realized that there is another order with id 34459, but the requested item in stock was defected. Therefore, he canceled the order.
 ![order-details-2](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%202.png)
-10. He saw a notification coming from the admin and clicked on the notification.The notification read that the product has not been delivered to the customer.
+9. He saw a notification coming from the admin and clicked on the notification.The notification read that the product has not been delivered to the customer.
 ![notifications](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/notifications.png)
-11. He clicked on the order status page and saw that the order is still in shipment phase.
+10. He clicked on the order status page and saw that the order is still in shipment phase.
 ![order-details-3](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%203.png)
-12. He also received a message from the customer that says the shipment is late by 10 days.
-13. Then he checked the shipping company's page and realized that he have sent the product to the wrong address.
-14. He answered the customer's direct message, explaining the situation and saying that the order will be shipped as soon as possible.
+11. He also received a message from the customer that says the shipment is late by 10 days.
+12. Then he checked the shipping company's page and realized that he have sent the product to the wrong address.
+13. He answered the customer's direct message, explaining the situation and saying that the order will be shipped as soon as possible.
 ![contact-customer](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/contact%20customer.png)
-15. He sent the same message to the admin as well.
+14. He sent the same message to the admin as well.
 ![contact-admin](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/contact%20admin.png)
-16. Then, he shipped the new product to the right address.
+15. Then, he shipped the new product to the right address.
 
 ## Accepted Criteria: ## 
 1. 1.1.2.2 Guests shall be able to sign up either as a vendor or a customer.
