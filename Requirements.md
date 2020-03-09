@@ -8,7 +8,7 @@
     - [2.2. Reliability](#22-reliability)
     - [2.3. Security](#23-security)
     - [2.4. Response](#24-response)
-    - [2.5. Annotation](#25-annotation)
+    - [2.5. Privacy](#25-privacy)
 # Glossary
 * **Admin:** A type of user who has special privileges to maintain the order of the e-commerce platform. 
 * **Customer:** A person/profile who buys goods using the e-commerce platform. A customer must be logged-in and has specific privileges.
@@ -156,10 +156,10 @@
 * **2.4.1.** The server should respond to every request under 5 seconds.
 * **2.4.2.** The server should be able to handle up to 100 requests every minute.
 
-### **2.5.** Annotation
-* **2.5.1.**  The platform should follow the rules defined by GDPR and KVKK in terms of collecting and storing any personal information, contact information, copyrighted contents and everything related to these paradigms.
-* **2.5.2.** The platform should follow the standards introduced by the World Wide Web Consortium (W3C), as well as the W3C Activity Streams Protocol.
-
+### **2.5.** Privacy
+* **2.5.1.**  The platform should follow the rules defined by [GDPR](https://gdpr-info.eu/) and [KVKK](https://kvkk.gov.tr/) in terms of collecting and storing any personal information, contact information, copyrighted contents and everything related to these paradigms.
+* **2.5.2.** The platform should follow the standards introduced by the [World Wide Web Consortium (W3C)](https://www.w3.org/standards/), as well as the W3C Activity Streams Protocol.
+* **2.5.3.** Users should be able to read privacy policy and they must accept it for using the platform
 
  
 
