@@ -1,35 +1,34 @@
-1-) For the first option it is expected in Android and frontend backend web development, It is not expected IOS but it can be considered as an alternative of Android if the group members fix up on. Frontend and Android should native not one code for the two platform. 
+1-) For the first option it is expected in Android and frontend backend web development, IOS is not expected but it can be considered as an alternative of Android if the group members fix up on. Frontend and Android should be native not just one code for the two platforms. 
 
-2-) Customer profiles don't need to seem by any one. Admins can see, also vendors profiles should be open. 
+2-) Customer profiles don't need to seem by any one except admins. Vendors' profiles should be open. 
 
-3-) One can send message for who already buy something from they. Customer can not write comment for another customer. Also after product delivered no need to write a message(optional)
+3-) A vendor can send message to a customer only after the customer purchased something from him/her. A customer cannot write comment for another customer. In addition, there is no need to write a message after the product delivery. (optional)
 
-4-) Two different sign up needed. Privacy act must be considered both while sign up and while payment. 
+4-) Two different sign-ups are needed. Privacy act must be considered both when signing up and making payment. 
 
-5-)Admins can comment when there is a problem between vendors and customers. Admin can delete an offensive comment, can ban both customers and vendors in the case of recurring problem. First the money goes the platforms account after customer confirmation transaction to the vendors account can be done. After 3 days transaction done automatically.  
+5-) Admins can comment if there is a problem between vendors and customers. Admins can delete an offensive comment, can ban both customers and vendors in the case of recurring problems. First, the money goes the platforms account after customer confirmation transaction to the vendors account can be done. After 3 days transaction done automatically.  
 
-6-) It is semantic search, yes. Based on old searches and other customers which lists. 
+6-) It is semantic search, yes. Based on old searches and choices of other customers having similar interests. 
 
 7-) Customers payment infos can be random considering the real slots, for example 17 digits. It is okay to save or not, optional. Need a confirmation to save. Address is also optional. No need to take the address when sign up, take it in payment. Vendors need to write their address while signing up. Vendors can enter more then one address information. 
 
-8-) Just one is enough. Optional EFT vs. Paying at the door is no needed. 
+8-) Just one is enough. Optional EFT vs. Paying at the door is not appropriate for us. 
 
-9-) User can delete her informations. 
-
+9-) A user should be able to delete his/her information. 
 
 10-) Sufficient amount of time.
 
 11-) In process state one can cancel the order. Also vendors can cancel too but for the essential reasons. Admin should interfere in the case of too much cancel. 
 
-12-) Computer, home, garden etc. Anything can be shipped. 
+12-) Computers, household appliances, gardening tools etc. Anything that can be shipped. 
 
 13-) Admins are the responsible ones. 
 
 14-) Why not both.
 
-15-) Yes, customer confirmation needed. 
+15-) Yes, customer confirmation is needed. 
 
-16-) English needed, others are optional.  
+16-) English is needed, others are optional.  
 
 17-) Customers can open ticket to the admins in the case of a problem. 
 
