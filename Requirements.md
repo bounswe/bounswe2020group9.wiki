@@ -69,40 +69,38 @@
 ### 1.1.9. Buying
 * **1.1.9.1.** Customers shall be able to buy the products in their cart by proceeding to the ‘Payment’ page.
 * **1.1.9.2.** Customers shall provide valid payment information and shipping address in order to complete the payment.
-* **1.1.9.3.** Customers should be able to select their address as the shipping address.
+* **1.1.9.3.** Customers shall be able to save their payment and shipping information for future use. These information are private, can be seen only by the customer.
+* **1.1.9.4.** Customers should be able to select their address as the shipping address.
 
 ### 1.1.10. Vendor Profile
-* **1.1.10.1.** Vendors shall have a profile page that provides all sufficient information about the vendor: name, address, products.
+* **1.1.10.1.** Vendors shall have a profile page that provides all sufficient information about the vendor: name, address, products, rating, comments made to their products.
 * **1.1.10.2.** Customers and guests shall be able to see all the products of the vendor in his profile. And they shall be able to reach a certain product page via the vendor’s profile.
 
 ### 1.1.11. Selling
 * **1.1.11.1.** Vendors shall be able to put their products on their profile by providing all the information which is given to the customers and which is displayed on the product’s page.
 * **1.1.11.2.** Vendors shall be able to receive an order with all sufficient information: customer name, address and product IDs.
 
-### 1.1.12. Recommendations
-* **1.1.12.1.** Customers shall be able to get recommendations based on their interactions on the platform.
+### 1.1.12. Orders (Customers)
+* **1.1.12.1.** Customers shall have an ‘Orders’ page. On this page, customers shall be able to follow their orders.
+* **1.1.12.2.** Customers shall be able to see their active orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; estimated delivery time.
+* **1.1.12.3.** Customers shall be able to cancel their active orders.
+* **1.1.12.4.** Customers shall be able to see their delivered orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; delivery time.
+* **1.1.12.5.** Customers shall be able to return their delivered orders.
 
-### 1.1.13. Orders (Customers)
-* **1.1.13.1.** Customers shall have an ‘Orders’ page. On this page, customers shall be able to follow their orders.
-* **1.1.13.2.** Customers shall be able to see their active orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; estimated delivery time.
-* **1.1.13.3.** Customers shall be able to cancel their active orders.
-* **1.1.13.4.** Customers shall be able to see their delivered orders with the following information: order id; products with their image, their label, their price, and the vendors; total price; order time; delivery time.
-* **1.1.13.5.** Customers shall be able to return their delivered orders.
+### 1.1.13. Orders (Vendors)
+* **1.1.13.1.** Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
+* **1.1.13.2.** Vendors should be able to modify the order status as ‘in preparation’,‘cancelled’ ,‘shipped’ and ‘delivered’.
+* **1.1.13.3.** Vendors shall be able to cancel an order during the order processing stage in case of a problem.
+* **1.1.13.4.** Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
+* **1.1.13.5.** Vendors shall be able to communicate with the platform admins about a certain order.
 
-### 1.1.14. Orders (Vendors)
-* **1.1.14.1.** Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
-* **1.1.14.2.** Vendors should be able to modify the order status as ‘in preparation’,‘cancelled’ ,‘shipped’ and ‘delivered’.
-* **1.1.14.3.** Vendors shall be able to cancel an order during the order processing stage in case of a problem.
-* **1.1.14.4.** Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
-* **1.1.14.5.** Vendors shall be able to communicate with the platform admins about a certain order.
+### 1.1.14. Notification
+* **1.1.14.1.** Customers shall be able to choose to get notifications for price changes of a certain product.
+* **1.1.14.2.** Customers shall be able to set alerts for a certain price of a certain product. Customers shall be notified if the price of that product goes below the chosen amount.
 
-### 1.1.15. Notification
-* **1.1.15.1.** Customers shall be able to choose to get notifications for price changes of a certain product.
-* **1.1.15.2.** Customers shall be able to set alerts for a certain price of a certain product. Customers shall be notified if the price of that product goes below the chosen amount.
-
-### 1.1.16. Admin Panel
-* **1.1.16.1.** Admins shall have an admin panel to administrate the platform.
-* **1.1.16.2.** Admins shall be able to communicate with vendors about orders. 
+### 1.1.15. Admin Panel
+* **1.1.15.1.** Admins shall have an admin panel to administrate the platform.
+* **1.1.15.2.** Admins shall be able to communicate with vendors about orders. 
 
 ## 1.2. System Requirements
  
@@ -130,8 +128,6 @@
 ### 1.2.5. Interactions
 * **1.2.5.1.** The system shall let customers and vendors communicate via direct messaging mechanism.
 * **1.2.5.2.** The system shall provide a messaging mechanism for vendors to communicate with admins about an order or a product.
-
-
 
 # 2. Non-Functional Requirements
 
