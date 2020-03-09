@@ -30,6 +30,7 @@
 * **1.1.1.2.** Guests shall be able to sign up either as a vendor or a customer.
 * **1.1.1.3.** Guests who want to register as a vendor are also be expected to specify the location of their store through Google Maps.
 * **1.1.1.4.** Guests should be able to sign up with their Google account.
+* **1.1.1.5.** Users shall be able to delete their accounts.
 
 ### 1.1.2. Sign In
 * **1.1.2.1.** Customers and vendors shall be able to sign in with their email address and password.
