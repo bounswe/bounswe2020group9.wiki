@@ -57,21 +57,21 @@ Today, Erdal has the capacity to sell to more than 300 people per day. There are
 18. Then, he shipped the new product to the right address.
 
 ## Accepted Criteria: ## 
-1. 1.1.2.2
-2. 1.1.3.1
-3. 1.1.3.3
-4. 1.1.11.1
-5. 1.1.14.1
-6. 1.1.14.2
-7. 1.1.14.3
-8. 1.1.14.4
-9. 1.1.14.5
-10. 1.2.4.3
-11. 1.2.4.4
-12. 1.2.5.1
-13. 1.2.5.2
-14. 2.1.1
-15. 2.1.3
-16. 2.3.4
+1. 1.1.2.2 Guests shall be able to sign up either as a vendor or a customer.
+2. 1.1.3.1. Customers shall be able to communicate with vendors via a direct messaging system. Vendors shall be able to receive the messages and answer the customers.
+3. 1.1.3.3. Customers and vendors shall be able to see and manage their direct messages on the ‘Messages’ page.
+4. 1.1.11.1. Vendors shall be able to put their products on their profile by providing all the information which is given to the customers and which is displayed on the product’s page.
+5. 1.1.14.1. Vendors shall have an ‘Orders’ page. In this page, vendors shall be able to see their active orders with the following information: order id; products with their image, their label/id, their price; total price; order time.
+6. 1.1.14.2. Vendors should be able to modify the order status as ‘in preparation’,‘cancelled’ ,‘shipped’ and ‘delivered’.
+7. 1.1.14.3. Vendors shall be able to cancel an order during the order processing stage in case of a problem.
+8. 1.1.14.4. Vendors shall be able to see their delivered orders with the information of the orders: order id; products with their image, their label/id, their price; total price; order time.
+9. 1.1.14.5. Vendors shall be able to communicate with the platform admins about a certain order.
+10. 1.2.4.3. The system shall be able to notify the vendors if an active order to buy their product is cancelled by the customer.
+11. 1.2.4.4. The system shall be able to notify the vendors if admins report a problem about selling
+12. 1.2.5.1. The system shall let customers and vendors communicate via direct messaging mechanism.
+13. 1.2.5.2. The system shall provide a messaging mechanism for vendors to communicate with admins about an order or a product.
+14. 2.1.1. The platform shall work as a web site via modern web browsers.
+15. 2.1.3. The platform should be in English.
+16. 2.3.4. Admins can keep track of transaction in case of a problem
 
  
