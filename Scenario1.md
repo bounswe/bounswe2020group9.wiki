@@ -33,7 +33,7 @@ Today, Erdal has the capacity to sell to more than 300 people per day. There are
 2. He confronted the sign-in page. 
 ![login](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/login%202.png)
 3. He signed in with his Google account.
-4. He entered to his own profile and added a new product that he bought newly from the wholeseller.
+4. He entered to his own profile and added a new product that he bought newly from the wholesaler.
 ![add-product](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/add%20product.png)
 5. He saw a notification and clicked on it, then he visited the Orders page. 
 ![orders](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Mockups/Scenario1/order%20details%204.png)
