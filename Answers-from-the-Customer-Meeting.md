@@ -1,12 +1,12 @@
-1-) For the first option it is expected in Android and frontend backend web development, IOS is not expected but it can be considered as an alternative of Android if the group members fix up on. Frontend and Android should be native not just one code for the two platforms. 
+1-) For the first option you are expected to do Android and frontend backend web development, IOS is not expected but it can be considered as an alternative of Android if the group members fix up on. Frontend and Android should be native not just one code for the two platforms. 
 
 2-) Customer profiles don't need to seem by any one except admins. Vendors' profiles should be open. 
 
-3-) A vendor can send message to a customer only after the customer purchased something from him/her. A customer cannot write comment for another customer. In addition, there is no need to write a message after the product delivery. (optional)
+3-) A vendor can send message to a customer only after the customer purchased something from him/her. A customer shouldn't be able to leave comment for another customer. In addition, there is no need to write a message after the product delivery. (optional)
 
 4-) Two different sign-ups are needed. Privacy act must be considered both when signing up and making payment. 
 
-5-) Admins can comment if there is a problem between vendors and customers. Admins can delete an offensive comment, can ban both customers and vendors in the case of recurring problems. First, the money goes the platforms account after customer confirmation transaction to the vendors account can be done. After 3 days transaction done automatically.  
+5-) Admins can comment if there is a problem between vendors and customers. Admins can delete an offensive comment, can ban both customers and vendors in the case of recurring problems. First, the money goes the platform's account. Transaction is completed and the money is transferred to the vendor's account only after the customer confirming the transaction. In case of no reply from the customer for 3 days, transaction will considered to be approved automatically.
 
 6-) It is semantic search, yes. Based on old searches and choices of other customers having similar interests. 
 
@@ -18,9 +18,9 @@
 
 10-) Sufficient amount of time.
 
-11-) In process state one can cancel the order. Also vendors can cancel too but for the essential reasons. Admin should interfere in the case of too much cancel. 
+11-) In process state one can cancel the order. In addition vendors can cancel too but only for essential reasons. Admin should interfere in case of too much cancel. 
 
-12-) Computers, household appliances, gardening tools etc. Anything that can be shipped. 
+12-) Computers, household appliances, gardening tools etc. Anything that can be shipped. (e.g. Cars and houses are not appropriate.)
 
 13-) Admins are the responsible ones. 
 
@@ -34,7 +34,7 @@
 
 18-) Yes
 
-19-) Vendor rate, comments coming to the vendors products 
+19-) Vendor rate, comments coming to the vendors' products 
 
 20-) Yes
 
