@@ -10,7 +10,7 @@
 * [ ] Fırat Bulut
 * [x] Hasan Demirkıran
 * [x] Muhsin Etki
-* [ ] Beste Göger
+* [x] Beste Göger
 * [ ] Mehmet Berk Kemaloğlu
 * [x] Halil İbrahim Orhan
 * [ ] Ahmet Bilal Uçan
