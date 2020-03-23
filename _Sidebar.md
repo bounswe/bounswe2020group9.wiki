@@ -18,6 +18,7 @@
 - [Meeting #2 - 20.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%232---20.02.2020)
 - [Meeting #3 - 27.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%233---27.02.2020)
 - [Meeting #4 - 05.03.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%234---05.03.2020)
+- [Meeting #5 - 12.03.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%235---12.03.2020)
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
 - [Useful Info](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
@@ -30,3 +31,4 @@
 - [User Scenario 1](https://github.com/bounswe/bounswe2020group9/wiki/Scenario1)
 - [User Scenario 2](https://github.com/bounswe/bounswe2020group9/wiki/Scenario2)
 - [User Scenario 3](https://github.com/bounswe/bounswe2020group9/wiki/Scenario3)
+- [Class Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Class-Diagram)
