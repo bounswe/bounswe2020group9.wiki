@@ -1,10 +1,24 @@
-Rate vendor: 
-
-![ratevendor_](https://user-images.githubusercontent.com/43812957/77475288-a047dc80-6e29-11ea-820b-b75a75d6dd27.png)
-***
 Ban User:
 
 <img width="825" alt="ban user" src="https://user-images.githubusercontent.com/43812957/77475560-10566280-6e2a-11ea-962d-17edc6fe782c.png">
+
+***
+
+Filter:
+
+![Filter](https://user-images.githubusercontent.com/43812957/77475715-472c7880-6e2a-11ea-83b2-07115b8967bb.png)
+
+***
+
+Rate vendor: 
+
+![ratevendor_](https://user-images.githubusercontent.com/43812957/77475288-a047dc80-6e29-11ea-820b-b75a75d6dd27.png)
+
+***
+
+Search:
+
+![search](https://user-images.githubusercontent.com/43812957/77475749-56132b00-6e2a-11ea-8920-f32e301d745d.png)
 
 ***
 
@@ -23,18 +37,6 @@ Comment to Vendor:
 Remove From Cart:
 
 ![removeFromCart](https://user-images.githubusercontent.com/43812957/77475667-3b40b680-6e2a-11ea-995d-06b837f56847.png)
-
-***
-
-Filter:
-
-![Filter](https://user-images.githubusercontent.com/43812957/77475715-472c7880-6e2a-11ea-83b2-07115b8967bb.png)
-
-***
-
-Search:
-
-![search](https://user-images.githubusercontent.com/43812957/77475749-56132b00-6e2a-11ea-8920-f32e301d745d.png)
 
 ***
 
