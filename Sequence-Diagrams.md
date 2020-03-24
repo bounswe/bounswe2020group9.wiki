@@ -1,3 +1,11 @@
+***
+
+Add to List:
+
+![add to list](https://user-images.githubusercontent.com/43812957/77475422-dab17980-6e29-11ea-80a2-a87f788f12e5.png)
+
+***
+
 Ban User:
 
 <img width="825" alt="ban user" src="https://user-images.githubusercontent.com/43812957/77475560-10566280-6e2a-11ea-962d-17edc6fe782c.png">
@@ -19,12 +27,6 @@ Rate vendor:
 Search:
 
 ![search](https://user-images.githubusercontent.com/43812957/77475749-56132b00-6e2a-11ea-8920-f32e301d745d.png)
-
-***
-
-Add to List:
-
-![add to list](https://user-images.githubusercontent.com/43812957/77475422-dab17980-6e29-11ea-80a2-a87f788f12e5.png)
 
 ***
 
