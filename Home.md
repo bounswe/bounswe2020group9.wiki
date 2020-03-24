@@ -12,6 +12,8 @@ Hello and welcome to our GitHub Wiki Page.
 - [Customer Meeting](https://github.com/bounswe/bounswe2020group9/wiki/Answers-from-the-Customer-Meeting)
 - [Class Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Use-Case-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2020group9/wiki/Sequence-Diagrams)
+
 
 ## Additional Researches
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
