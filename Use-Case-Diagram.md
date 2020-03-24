@@ -1,5 +1,3 @@
-Here is our Use Case Diagram:
+## UML Use Case Diagram
 
-[UseCaseDiagram.vpd.pdf](https://github.com/bounswe/bounswe2020group9/files/4376045/UseCaseDiagram.vpd.pdf)
-
-![UseCaseDiagram vpd-1](https://user-images.githubusercontent.com/43812957/77441882-0406e100-6dfb-11ea-9586-0401bdda8406.jpg)
+![UseCaseDiagram](https://user-images.githubusercontent.com/28920910/77445396-17677b80-6dfe-11ea-891a-229646e806aa.png)
