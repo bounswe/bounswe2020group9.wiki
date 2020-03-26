@@ -1,5 +1,10 @@
 ***
 
+Login via username:
+
+![login via username](https://files.slack.com/files-pri/TU3ERSM1U-F010S6Q61QD/login.png?pub_secret=05c32abe6c)
+***
+
 Add to List:
 
 ![add to list](https://user-images.githubusercontent.com/43812957/77475422-dab17980-6e29-11ea-80a2-a87f788f12e5.png)
