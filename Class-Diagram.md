@@ -2,4 +2,4 @@ Here is our Class Diagram:
 
 [Moqup Link](https://app.moqups.com/3AZFs9xIMs/view/page/aa458c046)
 
-![2020Spring_cmpe352g9_ClassDiagram](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Class_Diagram_v3.png)
+![2020Spring_cmpe352g9_ClassDiagram](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Class_Diagram_v4.png)
