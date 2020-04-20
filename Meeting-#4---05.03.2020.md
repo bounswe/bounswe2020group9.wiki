@@ -40,11 +40,11 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	|  Şadi	|  09.03.2019 23.59	|
-|  2	|  Customer Meeting Documentation |  Muhsin, Hasan	| 09.03.2019 23.59 	|
-|  3	|  Functional Requirements  Revision     |  Fırat 	|  09.03.2019 23.59	|
-|  4	|  Non-functional Requirements Revision	|  Ahmet, İbrahim	|  09.03.2019 23.59	|
-|  5	|  Scenario-Mockup 1 Review	        |  Alcan	|  09.03.2019 23.59	|
-|  6	|  Scenario-Mockup 2 Review             |  Mehmet 	|  09.03.2019 23.59	|
-|  7	|  Scenario-Mockup 3 Review             |  Ömer	|  09.03.2019 23.59	|
-|  8	|    Requirements Review 	|  Everyone	   | 09.03.2019 23.59	|
-|  9	|    Customer Meeting Answers Review 	|  Everyone	   | 09.03.2019 23.59	|
+|  2	|  Customer Meeting Documentation |  Muhsin, Hasan	| 09.03.2020 23.59 	|
+|  3	|  Functional Requirements  Revision     |  Fırat 	|  09.03.2020 23.59	|
+|  4	|  Non-functional Requirements Revision	|  Ahmet, İbrahim	|  09.03.2020 23.59	|
+|  5	|  Scenario-Mockup 1 Review	        |  Alcan	|  09.03.2020 23.59	|
+|  6	|  Scenario-Mockup 2 Review             |  Mehmet 	|  09.03.2020 23.59	|
+|  7	|  Scenario-Mockup 3 Review             |  Ömer	|  09.03.2020 23.59	|
+|  8	|    Requirements Review 	|  Everyone	   | 09.03.2020 23.59	|
+|  9	|    Customer Meeting Answers Review 	|  Everyone	   | 09.03.2020 23.59	|
