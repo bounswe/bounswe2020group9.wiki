@@ -32,11 +32,11 @@
 
 17-) Customers can open ticket to the admins in the case of a problem. 
 
-18-) Yes
+18-) Yes.
 
 19-) Vendor rate, comments coming to the vendors' products 
 
-20-) Yes
+20-) Yes.
 
 21-) Yes but not google ads. Ads in application itself.  
 
