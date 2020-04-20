@@ -36,7 +36,7 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	|  Şadi	|  20.04.2020 23.59	|
-|  2	|  Project Plan |  Everyone	| 21.04.2020 10.00 	|
-|  3	|  Responsibility Assignment Matrix |  Everyone	| 21.04.2020 10.00 	|
+|  1	|  Meeting Notes	|  Şadi,Alcan	|  21.04.2020 10.00	|
+|  2	|  Write the project plan |  Everyone	| 21.04.2020 10.00 	|
+|  3	|  Creating Gantt Chart |  Everyone	| 21.04.2020 10.00 	|
 
