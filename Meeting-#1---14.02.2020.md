@@ -39,10 +39,10 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	|  Beste	|  17.02.2019 23.59	|
-|  2	|  Wiki Homepage	|  İbrahim, Ahmet, Şadi	| 17.02.2019 23.59 	|
-|  3	|  Readme page  	|  Mehmet 	   | 17.02.2019 23.59	|
-|  4	|  Communication Plan	|  Muhsin	|  17.02.2019 23.59	|
-|  5	|  Issues	        |  Fırat	|  17.02.2019 23.59	|
-|  6	|  Slack	        |  Ömer	        |  17.02.2019 23.59	|
-|  7	|  GitHub Research	|  Everyone	|  17.02.2019 23.59	|
+|  1	|  Meeting Notes	|  Beste	|  17.02.2020 23.59	|
+|  2	|  Wiki Homepage	|  İbrahim, Ahmet, Şadi	| 17.02.2020 23.59 	|
+|  3	|  Readme page  	|  Mehmet 	   | 17.02.2020 23.59	|
+|  4	|  Communication Plan	|  Muhsin	|  17.02.2020 23.59	|
+|  5	|  Issues	        |  Fırat	|  17.02.2020 23.59	|
+|  6	|  Slack	        |  Ömer	        |  17.02.2020 23.59	|
+|  7	|  GitHub Research	|  Everyone	|  17.02.2020 23.59	|
