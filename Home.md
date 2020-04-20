@@ -13,7 +13,7 @@ Hello and welcome to our GitHub Wiki Page.
 - [Class Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Use-Case-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2020group9/wiki/Sequence-Diagrams)
-- [Project Plan] (https://github.com/bounswe/bounswe2020group9/blob/master/Media/Rezillik.png)
+- [Project Plan](https://github.com/bounswe/bounswe2020group9/blob/master/Media/Rezillik.png)
 
 
 ## Additional Researches
