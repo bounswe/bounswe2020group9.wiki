@@ -37,4 +37,6 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	|  Şadi	|  20.04.2020 23.59	|
-|  2	|  Responsibility Assignment Matrix |  Everyone	| 21.04.2020 10.00 	|
+|  2	|  Project Plan |  Everyone	| 20.04.2020 10.00 	|
+|  3	|  Responsibility Assignment Matrix |  Everyone	| 21.04.2020 10.00 	|
+
