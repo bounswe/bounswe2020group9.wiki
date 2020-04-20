@@ -41,14 +41,14 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	|  Şadi	|  02.03.2019 23.59	|
-|  2	|  Communication Plan Review |  Muhsin	| 02.03.2019 23.59 	|
-|  3	|  Personal Wikipage Review     |  Fırat 	|  02.03.2019 23.59	|
-|  4	|  Non-functional Requirements Review	|  Ömer	|  02.03.2019 23.59	|
-|  5	|  Setting up meeting for further questions about requirement elicitation	|  İbrahim Orhan	|  02.03.2019 23.59	|
-|  6	|  Setting up Slack channel	        |  Ömer	|  02.03.2019 23.59	|
-|  7	|   Requirements Review     |  Beste 	|  02.03.2019 23.59	|
-|  8	|  Scenario-Mockup 1 (Supplier-Cargo problem)	        |  Alcan, Hasan, İbrahim 	|  02.03.2019 23.59	|
-|  9	|  Scenario-Mockup 2 (Customer-searching a product and recommendation)	        |  Beste, Şadi, Fırat, Mehmet 	|  02.03.2019 23.59	|
-|  10	|  Scenario-Mockup 3 (Customer-Returning of a product)	        |  Ömer, Ahmet, Muhsin	|  02.03.2019 23.59	|
-|  11	|    Project Name and Logo Discussion	|  Everyone	   | 02.03.2019 23.59	|
+|  1	|  Meeting Notes	|  Şadi	|  02.03.2020 23.59	|
+|  2	|  Communication Plan Review |  Muhsin	| 02.03.2020 23.59 	|
+|  3	|  Personal Wikipage Review     |  Fırat 	|  02.03.2020 23.59	|
+|  4	|  Non-functional Requirements Review	|  Ömer	|  02.03.2020 23.59	|
+|  5	|  Setting up meeting for further questions about requirement elicitation	|  İbrahim Orhan	|  02.03.2020 23.59	|
+|  6	|  Setting up Slack channel	        |  Ömer	|  02.03.2020 23.59	|
+|  7	|   Requirements Review     |  Beste 	|  02.03.2020 23.59	|
+|  8	|  Scenario-Mockup 1 (Supplier-Cargo problem)	        |  Alcan, Hasan, İbrahim 	|  02.03.2020 23.59	|
+|  9	|  Scenario-Mockup 2 (Customer-searching a product and recommendation)	        |  Beste, Şadi, Fırat, Mehmet 	|  02.03.2020 23.59	|
+|  10	|  Scenario-Mockup 3 (Customer-Returning of a product)	        |  Ömer, Ahmet, Muhsin	|  02.03.2020 23.59	|
+|  11	|    Project Name and Logo Discussion	|  Everyone	   | 02.03.2020 23.59	|
