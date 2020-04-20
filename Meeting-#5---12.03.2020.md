@@ -35,8 +35,8 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	|  Hasan	|  17.03.2019 23.59	|
-|  2	|  Use Case Diagram |  Hasan, Beste	| 16.03.2019 23.59 	|
-|  3	|  Class Diagram     |  İbrahim, Fırat, Ömer, Muhsin 	|  15.03.2019 23.59	|
-|  4	|  Sequence Diagrams	|  Alcan, Şadi, Ahmet Bilal, Mehmet    |  17.03.2019 23.59	|
-|  5	|    Requirements and Scenarios Review 	|  Everyone	   | 17.03.2019 23.59	|
+|  1	|  Meeting Notes	|  Hasan	|  17.03.2020 23.59	|
+|  2	|  Use Case Diagram |  Hasan, Beste	| 16.03.2020 23.59 	|
+|  3	|  Class Diagram     |  İbrahim, Fırat, Ömer, Muhsin 	|  15.03.2020 23.59	|
+|  4	|  Sequence Diagrams	|  Alcan, Şadi, Ahmet Bilal, Mehmet    |  17.03.2020 23.59	|
+|  5	|    Requirements and Scenarios Review 	|  Everyone	   | 17.03.2020 23.59	|
