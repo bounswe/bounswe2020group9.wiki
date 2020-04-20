@@ -39,7 +39,7 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	|  Şadi	|  09.03.2019 23.59	|
+|  1	|  Meeting Notes	|  Şadi	|  09.03.2020 23.59	|
 |  2	|  Customer Meeting Documentation |  Muhsin, Hasan	| 09.03.2020 23.59 	|
 |  3	|  Functional Requirements  Revision     |  Fırat 	|  09.03.2020 23.59	|
 |  4	|  Non-functional Requirements Revision	|  Ahmet, İbrahim	|  09.03.2020 23.59	|
