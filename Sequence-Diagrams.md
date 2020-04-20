@@ -11,15 +11,15 @@ Add to List:
 
 ***
 
-Ban User:
-
-<img width="825" alt="ban user" src="https://user-images.githubusercontent.com/43812957/77475560-10566280-6e2a-11ea-962d-17edc6fe782c.png">
-
-***
-
 Filter:
 
 ![Filter](https://user-images.githubusercontent.com/43812957/77475715-472c7880-6e2a-11ea-83b2-07115b8967bb.png)
+
+***
+
+Ban User:
+
+<img width="825" alt="ban user" src="https://user-images.githubusercontent.com/43812957/77475560-10566280-6e2a-11ea-962d-17edc6fe782c.png">
 
 ***
 
