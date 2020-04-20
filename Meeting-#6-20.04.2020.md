@@ -27,10 +27,10 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Assignment Discussion**  | Examined the assignment and shared work to do.   |
-| **2- Project Libre**  | Examined the program and get familiar with it for our planning.   | 
-| **2- Project Plan**  | Discussed what we did and what we will do about the project.    | 
-| **3- Feedbacks**  |  Discussed feedbacks for diagrams.  |
+| **1- Assignment Discussion**  | Examined the assignment and shared work to do. Decided that we are going to prepare the project plan collectively via our Discord channel.   |
+| **2- Project Libre**  | Examined the program and got familiar with it for our planning process.   | 
+| **3- Project Plan**  | Discussed what we did up until now and what we will do about the project. Created a Google Sheets file and filled the plan draft. Then, transferred the final version to Project Libre.  | 
+| **4- Feedbacks**  |  Discussed feedbacks for diagrams.  |
 
 ###  Actions
 ***
