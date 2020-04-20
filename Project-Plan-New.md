@@ -1,1 +1,0 @@
-![rezillik](https://user-images.githubusercontent.com/43812957/79794417-e164db00-835a-11ea-94cf-33c76597f9c3.png)
