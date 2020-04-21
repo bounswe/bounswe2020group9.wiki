@@ -3,6 +3,7 @@
 **Date**: 20.04.2020
 <br>**Time**: 18:00 
 <br>**Location**: Discord Channel
+<br>**Duration**: 5 hours
 
 ###  Attendees
 ***
