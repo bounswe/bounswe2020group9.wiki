@@ -48,7 +48,7 @@ Add to Cart:
 
 Comment on Product:
 
-![comment on product](https://user-images.githubusercontent.com/43812957/77475816-6fb47280-6e2a-11ea-8aef-e0564aa04672.png)
+![comment on product](https://github.com/bounswe/bounswe2020group9/blob/master/Media/add-comment-squence.png)
 
 ***
 
