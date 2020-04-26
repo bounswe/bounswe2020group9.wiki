@@ -40,15 +40,9 @@ Comment to Vendor:
 
 ***
 
-Remove From Cart:
-
-![removeFromCart](https://user-images.githubusercontent.com/43812957/77475667-3b40b680-6e2a-11ea-995d-06b837f56847.png)
-
-***
-
 Add to Cart:
 
-![addToCart](https://user-images.githubusercontent.com/43812957/77475785-62978380-6e2a-11ea-8b84-90601b44a49d.png)
+![addToCart](https://github.com/bounswe/bounswe2020group9/blob/master/Media/add-tocart-sequence-diagram.png)
 
 ***
 
