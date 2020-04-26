@@ -22,12 +22,6 @@ Ban User:
 
 ***
 
-Rate vendor: 
-
-![ratevendor_](https://user-images.githubusercontent.com/43812957/77475288-a047dc80-6e29-11ea-820b-b75a75d6dd27.png)
-
-***
-
 Search:
 
 ![search](https://github.com/bounswe/bounswe2020group9/blob/master/Media/sequence-diagram-search.png)
