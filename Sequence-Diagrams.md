@@ -1,25 +1,24 @@
 ***
-
 Login via username:
 
-![login via username](https://files.slack.com/files-pri/TU3ERSM1U-F010S6Q61QD/login.png?pub_secret=05c32abe6c)
+![login via username](https://user-images.githubusercontent.com/23438455/80304103-bba55f00-87bc-11ea-9a61-c895397d1c00.png)
 ***
 
 Add to List:
 
-![add to list](https://user-images.githubusercontent.com/43812957/77475422-dab17980-6e29-11ea-80a2-a87f788f12e5.png)
+![add to list](https://user-images.githubusercontent.com/23438455/80303856-82202400-87bb-11ea-840c-b4f32668deb5.png)
 
 ***
 
 Filter:
 
-![Filter](https://user-images.githubusercontent.com/43812957/77475715-472c7880-6e2a-11ea-83b2-07115b8967bb.png)
+![Filter](https://user-images.githubusercontent.com/23438455/80303852-7fbdca00-87bb-11ea-8973-906dd1246174.png)
 
 ***
 
 Ban User:
 
-<img width="825" alt="ban user" src="https://user-images.githubusercontent.com/43812957/77475560-10566280-6e2a-11ea-962d-17edc6fe782c.png">
+<img width="825" alt="ban user" src="https://user-images.githubusercontent.com/23438455/80303854-81878d80-87bb-11ea-8b05-0c34eb8f5169.png">
 
 ***
 
