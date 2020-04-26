@@ -21,6 +21,8 @@
 - [Meeting #5 - 12.03.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%235---12.03.2020)
 - [Meeting #6 - 20.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%236-20.04.2020)
 - [Meeting #7 - 23.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%237---23.04.2020)
+- [Meeting #8 - 26.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%238--26.04.2020)
+
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
 - [Useful Info](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
