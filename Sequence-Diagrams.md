@@ -52,9 +52,9 @@ Comment on Product:
 
 ***
 
-Add to Product:
+Add New Product:
 
-![addProduct](https://user-images.githubusercontent.com/43812957/77475857-8064e880-6e2a-11ea-987e-45cef7e4cb46.png)
+![addProduct](https://github.com/bounswe/bounswe2020group9/blob/master/Media/approve-prod-sequence-dia.png)
 
 
 
