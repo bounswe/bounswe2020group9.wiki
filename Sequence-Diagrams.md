@@ -30,7 +30,7 @@ Rate vendor:
 
 Search:
 
-![search](https://user-images.githubusercontent.com/43812957/77475749-56132b00-6e2a-11ea-8920-f32e301d745d.png)
+![search](https://github.com/bounswe/bounswe2020group9/blob/master/Media/sequence-diagram-search.png)
 
 ***
 
