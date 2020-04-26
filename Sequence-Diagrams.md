@@ -50,6 +50,9 @@ Add New Product:
 
 ![addProduct](https://github.com/bounswe/bounswe2020group9/blob/master/Media/approve-prod-sequence-dia.png)
 
+***
 
+Vendor Cancels 2nd to Last Received Order:
 
+![cancel2nd](https://github.com/bounswe/bounswe2020group9/blob/master/Media/cancel-2nd-order.png)
 
