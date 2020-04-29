@@ -29,7 +29,7 @@
 |-|-|
 | **1- Milestone 1**  | A Latex project is created on Overleaf. The tasks are divided as writing the summary, listing and evaluation of deliverables, evaluation of tools and processes.|
 | **2- Project Plan and RAM**  | The status of project plan is discussed and RAM is updated. | 
-| **3- Next Meeting**  | Next meeting is scheduled for 29.04.2020, 21:00.|
+| **3- Next Meeting**  | Next meeting is scheduled for 06.05.2020, 21:00.|
 
 ###  Actions
 ***
