@@ -36,4 +36,6 @@
 - [User Scenario 2](https://github.com/bounswe/bounswe2020group9/wiki/Scenario2)
 - [User Scenario 3](https://github.com/bounswe/bounswe2020group9/wiki/Scenario3)
 - [Class Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Class-Diagram)
+- [Use Case Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Use-Case-Diagram)
+- [Sequence Diagrams](https://github.com/bounswe/bounswe2020group9/wiki/Sequence-Diagrams)
 - [Project Plan](https://github.com/bounswe/bounswe2020group9/wiki/Project-Plan)
