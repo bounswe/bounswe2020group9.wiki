@@ -35,6 +35,7 @@
 - [User Scenario 1](https://github.com/bounswe/bounswe2020group9/wiki/Scenario1)
 - [User Scenario 2](https://github.com/bounswe/bounswe2020group9/wiki/Scenario2)
 - [User Scenario 3](https://github.com/bounswe/bounswe2020group9/wiki/Scenario3)
+- [Customer Meeting](https://github.com/bounswe/bounswe2020group9/wiki/Answers-from-the-Customer-Meeting)
 - [Class Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Class-Diagram)
 - [Use Case Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Use-Case-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2020group9/wiki/Sequence-Diagrams)
