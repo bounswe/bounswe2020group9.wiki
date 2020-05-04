@@ -42,32 +42,32 @@ Edna had a bad day, all her customers were rude to her today. She saw the notifi
 
 ![Guest Home](https://user-images.githubusercontent.com/44210081/75713401-ca025d80-5cda-11ea-8b6c-5d3906556671.png)
 
-2. He clicks on the login button.
+3. He clicks on the login button.
 
 ![Login Home](https://user-images.githubusercontent.com/44210081/75713409-cbcc2100-5cda-11ea-8981-63c290ab7f3e.png)
 
-3. He enters his username and password, logs into his account.
+4. He enters his username and password, logs into his account.
 
 ![Clark Home](https://user-images.githubusercontent.com/44210081/75713411-cd95e480-5cda-11ea-9f85-06b8491897b0.png)
 
-4. He clicks on the My Orders tab.
+5. He clicks on the My Orders tab.
 
 ![Clark My Orders](https://user-images.githubusercontent.com/44210081/75713413-cec71180-5cda-11ea-8077-9fd00767cd1c.png)
 
 
-5. He then proceeds to cancel the order #34578, Red cape, clicks on the cancel button.
+6. He then proceeds to cancel the order #34578, Red cape, clicks on the cancel button.
 
 ![Clark Cancel Confirmation](https://user-images.githubusercontent.com/44210081/75713423-d090d500-5cda-11ea-80a9-430687877620.png)
 
-6. He confirms the cancellation.
+7. He confirms the cancellation.
 
 ![Clark Succesfully Cancelled the order](https://user-images.githubusercontent.com/44210081/75713428-d2f32f00-5cda-11ea-80d2-e8400a853ca9.png)
 
-7. Cancellation request confirmed by the mobile application Bazaar.
+8. Cancellation request confirmed by the mobile application Bazaar.
 
-8. Regarding this situation, the vendor was notified.
+9. Regarding this situation, the vendor was notified.
 
-9. Money return transactions have been made successfully.
+10. Money return transactions have been made successfully.
 
 
 ### Vendor Section: ###
