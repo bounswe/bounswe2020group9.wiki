@@ -1,6 +1,7 @@
 |PURPOSE|WHO|WHEN|WHERE|CHANNEL |
 |-----|---|----|-------|-------|
 |Weekly Meeting & Assignments|All Team Members|Thursday / 13:00|BM- Student Lounge |Face-to-Face|
+|Weekly Meeting & Assignments|All Team Members|During Pandemic|Discord|Online|
 |Tracking Issues and Tasks|All Team Members|Any Time|GitHub|Online|
 |Progress Tracking|All Team Members|Any Time|Slack|Online|
 |Urgent Communication|Some Team Members|Whenever Needed|WhatsApp|Online|
