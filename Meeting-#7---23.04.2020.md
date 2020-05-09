@@ -10,7 +10,7 @@
 * [x] Ömer Cihan Benzer
 * [ ] Fırat Bulut
 * [x] Hasan Demirkıran
-* [ ] Muhsin Etki
+* [x] Muhsin Etki
 * [ ] Beste Göger
 * [x] Mehmet Berk Kemaloğlu
 * [x] Halil İbrahim Orhan
