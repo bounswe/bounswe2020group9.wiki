@@ -14,7 +14,7 @@
 * [x] Halil İbrahim Orhan
 * [x] Ahmet Bilal Uçan
 * [x] Emine Alcan Ünsal
-* [ ] Muhsin Etki
+* [x] Muhsin Etki
 * [ ] Şadi Uysal
 
 
