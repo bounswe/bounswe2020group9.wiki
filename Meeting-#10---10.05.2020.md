@@ -21,14 +21,14 @@
 1. Standards Web Development
 2. Deployment and Automation
 3. Functionalities of practice-app
-4. API will be used
+4. API we will be using
 ###  Discussions
 ***
 | Item  | Notes  |
 |-|-|
 | **1- Deployment and Automation**  | Deploy on AWS. |
 | **2- Functionalities**  | Decided on the functionalities will be in practice app. | 
-| **3- API will be used**  | Decided on which API we may use in functionalities.|
+| **3- API we will be using**  | Decided on which API we may use in functionalities.|
 ###  Actions
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
