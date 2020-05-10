@@ -27,5 +27,14 @@
 | Item  | Notes  |
 |-|-|
 | **1- Deployment and Automation**  | Deploy on AWS. |
-| **2- Functionalities**  | Discussion on the functionalities will be in practice app. | 
-| **3- API will be used**  | .|
+| **2- Functionalities**  | Decided on the functionalities will be in practice app. | 
+| **3- API will be used**  | Decided on which API we may use in functionalities.|
+###  Actions
+***
+|  #	|  Action	|  Assignee 	|  Deadline	|
+|:-:	|:-:	|:-:	|---	|
+|  1	|  Meeting Notes	| İbrahim |  10.05.2020 23.59	|
+|  2	|  Get data from NASA API |  Ömer | 18.05.2020 23.59 	|
+|  3	|  Search Functionality |  Fırat, İbrahim| 18.05.2020 23.59 	|
+|  4	|  Add to Favorite Functionality |  Muhsin | 18.05.2020 23.59 |
+|  5	|  Chosing Functionality |  Hasan,Alcan,Beste,Mehmet,Ahmet,Şadi| 18.05.2020 23.59|
