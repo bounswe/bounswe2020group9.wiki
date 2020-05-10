@@ -33,6 +33,8 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [Meeting #6 - 20.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%236-20.04.2020)
 - [Meeting #7 - 23.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%237---23.04.2020)
 - [Meeting #8 - 26.04.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%238--26.04.2020)
+- [Meeting #9 - 09.05.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%239--09.05.2020)
+- [Meeting #10 - 10.05.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2310---10.05.2020)
 
 ## Milestones
 - [Milestone#1](https://github.com/bounswe/bounswe2020group9/wiki/Milestone%231)
