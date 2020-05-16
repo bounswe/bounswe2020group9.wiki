@@ -35,6 +35,6 @@
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| İbrahim |  10.05.2020 23.59	|
 |  2	|  Get data from NASA API |  Ömer | 18.05.2020 23.59 	|
-|  3	|  Search Functionality |  Fırat, İbrahim| 18.05.2020 23.59 	|
+|  3	|  News about Topic |  Fırat, İbrahim| 18.05.2020 23.59 	|
 |  4	|  Add to Favorite Functionality |  Muhsin | 18.05.2020 23.59 |
 |  5	|  Chosing Functionality |  Hasan,Alcan,Beste,Mehmet,Ahmet,Şadi| 18.05.2020 23.59|
