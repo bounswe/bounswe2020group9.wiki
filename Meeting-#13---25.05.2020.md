@@ -24,7 +24,7 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Pull Requests **  | Ideas. |
+| **1- Pull Requests**  | Ideas. |
 | **2- Decentralization of Frontend Part**  | index and menu files. Everybody should check their API's frontend part. | 
 
 ###  Actions
