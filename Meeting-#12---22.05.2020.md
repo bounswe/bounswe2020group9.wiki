@@ -24,7 +24,7 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Agenda to Milestone2 **  | Ideas. |
+| **1- Agenda to Milestone2**  | Ideas. |
 | **2- Decentralization of Frontend Part**  | React or Angular?. | 
 
 ###  Actions
