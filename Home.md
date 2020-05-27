@@ -43,4 +43,5 @@ Group plans to communicate through face-to-face or online meetings at designated
 
 ## Milestones
 - [Milestone#1](https://github.com/bounswe/bounswe2020group9/wiki/Milestone%231)
+- [Milestone#2](https://github.com/bounswe/bounswe2020group9/files/4639036/Milestone_2.pdf)
 
