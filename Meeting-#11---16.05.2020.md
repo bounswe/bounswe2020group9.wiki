@@ -35,7 +35,7 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	| Hasan |  16.05.2020 23.59	|
-|  2	|  Weather Forecast of Day |  Hasan, Alcan | 27.05.2020 23.59 	|
-|  3	|  COVID-19 Tracking |  Mehmet, | 27.05.2020 23.59|
+|  1	|  Meeting Notes	| Hasan Demirkıran|  16.05.2020 23.59	|
+|  2	|  Weather Forecast of Day |  Hasan Demirkıran, Alcan Ünsal | 27.05.2020 23.59 	|
+|  3	|  COVID-19 Tracking |  Mehmet Berk Kemaloğlu, | 27.05.2020 23.59|
 |  4	|  Create Test Cases for API |  Everyone| 27.05.2020 23.59|
