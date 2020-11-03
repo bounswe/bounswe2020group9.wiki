@@ -34,6 +34,7 @@
 - [Meeting #15 - 03.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2315-03.11.20)
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> Backend Meeting Notes
+- [Backend Meeting #1 - 3.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Backend-Meeting-1)
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> Frontend Meeting Notes
 
