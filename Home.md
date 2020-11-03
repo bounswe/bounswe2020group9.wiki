@@ -25,7 +25,7 @@ Hello and welcome to our GitHub Wiki Page.
 Group plans to communicate through face-to-face or online meetings at designated place on available time. For more information, visit [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan) page.
 
 ## CMPE451  Meeting Notes
-- [Meeting #13 - 25.10.2020]()
+- [Meeting #14 - 27.10.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2314---27.10.2020)
 
 ## CMPE451  Backend Meeting Notes
 
