@@ -20,6 +20,7 @@
 * **Order Processing:** A sequence of processes starting from the customer creating an order request and ending at customer receiving the order.
 * **Semantic Search** Searching the intent of the typed keywords of the user instead of the literal string match.
 * **Shopping Cart:** A list of items on the platform that contains the goods selected by a customer or a guest for purchase until the transaction is completed. 
+* **Stock:** The number of available product. 
 * **Transaction:** A financial interchange of money for goods between a vendor and a customer, completion of payment for goods.
 * **User:** A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, vendor, guest or admin.
 * **Valid payment information** Payment information that expresses a credit card with a 12-digit card number and a valid expiration date.
@@ -41,6 +42,7 @@
 * **1.1.2.1.** Customers and vendors shall sign in with their email address and password.
 * **1.1.2.2.** Customers and vendors should be able to sign in with their Google account if they have signed up via their Google account.
 * **1.1.2.3.** Customers and vendors shall verify their account in order to use their account via the email sent to their address.
+* **1.1.2.4.** Customers and vendors have option to reset password if it is forgotten.
 
 ### 1.1.3. Social Interactions and Communication
 * **1.1.3.1.** Customers should communicate with vendors via a direct messaging system. Vendors should receive the messages and answer the customers.
@@ -59,7 +61,7 @@
 
 ### 1.1.6. Search
 * **1.1.6.1.** All Users should search for products by their name, label or brand.
-* **1.1.6.2.** All Users should filter searched products based on several properties: average customer review, brand, vendor, price range.
+* **1.1.6.2.** All Users should filter searched products based on several properties: average customer review, brand, vendor, price range, stock status.
 * **1.1.6.3.** All Users should sort searched products based on several properties: bestsellers, newest arrivals, price, average customer review, number of comments, ratings.
 * **1.1.6.4.** All Users should search for vendors by vendors' name and location.
 
@@ -129,6 +131,8 @@
     - Brand.
     - Vendor.
     - Price range.
+    - Stock status.
+
 * **1.2.1.5.** The system shall let all Users sort the searched products or the products of a certain category. The sorting shall be based on several properties: bestsellers, newest arrivals, price, average customer reviews, number of comments, rating.
  
  
