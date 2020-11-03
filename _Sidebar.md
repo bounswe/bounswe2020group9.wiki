@@ -13,6 +13,7 @@
 - [Mehmet Berk Kemaloğlu](https://github.com/bounswe/bounswe2020group9/wiki/Mehmet-Berk-Kemalo%C4%9Flu)
 - [Fırat Bulut](https://github.com/bounswe/bounswe2020group9/wiki/F%C4%B1rat-Bulut)
 - [Mehmet Can Ünal](https://github.com/bounswe/bounswe2020group9/wiki/Mehmet-Can-%C3%9Cnal)
+- [Gökhan Tekel](https://github.com/gkhntkl)
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png">Meeting Notes
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
