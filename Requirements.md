@@ -22,7 +22,7 @@
 * **Shopping Cart:** A list of items on the platform that contains the goods selected by a customer or a guest for purchase until the transaction is completed. 
 * **Transaction:** A financial interchange of money for goods between a vendor and a customer, completion of payment for goods.
 * **User:** A person or profile who uses or operates on the e-commerce platform. A user may or may not be logged-in. It can be of type customer, vendor, guest or admin.
-* **Valid payment information** TODO.
+* **Valid payment information** Payment information that expresses a credit card with a 12-digit card number and a valid expiration date.
 * **Vendor:** A person/profile who sells goods using the e-commerce platform. A seller must be logged-in and has some specific privileges.
 
 
