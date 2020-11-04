@@ -157,7 +157,7 @@
 
 ### **2.1.** Availability
 * **2.1.1.** The platform shall work as a web site via **modern web browsers**.
-* **2.1.2.** The platform shall be available for android usage.
+* **2.1.2.** The platform shall be available for iOS usage.
 * **2.1.3.** The platform shall be in English.
 * **2.1.4.** The platform shall be deployed on an Amazon EC2 server.
 
