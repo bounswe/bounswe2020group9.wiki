@@ -1,9 +1,9 @@
 ###  Information 
 ***
-**Date**: 03.11.2020
-<br>**Time**: 15:00 
+**Date**: 05.11.2020
+<br>**Time**: 23:00 
 <br>**Location**: Zoom Breakout Room
-<br>**Duration**: 2 hours
+<br>**Duration**: 60 mins
 ###  Attendees
 ***
 * [x] Ömer Cihan Benzer
