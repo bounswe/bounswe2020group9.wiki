@@ -20,9 +20,9 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Upcoming Meetings **  | There most likely be another meeting on the weekend. |
-| **2- React **  | A crash course on React given by Hasan. | 
-| **3- IDE for Web Development **  | VS Code or something else? | 
+| **1- Upcoming Meetings**  | There most likely be another meeting on the weekend. |
+| **2- React**  | A crash course on React given by Hasan. | 
+| **3- IDE for Web Development**  | VS Code or something else? | 
 
 ###  Actions
 ***
@@ -30,4 +30,4 @@
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Look up tutorials for React	| Fırat, Mehmet, Ahmet |  9.11.2020 |
 |  2	|  Set up a simple Home Page for the website |  Hasan |  9.11.2020|
-|  3	|  The basic functionality(Navbar, login) of the Home Page should be implemented. |  Backend |  12.11.2020 |
+|  3	|  The basic functionality(Navbar, login) of the Home Page should be implemented. |  Frontend Team |  12.11.2020 |
