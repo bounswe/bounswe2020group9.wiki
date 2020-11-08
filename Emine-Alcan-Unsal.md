@@ -1,5 +1,5 @@
 ## Education
-* Junior student at Boğaziçi University, studying Computer Engineering.
+* Senior student at Boğaziçi University, studying Computer Engineering.
 
 ## Interests
 * Machine learning
