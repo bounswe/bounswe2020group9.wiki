@@ -43,7 +43,7 @@
 - [Frontend Meeting #1 - 04.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-%231---04.11.2020)
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> IOS Meeting Notes
-
+- [iOS Meeting #1 - 03.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---03.11.2020)
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
 - [Useful Info](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
