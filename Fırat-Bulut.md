@@ -1,6 +1,6 @@
 ### About Me
 
-I am a junior Computer Engineering student at Bogazici University. My interests are:
+I am a senior Computer Engineering student at Bogazici University. My interests are:
 * Data science and machine learning
 * Mobile app development
 
