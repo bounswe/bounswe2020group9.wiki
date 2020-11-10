@@ -1,1 +1,0 @@
-[Database ER diagram](D:\indirilenler\e-commerce -  Blank ERD & data flow.png "Database ER diagram")
