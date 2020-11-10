@@ -1,1 +1,1 @@
-![](https://ibb.co/WGD8RWj)
+[Database ER diagram](D:\indirilenler\e-commerce -  Blank ERD & data flow.png "Database ER diagram")
