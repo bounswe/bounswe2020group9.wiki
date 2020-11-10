@@ -8,9 +8,9 @@
 ***
 * [x] Ömer Cihan Benzer
 * [x] Fırat Bulut
-* [] Hasan Demirkıran
+* [X] Hasan Demirkıran
 * [x] Muhsin Etki
-* [] Beste Göger
+* [ ] Beste Göger
 * [x] Mehmet Berk Kemaloğlu
 * [x] Halil İbrahim Orhan
 * [x] Ahmet Bilal Uçan
