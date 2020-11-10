@@ -2,7 +2,7 @@ Latest version(prepared on 06.11.20) of the Project Plan is [here](https://githu
 
 .pod file of the Project Plan is [here](https://github.com/bounswe/bounswe2020group9/blob/master/Media/ProjectPlan.pod).
 
-Alternatively, .pdf file can be reached [here](https://github.com/bounswe/bounswe2020group9/blob/master/Media/352_ProjectPlan.pdf).
+Alternatively, .pdf file can be reached [here](https://github.com/bounswe/bounswe2020group9/blob/master/Media/ProjectPlan_.pdf).
 
 Our Active Responsibiliy Assignment Matrix is as follows:
 
