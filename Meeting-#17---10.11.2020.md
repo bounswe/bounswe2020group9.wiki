@@ -37,7 +37,7 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	| Fırat |  3.11.2020 15.00	|
+|  1	|  Meeting Notes	| Fırat |  10.11.2020 17.00	|
 |  3	|  Continue working on Backend and Database |  Fırat, Ömer, Gökhan, Mehmet Berk | 13.11.2020 23.59|
 |  4	|  Continue working on Frontend | Hasan, Fırat, Ahmet, Mehmet Can | 13.11.2020 23.59|
 |  5	|  Continue working on iOS | Muhsin, Alcan, Beste, Şadi | 13.11.2020 23.59|
