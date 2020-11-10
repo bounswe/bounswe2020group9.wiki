@@ -31,7 +31,7 @@
 | **1- Deployment**  | We are not going to deploy at this stage. |
 | **2- Project Plan**  | We are going to do research on Activity Systems Protocol. | 
 | **3- Username Discussion**  | 'Username' is removed entirely from the project, users will authenticate themselves with their email/password pair. Email will be unique to the user. | 
-| **4- Requirements**  | Username removed, advanced settings will be added.(dark mode etc.) | 
+| **4- Requirements**  | 'Username' removed, advanced settings will be added.(dark mode etc.) | 
 
 ###  Actions
 ***
