@@ -6,7 +6,7 @@
 <br>**Duration**: 3 hrs
 ###  Attendees (Mobile Responsibles)
 ***
-* [x] Beste Göğer
+* [x] Beste Göger
 * [x] Emine Alcan Ünsal
 * [x] Muhsin Etki
 * [x] Şadi Uysal
@@ -21,13 +21,13 @@
 | Item  | Notes  |
 |-|-|
 | **1- Xcode**  | An introduction to programming with Xcode  |
-| **2- Starting a project in iOS programming **  | Started the mobile development process | 
-| **3- Homepage **  | Discussion about how to make the best version of the homepage, creating the homepage's first version with storyboards, search functionality and products table | 
-| **3- Using Xcode with Git**  | Using Sourcetree and GitHub Desktop, how to do basic functions of git with Xcode (push, commit, pull, branch etc). | 
+| **2- Starting a project in iOS programming**  | Started the mobile development process | 
+| **3- Homepage**  | Discussion about how to make the best version of the homepage, creating the homepage's first version with storyboards, search functionality and products table | 
+| **4- Using Xcode with Git**  | Using Sourcetree and GitHub Desktop, how to do basic functions of git with Xcode (push, commit, pull, branch etc). | 
 
 ###  Actions
 ***
 |  #	|  Action	|  Assignee 	| 
 |:-:	|:-:	|---	|
-|  1	|  Continue watching tutorials | Beste Göğer, Şadi Uysal | 
+|  1	|  Continue watching tutorials | Beste Göger, Şadi Uysal | 
 |  2	|  Continue developing tableview cells and menu options  | Emine Alcan Ünsal, Muhsin Etki | 
