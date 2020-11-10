@@ -31,7 +31,7 @@
 ## 1.1. User Requirements
 
 ### 1.1.1. Sign Up
-* **1.1.1.1.** Guests shall sign up by providing their email address, name, surname and by also providing a valid username-password pair.
+* **1.1.1.1.** Guests shall sign up by providing their email address, name, surname and by also providing a valid email-password pair.
 * **1.1.1.2.** Guests shall sign up either as a vendor or a customer.
 * **1.1.1.3.** Guests who want to register as a vendor are expected to specify the location of their store(s) through Google Maps as well as the specifications specified at **1.1.1.1.**.
 * **1.1.1.4.** Guests should be able to sign up with their Google account.
@@ -170,7 +170,7 @@
 ### **2.3.** Security
 * **2.3.1.** All website interactions shall use **SSL**.
 * **2.3.2.** All money transactions shall use **3-D Secure**.
-* **2.3.3.** All username-password and similar user data  shall be encrypted before storing.
+* **2.3.3.** All email-password and similar user data  shall be encrypted before storing.
 * **2.3.4.** Admins should keep track of transaction in case of a problem.
 
 ### **2.4.** Response
