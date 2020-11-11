@@ -34,3 +34,4 @@
 |  3	|  Implementing Home Page |  Hasan Demirkıran |  12.11.2020	|
 |  4	|  Implementing Sign In/Sign Up |  Fırat Bulut |  12.11.2020    |
 |  5	|  Writing Meeting Notes |  Ahmet Bilal Uçan |     |
+|  6	|  Opening Related Issues |  Hasan Demirkıran |     |
