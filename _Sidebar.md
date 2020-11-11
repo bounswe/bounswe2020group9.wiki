@@ -50,6 +50,7 @@
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
 - [Useful Info](https://github.com/bounswe/bounswe2020group9/wiki/useful-links) 
+- [ER Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Database-ER-diagram)
 
 ### <img width="36" alt="Ekran Resmi 2020-02-14 22 04 58" src="https://user-images.githubusercontent.com/44210081/74560012-b636c780-4f76-11ea-84da-35004abe30ba.png">Communication Plan
 - [Communication Plan](https://github.com/bounswe/bounswe2020group9/wiki/Communication-Plan)
