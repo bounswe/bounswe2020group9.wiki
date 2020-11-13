@@ -4,6 +4,9 @@
 <br>**Time**: 18:00 
 <br>**Location**: Discord Meeting
 <br>**Duration**: 30 minutes
+
+## [Milestone Custom1 Meeting](https://github.com/bounswe/bounswe2020group9/wiki/Milestone-Custom1)
+
 ###  Attendees
 ***
 * [x] Ömer Cihan Benzer
@@ -38,7 +41,7 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer |  13.11.2020 19.00	|
-|  2	|  Mock sunum	| Everyone|  17.11.2020 15.00	|
+|  2	|  Milestone Report/page| Ömer|  13.11.2020 19.00	|
 |  3	|  Follow the new Standart Branch Names	| Everyone |  17.11.2020 15.00	|
 |  4	|  Set Main Menu to show categories | Frontend/Mobile |  17.11.2020 15.00	|
 |  5	|  Continue on backend functions |  Fırat, Ömer, Gökhan, Mehmet Berk | 17.11.2020 15.00|
