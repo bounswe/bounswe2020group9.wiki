@@ -40,3 +40,5 @@
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer |  17.11.2020 17.00	|
 |  2	|  Login, Sign Up and Home Page modifications	| Alcan Ünsal, Beste Göğer, Muhsin Etki, Şadi Uysal |  20.11.2020 20.00	|
+|  3	|  Login, Sign Up and Home Page modifications	| Hasan, Mehmet Can, Ahmet, Fırat |  20.11.2020 20.00	|
+|  4	|  User Profile	| Hasan, Mehmet Can, Ahmet, Fırat |  22.11.2020 20.00	|
