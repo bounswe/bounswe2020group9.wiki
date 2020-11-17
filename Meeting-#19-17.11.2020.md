@@ -32,10 +32,11 @@
 |-|-|
 | **1- Frontend**  | Sign in/Sign up page, Home page and Footer available |
 | **2- Backend**  | Tables are avalable, can create user |
-| **3- Mobile**  | Main menu, Navbar |
+| **3- Mobile**  | Login and Sign Up screen designs, homepage modifications |
 
 ###  Actions
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer |  17.11.2020 17.00	|
+|  2	|  Login, Sign Up and Home Page modifications	| Alcan Ünsal, Beste Göğer, Muhsin Etki, Şadi Uysal |  20.11.2020 20.00	|
