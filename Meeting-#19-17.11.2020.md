@@ -42,3 +42,4 @@
 |  2	|  Login, Sign Up and Home Page modifications	| Alcan Ünsal, Beste Göğer, Muhsin Etki, Şadi Uysal |  20.11.2020 20.00	|
 |  3	|  Login, Sign Up and Home Page modifications	| Hasan, Mehmet Can, Ahmet, Fırat |  20.11.2020 20.00	|
 |  4	|  User Profile	| Hasan, Mehmet Can, Ahmet, Fırat |  22.11.2020 20.00	|
+|  4	|  Setting up communication between Backend-Frontend/iOS	| Everyone |  24.11.2020 20.00	|
