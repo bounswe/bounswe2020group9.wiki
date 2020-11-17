@@ -35,6 +35,7 @@
 - [Meeting #16 - 05.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2316---5.11.2020)
 - [Meeting #17 - 10.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2317---10.11.2020)
 - [Meeting #18 - 13.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2318-13.11.2020)
+- [Meeting #19 - 17.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2319-17.11.2020)
 
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> Backend Meeting Notes
