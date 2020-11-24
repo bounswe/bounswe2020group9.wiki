@@ -1,13 +1,9 @@
-* The customer asked if we can search for a product in the main page.
-* Logging out has some problems.
-* Can we click any of those products in web version home page? No. We look at the api. 
-* Did you dockerize your application? Yes. We should connect frontend and backend
-* Same product could be sold by different vendors, should you replicate all the product information?
-* User login: need to refreshing is problematic.
-* What should be expected from cart, messages etc.
-* Messages is misspelled.
-* Main page is lacking the search bar.
-* Categories are not working at the moment, should be done for the next milestone.
-* Passwords should be masked while logging in and signing up. This is a major problem, the prof. said they have never seen it before.
-* Footer Quick Links are 3 replicates, we should update them. 
-* Sign in with Google should be implemented on frontend.
+* In the iOS application's main page, the searching functionality is not implemented yet.
+* While signing in and logging out in the web page, the need to refresh the page should be improved. 
+* The frontend and backend should be connected in docker.
+* Storing the product data could be handled better, e.g. if the same product is sold by a different vendor, the product price, stock and vendor will be different for each vendor. Maybe a way could be found in order to not be have to replicate all the common product information in the database.
+* When logged in/first signed up, the behavior of the cart, messages and other icons in the web main page should be changed according to the user.
+* Messages is misspelled on the main page of the web app.
+* Main page is lacking the search bar on the web app.
+* Passwords should be masked while logging in and signing up in the web application, that is a security problem.
+* Quick Links in the footer of the web application are 3 copies of the same Quick Links, those should be updated. 
