@@ -28,10 +28,10 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Project Plan **  | Making necessary wording changes for the next milestone in order to make the project plan more understandable. |
-| **2- Next Milestone **  | Reviewing the next milestone functionalities, discussing what should be done. | 
-| **3- Customer feedback **  | Reviewing the bugs in the frontend application and search functionality for mobile app. | 
-| **4- Products backend structure **  | Category, subcategory and tag fields are chosen for now, but will be discussed in issues further. | 
+| **1- Project Plan**  | Making necessary wording changes for the next milestone in order to make the project plan more understandable. |
+| **2- Next Milestone**  | Reviewing the next milestone functionalities, discussing what should be done. | 
+| **3- Customer feedback**  | Reviewing the bugs in the frontend application and search functionality for mobile app. | 
+| **4- Products backend structure**  | Category, subcategory and tag fields are chosen for now, but will be discussed in issues further. | 
 
 ###  Actions
 ***
