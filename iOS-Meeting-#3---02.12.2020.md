@@ -2,7 +2,7 @@
 ***
 **Date**: 02.12.2020
 <br>**Time**: 18:00 - 19:15
-<br>**Location**: Zoom Meeting
+<br>**Location**: Discord - Mobile Team Channel
 
 ###  Attendees
 ***
