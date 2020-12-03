@@ -4,8 +4,11 @@
 ## Interest
 * Machine Learning
 * Mobile Applications
+* iOS App Development
 
 ## Languages & Technologies
+* Swift
+* Xcode
 * C, C++
 * Java
 * HTML/CSS
