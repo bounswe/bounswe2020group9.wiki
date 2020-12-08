@@ -303,7 +303,7 @@ deletes list
 * must be logged in as the owner
 
 ```
-DELETE{{url}}/api/user/6/list/42/
+DELETE {{url}}/api/user/6/list/42/
 ```
 ```
 {
