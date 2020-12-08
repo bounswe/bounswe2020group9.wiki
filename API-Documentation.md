@@ -16,7 +16,7 @@ GET {{url}}/api/
 ### /api/user/ [GET]
 list of all users
 ```
-GET /api/user/
+GET {{url}}/api/user/
 ```
 ```
 [
@@ -38,7 +38,7 @@ GET /api/user/
 ### /api/user/\<id\>/ [GET]
 detailed description of the specified user
 ```
-GET /api/user/<id>/
+GET {{url}}/api/user/<id>/
 ```
 ```
 {
@@ -56,7 +56,7 @@ GET /api/user/<id>/
 ### /api/user/profile/ [GET]
 detailed description user, specified via token
 ```
-GET /api/user/profile/
+GET {{url}}/api/user/profile/
 ```
 ```
 {
