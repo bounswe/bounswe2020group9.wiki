@@ -1,5 +1,9 @@
-a Computer Engineering student at Boğaziçi University.
-interested in High-Performance Computing
+## Education
+* a Computer Engineering student at Boğaziçi University.
+
+## Interests
+* HPC
+
 
 ## Contact
  
