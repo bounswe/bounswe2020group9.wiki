@@ -165,4 +165,85 @@ adds/removes product from the given list
 * user must be logged in
 
 ## Location Calls
+###/api/location/byuser/ [GET]
+```
+GET {{url}}/api/location/byuser/ 
+```
+```
+
+```
 ## Comment Calls
+###/api/product/comment/<id>/ [GET]
+list of all comments of a product
+id = product id
+```
+GET {{url}}/api/product/comment/<id>/
+```
+####Response
+```
+[
+    {
+        "id": 1,
+        "timestamp": "2020-12-07T02:34:29.373809Z",
+        "body": "my comment updated again and again",
+        "rating": 2,
+        "is_anonymous": true,
+        "customer": null,
+        "product": 9
+    },
+    {
+        "id": 28,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9,
+        "email": "rajah.faolan@extraale.com",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2020-11-26T14:36:15.093169Z",
+        "last_login": "2020-11-26T14:45:13.455166Z",
+        "user_type": 1,
+        "bazaar_point": 0
+    }
+]
+```
+###/api/product/comment/<pid>/<uid>/ [GET]
+user's comment if available
+pid = product id
+uid = user id
+```
+GET {{url}}/api/product/comment/<pid>/<uid>/
+```
+####Response
+```
+[
+    {
+        "id": 4,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9
+    }
+]
+```
+###/api/product/comment/ [POST]
+You should check whether user has a comment on that product.
+If user has a comment on that product, use put request to update it.
+Rating shouldn't be null.
+```
+POST {{url}}/api/product/comment/
+```
+####Body
+```
+{
+    "body": "my comment 4",
+    "rating": 3,
+    "customer": 28,
+    "is_anonymous": false,
+    "product": 9
+}
+```
