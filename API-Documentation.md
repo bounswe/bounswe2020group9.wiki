@@ -296,24 +296,92 @@ BODY:
 }
 ```
 
+***
+**DELETE:**
 
+deletes list
+* must be logged in as the owner
 
-### /api/user/<user_id>/cart/ [GET]
-cart of the given user
-* user must be logged in
-
-### /api/user/<user_id>/cart/edit/ [GET]
-add/remove product to/from the cart
-* user must be logged in
+```
+DELETE{{url}}/api/user/6/list/42/
+```
+```
+{
+    "message": "list, id: 42, is deleted"
+}
+```
 
 ### /api/user/<user_id>/alert_list/ [GET]
 alert_list of the given user
 * user must be logged in
-* to be able to add products to the alerted_list, one needs to use **/api/user/\<user_id\>/list/<list_id>/edit/**
+* to be able to add products to the alerted_list, one needs to use **/api/user/\<user_id\>/list/<list_id>/edit/**. 
+```
+GET {{url}}/api/user/6/alert_list/
+```
+```
+{
+    "id": 18,
+    "name": "",
+    "customer": 6,
+    "products": []
+}
+```
 
 ### /api/user/\<user_id\>/list/<list_id>/edit/ [POST,DELETE]
-adds/removes product from the given list
+**POST:**
+
+adds product to the given list
 * user must be logged in
+```
+POST {{url}}/api/user/6/list/18/edit/
+BODY:
+{
+    "product_id":"3"
+}
+```
+```
+{
+    "id": 18,
+    "name": "",
+    "customer": 6,
+    "products": [
+        {
+            "id": 3,
+            "name": "Iphone XS 64GB",
+            "brand": "Apple",
+            "labels": [
+                "10% off"
+            ],
+            "categories": [],
+            "price": 11211.52,
+            "stock": 48,
+            "sell_counter": 0,
+            "rating": 0.0,
+            "vendor": 2,
+            "picture": null
+        }
+    ]
+}
+```
+***
+**DELETE:**
+
+removes product from given list
+```
+DELETE {{url}}/api/user/6/list/18/edit/
+BODY:
+{
+    "product_id":"3"
+}
+```
+```
+{
+    "id": 18,
+    "name": "",
+    "customer": 6,
+    "products": []
+}
+```
 
 ## Location Calls
 ## Comment Calls
