@@ -7,9 +7,10 @@ GET {{url}}/api/
 ```
 ```
 {
-    "user": "{{url}}/api/product/",
-    "product": "{{url}}/api/user/",
-    "location": "{{url}}/api/location/"
+    "user": "{{url}}/api/user/",
+    "vendor": "{{url}}/api/vendor/",
+    "customer": "{{url}}/api/customer/",
+    "product": "{{url}}/api/product/",
 }
 ```
 ## User Calls
@@ -22,14 +23,14 @@ GET {{url}}/api/user/
 [
     ...
     {
-    "id": 1,
-    "email": "tunaTugcu@bazaar.com",
-    "first_name": "Tuna",
-    "last_name": "Tuğcu",
-    "date_joined": "2020-11-18T12:49:51Z",
-    "last_login": "2020-11-23T07:51:49Z",
-    "user_type": 2,
-    "bazaar_point": 0
+        "id": 1,
+        "email": "tunaTugcu@bazaar.com",
+        "first_name": "Tuna",
+        "last_name": "Tuğcu",
+        "date_joined": "2020-11-18T12:49:51Z",
+        "last_login": "2020-11-23T07:51:49Z",
+        "user_type": 2,
+        "bazaar_point": 0
     },
     ...
 ]
@@ -57,6 +58,7 @@ GET {{url}}/api/user/<id>/
 detailed description user, specified via token
 ```
 GET {{url}}/api/user/profile/
+HEADER "Authorization":"Token ..."
 ```
 ```
 {
@@ -65,7 +67,7 @@ GET {{url}}/api/user/profile/
     "first_name": "Tuna",
     "last_name": "Tuğcu",
     "date_joined": "2020-11-18T12:49:51Z",
-    "last_login": "2020-11-23T07:51:49Z",
+    "last_login": "2020-12-08T13:22:35.477892Z",
     "user_type": 2,
     "bazaar_point": 0
 }
@@ -75,18 +77,56 @@ GET {{url}}/api/user/profile/
 login request that returns the user and the token
 * requires "username", "password" to authenticate
 * returns 400 if failed
+* returns 200 and "token", "user_id" as JSON
+```
+POST {{url}}/api/user/login/
+BODY:
+{
+    "username": "username",
+    "password": "password"
+}
+```
+```
+{
+    "token": "**TOKEN**",
+    "user_id": id,
+    "email": "username",
+    "password": "password"
+}
+```
 
-returns 200 and "token", "user_id" as JSON
 ### /api/user/signup/ [POST]
 signup request which sends an email to activate the user later
 * requires "username", "password", "user_type"
 * returns 400 if requirements not satisfied
-* returns 201 if succesful, sends mail to the given email
+* returns 201 if succesful, sends mail to the given email(username)
+```
+POST {{url}}/api/user/signup/
+BODY:
+{
+    "username": "username",
+    "password": "password",
+    "user_type": "2"
+}
+```
+```
+{
+    "message": "An mail has been sent to your email, please check it"
+}
+```
 
 ### /api/user/activate/\<uidb64\>/ [GET]
 account activation link for the specified user
 * returns 200 if verification complete
 * returns 400 if there has been a problem with a json body explaining the problem, ie: {"message": "user is already verified"}
+```
+GET {{url}}/api/user/activate/{{uidb64}}/
+```
+```
+{
+    "message": "Your Account, username has been activated"
+}
+```
 
 ## Product Calls
 ###  /api/product/ [GET]
@@ -137,15 +177,126 @@ GET {{url}}/api/product/<id>/ [GET]
 }
 ```
 ## Product List Calls
-### /api/user/<user_id>/lists/ [GET]
+### /api/user/<user_id>/lists/ [GET, POST]
+**GET:**
+
 lists of the given user
 * returns the **public** lists of the user
 * returns both **public** and **private** lists, if the given user is the one logged in
+```
+GET {{url}}/api/user/6/lists/
+```
+```
+[
+    {
+        "id": 1,
+        "name": "public list - new list",
+        "customer": 6,
+        "products": [
+            {
+                "id": 4,
+                "name": "50 Soruda Görelilik Kuramları",
+                "brand": "BİLİM VE GELECEK KİTAPLIĞI",
+                "labels": [],
+                "categories": [],
+                "price": 29.02,
+                "stock": 2842,
+                "sell_counter": 158,
+                "rating": 3.8,
+                "vendor": 2,
+                "picture": null
+            }
+        ]
+    }
+]
+```
+***
+**POST:**
+
+create new list for given user
+* must be logged in
+```
+POST {{url}}/api/user/<id>/lists/
+BODY:
+{
+    "name": "new list",
+    "customer": <id>
+}
+```
+```
+{
+    "id": 15,
+    "name": "new list",
+    "customer": <id>,
+    "products": []
+}
+```
 
 ### /api/user/<user_id>/list/\<list_id\>/ [GET, PUT]
+**GET:**
+
 specified list of the given user
 * returns 400 if list is **private** and given user is not logged in
-* PUT allows to edit the name of given list
+```
+GET {{url}}/api/user/6/list/1/
+```
+```
+{
+    "id": 1,
+    "name": "mylist",
+    "customer": 6,
+    "products": [
+        {
+            "id": 4,
+            "name": "50 Soruda Görelilik Kuramları",
+            "brand": "BİLİM VE GELECEK KİTAPLIĞI",
+            "labels": [],
+            "categories": [],
+            "price": 29.02,
+            "stock": 2842,
+            "sell_counter": 158,
+            "rating": 3.8,
+            "vendor": 2,
+            "picture": null
+        }
+    ]
+}
+```
+***
+**PUT:**
+
+allows to edit the name of given list
+```
+PUT {{url}}/api/user/6/list/1/
+BODY:
+{
+    "name": "edited name"
+} 
+```
+```
+{
+    "id": 1,
+    "name": "edited name",
+    "customer": 6,
+    "products": [
+        {
+            "id": 4,
+            "name": "50 Soruda Görelilik Kuramları",
+            "brand": "BİLİM VE GELECEK KİTAPLIĞI",
+            "labels": [],
+            "categories": [],
+            "price": 29.02,
+            "stock": 2842,
+            "sell_counter": 158,
+            "rating": 3.8,
+            "vendor": 2,
+            "picture": null
+        }
+    ]
+}
+```
+
+
 
 ### /api/user/<user_id>/cart/ [GET]
 cart of the given user
@@ -165,85 +316,4 @@ adds/removes product from the given list
 * user must be logged in
 
 ## Location Calls
-###/api/location/byuser/ [GET]
-```
-GET {{url}}/api/location/byuser/ 
-```
-```
-
-```
 ## Comment Calls
-###/api/product/comment/<id>/ [GET]
-list of all comments of a product
-id = product id
-```
-GET {{url}}/api/product/comment/<id>/
-```
-####Response
-```
-[
-    {
-        "id": 1,
-        "timestamp": "2020-12-07T02:34:29.373809Z",
-        "body": "my comment updated again and again",
-        "rating": 2,
-        "is_anonymous": true,
-        "customer": null,
-        "product": 9
-    },
-    {
-        "id": 28,
-        "timestamp": "2020-12-07T06:34:28.693269Z",
-        "body": "my comment 4",
-        "rating": 3,
-        "is_anonymous": false,
-        "customer": 28,
-        "product": 9,
-        "email": "rajah.faolan@extraale.com",
-        "first_name": "",
-        "last_name": "",
-        "date_joined": "2020-11-26T14:36:15.093169Z",
-        "last_login": "2020-11-26T14:45:13.455166Z",
-        "user_type": 1,
-        "bazaar_point": 0
-    }
-]
-```
-###/api/product/comment/<pid>/<uid>/ [GET]
-user's comment if available
-pid = product id
-uid = user id
-```
-GET {{url}}/api/product/comment/<pid>/<uid>/
-```
-####Response
-```
-[
-    {
-        "id": 4,
-        "timestamp": "2020-12-07T06:34:28.693269Z",
-        "body": "my comment 4",
-        "rating": 3,
-        "is_anonymous": false,
-        "customer": 28,
-        "product": 9
-    }
-]
-```
-###/api/product/comment/ [POST]
-You should check whether user has a comment on that product.
-If user has a comment on that product, use put request to update it.
-Rating shouldn't be null.
-```
-POST {{url}}/api/product/comment/
-```
-####Body
-```
-{
-    "body": "my comment 4",
-    "rating": 3,
-    "customer": 28,
-    "is_anonymous": false,
-    "product": 9
-}
-```
