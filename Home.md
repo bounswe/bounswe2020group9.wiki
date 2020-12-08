@@ -3,6 +3,7 @@
 
 
 Hello and welcome to our GitHub Wiki Page.
+[Development Teams](https://github.com/bounswe/bounswe2020group9/wiki/Development-Teams)
 ## Project
 - [Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements)
 - [Questions](https://github.com/bounswe/bounswe2020group9/wiki/Questions)
