@@ -72,3 +72,4 @@
 - [Use Case Diagram](https://github.com/bounswe/bounswe2020group9/wiki/Use-Case-Diagram)
 - [Sequence Diagrams](https://github.com/bounswe/bounswe2020group9/wiki/Sequence-Diagrams)
 - [Project Plan](https://github.com/bounswe/bounswe2020group9/wiki/Project-Plan)
+- [API Documentation](https://github.com/bounswe/bounswe2020group9/wiki/API-Documentation)
