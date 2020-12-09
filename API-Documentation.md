@@ -578,8 +578,8 @@ BODY:
 }
 ```
 ### /api/product/comment/update/\<id\>/ [DELETE]
-*id = comment id
-*returns 204
+* id = comment id
+* returns 204
 ```
 DELETE {{url}}/api/product/comment/update/<id>/ 
 HEADER "Authorization":"Token ..."
