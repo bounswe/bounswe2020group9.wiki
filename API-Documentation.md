@@ -384,4 +384,203 @@ BODY:
 ```
 
 ## Location Calls
+###/api/location/byuser/ [GET]
+```
+GET {{url}}/api/location/byuser/ 
+HEADER "Authorization":"Token ..."
+```
+```
+{
+        "id": 9,
+        "address_name": "address_name",
+        "address": "address",
+        "postal_code": 12345,
+        "longitude": 0.0,
+        "latitude": 0.0,
+        "user": 1
+    }
+```
+###/api/location/byuser/ [POST]
+longitude and latitude fields can be used for google maps
+```
+POST {{url}}/api/location/byuser/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "address_name": "address_new name",
+    "address": "address_user2",
+    "postal_code": 12345,
+    "user": 2
+}
+```
+```
+{
+    "id": 11,
+    "address_name": "address_new name",
+    "address": "address_user2",
+    "postal_code": 12345,
+    "longitude": 0.0,
+    "latitude": 0.0,
+    "user": 2
+}
+```
+###/api/location/byuser/<id>/ [PUT]
+id = location id
+```
+PUT {{url}}/api/location/byuser/<id>/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "address_name": "address_name",
+    "address": "address_2",
+    "postal_code": 12345,
+    "user": "2"
+}
+```
+```
+{
+    "id": 11,
+    "address_name": "address_name",
+    "address": "address_2",
+    "postal_code": 12345,
+    "longitude": 0.0,
+    "latitude": 0.0,
+    "user": 2
+}
+```
+###/api/location/byuser/<id>/ [DELETE]
+id = location id
+returns 204
+```
+DELETE {{url}}/api/location/byuser/<id>/
+HEADER "Authorization":"Token ..."
+```
+```
+{
+    "id": 11,
+    "address_name": "address_name",
+    "address": "address_2",
+    "postal_code": 12345,
+    "longitude": 0.0,
+    "latitude": 0.0,
+    "user": 2
+}
+```
+
 ## Comment Calls
+###/api/product/comment/<id>/ [GET]
+list of all comments of a product
+id = product id
+```
+GET {{url}}/api/product/comment/<id>/
+```
+```
+[
+    {
+        "id": 1,
+        "timestamp": "2020-12-07T02:34:29.373809Z",
+        "body": "my comment updated again and again",
+        "rating": 2,
+        "is_anonymous": true,
+        "customer": null,
+        "product": 9
+    },
+    {
+        "id": 28,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9,
+        "email": "rajah.faolan@extraale.com",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2020-11-26T14:36:15.093169Z",
+        "last_login": "2020-11-26T14:45:13.455166Z",
+        "user_type": 1,
+        "bazaar_point": 0
+    }
+]
+```
+###/api/product/comment/<pid>/<uid>/ [GET]
+user's comment if available
+pid = product id
+uid = user id
+```
+GET {{url}}/api/product/comment/<pid>/<uid>/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 4,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9
+    }
+]
+```
+###/api/product/comment/ [POST]
+You should check whether user has a comment on that product.
+If user has a comment on that product, use put request to update it.
+Rating shouldn't be null.
+```
+POST {{url}}/api/product/comment/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "body": "my comment 4",
+    "rating": 3,
+    "customer": 28,
+    "is_anonymous": false,
+    "product": 9
+}
+```
+```
+{
+        "id": 4,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9
+}
+```
+###/api/product/comment/update/<id>/ [PUT]
+id = comment id
+```
+PUT {{url}}/api/product/comment/update/<id>/
+HEADER "Authorization":"Token ..."
+BODY:
+{   
+    "id": 1,
+    "body": "my comment updated",
+    "rating": 2,
+    "customer": 28,
+    "is_anonymous": false,
+    "product": 9
+}
+```
+```
+{
+        "id": 1,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment updated",
+        "rating": 2,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9
+}
+```
+###/api/product/comment/update/<id>/ [PUT]
+id = comment id
+returns 204
+```
+DELETE {{url}}/api/product/comment/update/<id>/ 
+HEADER "Authorization":"Token ..."
+```
