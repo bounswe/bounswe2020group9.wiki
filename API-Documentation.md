@@ -484,6 +484,100 @@ BODY:
 }
 ```
 
+## Cart Calls
+
+### /api/user/cart/ [GET, POST, PUT, DELETE]
+* all requests return the final cart with a response code `200` (except DELETE, see below)
+* requires to be logged in as a customer
+
+**GET**:
+
+returns the cart
+```
+GET /api/user/cart/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    ...,
+    {
+        "id": 5,
+        "amount": 18,
+        "product": 19,
+        "customer": 6
+    },
+    ...
+]
+```
+
+**POST**:
+
+adds product to the cart
+* if product already in the cart, increases the amount inside the object
+```
+POST /api/user/cart/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "product_id": 3,
+    "amount": 18
+}
+```
+```
+[
+    ...,
+    {
+        "id": 5,
+        "amount": 18,
+        "product": 19,
+        "customer": 6
+    },
+    ...
+]
+```
+
+**PUT**:
+
+edit the amount in the cart
+```
+PUT /api/user/cart/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "product_id": 19,
+    "amount":1755
+}
+```
+```
+[
+    ...,
+    {
+        "id": 5,
+        "amount": 1755,
+        "product": 19,
+        "customer": 6
+    },
+    ...
+]
+```
+
+**DELETE**:
+
+remove product from the cart
+* if product not in cart, status code will be `204`
+```
+DELETE /api/user/cart/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "product_id": 5
+}
+```
+```
+[...]
+```
+Note that object with `product = 5` is deleted
+
 ## Location Calls
 ### /api/location/byuser/ [GET]
 ```
