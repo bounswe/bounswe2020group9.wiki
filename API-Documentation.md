@@ -186,7 +186,9 @@ BODY:
 }
 ```
 
-###  /api/product/\<id\>/
+###  /api/product/\<id\>/ [GET, DELETE]
+**GET**:
+
 detailed information of the specified product
 ```
 GET {{url}}/api/product/<id>/ [GET]
@@ -210,6 +212,21 @@ GET {{url}}/api/product/<id>/ [GET]
     "picture":"...",
 }
 ```
+***
+**DELETE**:
+
+deletes the product
+*must be logged in as the owner of the product
+```
+DELETE{{url}}/api/product/<id>/
+HEADER "Authorization":"Token ..."
+```
+```
+{
+    "message": "product id <id> deleted"
+}
+```
+
 ## Product List Calls
 ### /api/user/<user_id>/lists/ [GET, POST]
 **GET:**
