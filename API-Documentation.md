@@ -1,5 +1,3 @@
-_This page is stil being built_
-
 ### /api/ [GET]
 list of all other requests, useful for exploration
 ```
@@ -77,7 +75,7 @@ HEADER "Authorization":"Token ..."
 login request that returns the user and the token
 * requires "username", "password" to authenticate
 * returns 400 if failed
-* returns 200 and "token", "user_id" as JSON
+* returns 200 and "token", "user_id", "user_type" as JSON
 ```
 POST {{url}}/api/user/login/
 BODY:
@@ -90,8 +88,7 @@ BODY:
 {
     "token": "**TOKEN**",
     "user_id": id,
-    "email": "username",
-    "password": "password"
+    "user_type": 2
 }
 ```
 
@@ -129,7 +126,9 @@ GET {{url}}/api/user/activate/{{uidb64}}/
 ```
 
 ## Product Calls
-###  /api/product/ [GET]
+###  /api/product/ [GET, POST]
+**GET**:
+
 list of all products
 ```
 GET {{url}}/api/product/
@@ -152,6 +151,41 @@ GET {{url}}/api/product/
     ...
 ]
 ```
+**POST**:
+
+Create a product as a vendor
+*picture is set to null by default, for now
+*must be logged in as a vendor
+*returns 201 if created succesfully
+*returns 400 if failed
+```
+POST {{url}}/api/product/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "name": "my_product",
+    "brand": "my_brand",
+    "price": 1234,
+    "stock": 1000,
+    "sell_counter": 0
+}
+```
+```
+{
+    "id": 26,
+    "name": "my_product",
+    "brand": "my_brand",
+    "labels": [],
+    "categories": [],
+    "price": 1234.0,
+    "stock": 1000,
+    "sell_counter": 0,
+    "rating": 0.0,
+    "vendor": 30,
+    "picture": null
+}
+```
+
 ###  /api/product/\<id\>/
 detailed information of the specified product
 ```
