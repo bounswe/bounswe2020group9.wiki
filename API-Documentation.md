@@ -175,7 +175,10 @@ GET {{url}}/api/product/
         "name": "Iphone XS 64GB",
         "brand": "Apple",
         "labels": ["10% off"],
-        "categories": ["Electronics"],
+        "category": {
+             "name":"Mobile Devices",
+             "parent":"Electronics",
+        }
         "price": 11211.52,
         "stock": 48,
         "sell_counter": 0,
@@ -239,9 +242,9 @@ GET {{url}}/api/product/<id>/ [GET]
     "labels":[
         "..."
     ],
-    "categories":[
-        "..."
-    ],
+    "category": {
+    ...
+    }
     "price":"...",
     "stock":"...",
     "sell_counter":"...",
