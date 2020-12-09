@@ -91,7 +91,41 @@ BODY:
     "user_type": 2
 }
 ```
-
+### /api/user/resetpwmail/ [POST]
+Sends reset password mail
+* requires "username"
+* returns 201 
+```
+POST {{url}}/api/user/resetpwmail/
+BODY:
+{
+    "username": "username",
+}
+```
+```
+{
+"message": "An mail has been sent to your email, please check it"
+}
+```
+### /api/user/resetpw/ [POST]
+new password will be set here
+* requires "new_password"
+* returns 400 if failed
+* returns 201 
+```
+POST {{url}}/api/user/resetpw/
+BODY:
+{
+    "new_password": "new_password",
+}
+```
+```
+{
+     'status': 'success',
+    'code': status.HTTP_200_OK,
+    'message': 'Password updated successfully',
+}
+```
 ### /api/user/signup/ [POST]
 signup request which sends an email to activate the user later
 * requires "username", "password", "user_type"
