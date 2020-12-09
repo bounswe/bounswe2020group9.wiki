@@ -468,11 +468,11 @@ HEADER "Authorization":"Token ..."
 ```
 
 ## Comment Calls
-### /api/product/comment/<id>/ [GET]
+### /api/product/comment/\<id\>/ [GET]
 list of all comments of a product
 id = product id
 ```
-GET {{url}}/api/product/comment/<id>/
+GET {{url}}/api/product/comment/\<id\>/
 ```
 ```
 [
@@ -503,12 +503,12 @@ GET {{url}}/api/product/comment/<id>/
     }
 ]
 ```
-### /api/product/comment/<pid>/<uid>/ [GET]
+### /api/product/comment/\<pid\>/\<uid\>/ [GET]
 user's comment if available
 pid = product id
 uid = user id
 ```
-GET {{url}}/api/product/comment/<pid>/<uid>/
+GET {{url}}/api/product/comment/\<pid\>/\<uid\>/
 HEADER "Authorization":"Token ..."
 ```
 ```
@@ -551,10 +551,10 @@ BODY:
         "product": 9
 }
 ```
-### /api/product/comment/update/<id>/ [PUT]
+### /api/product/comment/update/\<id\>/ [PUT]
 id = comment id
 ```
-PUT {{url}}/api/product/comment/update/<id>/
+PUT {{url}}/api/product/comment/update/\<id\>/
 HEADER "Authorization":"Token ..."
 BODY:
 {   
@@ -577,10 +577,10 @@ BODY:
         "product": 9
 }
 ```
-### /api/product/comment/update/<id>/ [PUT]
+### /api/product/comment/update/\<id\>/ [DELETE]
 id = comment id
 returns 204
 ```
-DELETE {{url}}/api/product/comment/update/<id>/ 
+DELETE {{url}}/api/product/comment/update/\<id\>/ 
 HEADER "Authorization":"Token ..."
 ```
