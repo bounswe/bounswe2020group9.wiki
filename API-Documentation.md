@@ -424,7 +424,7 @@ BODY:
     "user": 2
 }
 ```
-### /api/location/byuser/<id>/ [PUT]
+### /api/location/byuser/\<id\>/ [PUT]
 id = location id
 ```
 PUT {{url}}/api/location/byuser/<id>/
@@ -448,7 +448,7 @@ BODY:
     "user": 2
 }
 ```
-### /api/location/byuser/<id>/ [DELETE]
+### /api/location/byuser/\<id\>/ [DELETE]
 id = location id
 returns 204
 ```
@@ -472,7 +472,7 @@ HEADER "Authorization":"Token ..."
 list of all comments of a product
 id = product id
 ```
-GET {{url}}/api/product/comment/\<id\>/
+GET {{url}}/api/product/comment/<id>/
 ```
 ```
 [
@@ -554,7 +554,7 @@ BODY:
 ### /api/product/comment/update/\<id\>/ [PUT]
 id = comment id
 ```
-PUT {{url}}/api/product/comment/update/\<id\>/
+PUT {{url}}/api/product/comment/update/<id>/
 HEADER "Authorization":"Token ..."
 BODY:
 {   
@@ -581,6 +581,6 @@ BODY:
 id = comment id
 returns 204
 ```
-DELETE {{url}}/api/product/comment/update/\<id\>/ 
+DELETE {{url}}/api/product/comment/update/<id>/ 
 HEADER "Authorization":"Token ..."
 ```
