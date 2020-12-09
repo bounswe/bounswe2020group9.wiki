@@ -401,7 +401,7 @@ HEADER "Authorization":"Token ..."
     }
 ```
 ### /api/location/byuser/ [POST]
-longitude and latitude fields can be used for google maps
+* ongitude and latitude fields can be used for google maps
 ```
 POST {{url}}/api/location/byuser/
 HEADER "Authorization":"Token ..."
@@ -425,7 +425,7 @@ BODY:
 }
 ```
 ### /api/location/byuser/\<id\>/ [PUT]
-id = location id
+* id = location id
 ```
 PUT {{url}}/api/location/byuser/<id>/
 HEADER "Authorization":"Token ..."
@@ -449,8 +449,8 @@ BODY:
 }
 ```
 ### /api/location/byuser/\<id\>/ [DELETE]
-id = location id
-returns 204
+* id = location id
+* returns 204
 ```
 DELETE {{url}}/api/location/byuser/<id>/
 HEADER "Authorization":"Token ..."
@@ -469,8 +469,8 @@ HEADER "Authorization":"Token ..."
 
 ## Comment Calls
 ### /api/product/comment/\<id\>/ [GET]
-list of all comments of a product
-id = product id
+* list of all comments of a product
+* id = product id
 ```
 GET {{url}}/api/product/comment/<id>/
 ```
@@ -504,9 +504,9 @@ GET {{url}}/api/product/comment/<id>/
 ]
 ```
 ### /api/product/comment/\<pid\>/\<uid\>/ [GET]
-user's comment if available
-pid = product id
-uid = user id
+* user's comment if available
+* pid = product id
+* uid = user id
 ```
 GET {{url}}/api/product/comment/\<pid\>/\<uid\>/
 HEADER "Authorization":"Token ..."
@@ -525,9 +525,9 @@ HEADER "Authorization":"Token ..."
 ]
 ```
 ### /api/product/comment/ [POST]
-You should check whether user has a comment on that product.
-If user has a comment on that product, use put request to update it.
-Rating shouldn't be null.
+* You should check whether user has a comment on that product.
+* If user has a comment on that product, use put request to update it.
+* Rating shouldn't be null.
 ```
 POST {{url}}/api/product/comment/
 HEADER "Authorization":"Token ..."
@@ -552,7 +552,7 @@ BODY:
 }
 ```
 ### /api/product/comment/update/\<id\>/ [PUT]
-*id = comment id
+* id = comment id
 ```
 PUT {{url}}/api/product/comment/update/<id>/
 HEADER "Authorization":"Token ..."
