@@ -154,34 +154,38 @@ GET {{url}}/api/product/
 **POST**:
 
 Create a product as a vendor
-*picture is set to null by default, for now
-*must be logged in as a vendor
-*returns 201 if created succesfully
-*returns 400 if failed
+* picture is set to null by default, for now
+* must be logged in as a vendor
+* requires `"name", "brand", "price", "stock"` parameters to work, `"detail"` is available but not mandatory
+* returns 201 if created succesfully
+* returns 400 if failed
 ```
 POST {{url}}/api/product/
 HEADER "Authorization":"Token ..."
 BODY:
 {
-    "name": "my_product",
-    "brand": "my_brand",
-    "price": 1234,
-    "stock": 1000,
-    "sell_counter": 0
+    "name":"myproduct",
+    "brand":"mybrand",
+    "price":3.95,
+    "stock":10000
 }
 ```
 ```
 {
-    "id": 26,
-    "name": "my_product",
-    "brand": "my_brand",
+    "id": 21,
+    "name": "myproduct",
+    "brand": "mybrand",
     "labels": [],
-    "categories": [],
-    "price": 1234.0,
-    "stock": 1000,
+    "detail": "",
+    "category": {
+        "name": "Categories",
+        "parent": ""
+    },
+    "price": 3.95,
+    "stock": 10000,
     "sell_counter": 0,
     "rating": 0.0,
-    "vendor": 30,
+    "vendor": 31,
     "picture": null
 }
 ```
@@ -239,9 +243,10 @@ GET {{url}}/api/user/6/lists/
 ```
 ```
 [
+...
     {
         "id": 1,
-        "name": "public list - new list",
+        "name": "custom_list",
         "customer": 6,
         "products": [
             {
@@ -249,7 +254,11 @@ GET {{url}}/api/user/6/lists/
                 "name": "50 Soruda Görelilik Kuramları",
                 "brand": "BİLİM VE GELECEK KİTAPLIĞI",
                 "labels": [],
-                "categories": [],
+                "detail": "",
+                "category": {
+                    "name": "Categories",
+                    "parent": ""
+                },
                 "price": 29.02,
                 "stock": 2842,
                 "sell_counter": 158,
@@ -257,8 +266,10 @@ GET {{url}}/api/user/6/lists/
                 "vendor": 2,
                 "picture": null
             }
-        ]
-    }
+        ],
+        "is_private": false
+    },
+...
 ]
 ```
 ***
@@ -268,18 +279,21 @@ create new list for given user
 * must be logged in
 ```
 POST {{url}}/api/user/<id>/lists/
+HEADER "Authorization":"Token ..."
 BODY:
 {
-    "name": "new list",
-    "customer": <id>
+    "name": "mylist",
+    "customer": 6,
+    "is_private":"false"
 }
 ```
 ```
 {
-    "id": 15,
-    "name": "new list",
-    "customer": <id>,
-    "products": []
+    "id": 27,
+    "name": "mylist",
+    "customer": 6,
+    "products": [],
+    "is_private": true
 }
 ```
 
@@ -294,7 +308,7 @@ GET {{url}}/api/user/6/list/1/
 ```
 {
     "id": 1,
-    "name": "mylist",
+    "name": "custom_list",
     "customer": 6,
     "products": [
         {
@@ -302,7 +316,11 @@ GET {{url}}/api/user/6/list/1/
             "name": "50 Soruda Görelilik Kuramları",
             "brand": "BİLİM VE GELECEK KİTAPLIĞI",
             "labels": [],
-            "categories": [],
+            "detail": "",
+            "category": {
+                "name": "Categories",
+                "parent": ""
+            },
             "price": 29.02,
             "stock": 2842,
             "sell_counter": 158,
@@ -310,18 +328,20 @@ GET {{url}}/api/user/6/list/1/
             "vendor": 2,
             "picture": null
         }
-    ]
+    ],
+    "is_private": false
 }
 ```
 ***
 **PUT:**
 
-allows to edit the name of given list
+allows to edit the name and whether is is public/private of given list
 ```
 PUT {{url}}/api/user/6/list/1/
 BODY:
 {
-    "name": "edited name"
+    "name": "edited name",
+    "is_private":"false"
 } 
 ```
 ```
@@ -329,21 +349,8 @@ BODY:
     "id": 1,
     "name": "edited name",
     "customer": 6,
-    "products": [
-        {
-            "id": 4,
-            "name": "50 Soruda Görelilik Kuramları",
-            "brand": "BİLİM VE GELECEK KİTAPLIĞI",
-            "labels": [],
-            "categories": [],
-            "price": 29.02,
-            "stock": 2842,
-            "sell_counter": 158,
-            "rating": 3.8,
-            "vendor": 2,
-            "picture": null
-        }
-    ]
+    "products": [...],
+    "is_private": false
 }
 ```
 
@@ -355,6 +362,7 @@ deletes list
 
 ```
 DELETE {{url}}/api/user/6/list/42/
+HEADER "Authorization":"Token ..."
 ```
 ```
 {
@@ -364,17 +372,20 @@ DELETE {{url}}/api/user/6/list/42/
 
 ### /api/user/<user_id>/alert_list/ [GET]
 alert_list of the given user
+* special list which must always be private
 * user must be logged in
 * to be able to add products to the alerted_list, one needs to use **/api/user/\<user_id\>/list/<list_id>/edit/**. 
 ```
 GET {{url}}/api/user/6/alert_list/
+HEADER "Authorization":"Token ..."
 ```
 ```
 {
     "id": 18,
     "name": "",
     "customer": 6,
-    "products": []
+    "products": [],
+    "is_private": true
 }
 ```
 
@@ -385,6 +396,7 @@ adds product to the given list
 * user must be logged in
 ```
 POST {{url}}/api/user/6/list/18/edit/
+HEADER "Authorization":"Token ..."
 BODY:
 {
     "product_id":"3"
@@ -420,6 +432,7 @@ BODY:
 removes product from given list
 ```
 DELETE {{url}}/api/user/6/list/18/edit/
+HEADER "Authorization":"Token ..."
 BODY:
 {
     "product_id":"3"
