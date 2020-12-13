@@ -268,6 +268,37 @@ HEADER "Authorization":"Token ..."
 }
 ```
 
+###  /api/product/vendor/<id>/ [GET]
+
+list of all products of the vendor
+```
+GET {{url}}/api/product/vendor/2/
+```
+```
+[
+    ...
+    {
+        "id": 3,
+        "name": "Iphone XS 64GB",
+        "brand": "Apple",
+        "labels": ["10% off"],
+        "category": {
+             "name":"Mobile Devices",
+             "parent":"Electronics",
+        }
+        "price": 11211.52,
+        "stock": 48,
+        "sell_counter": 0,
+        "rating": 0.0,
+        "vendor": 2
+    },
+    ...
+]
+```
+
+
+
+
 ## Product List Calls
 ### /api/user/<user_id>/lists/ [GET, POST]
 **GET:**
