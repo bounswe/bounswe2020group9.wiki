@@ -308,7 +308,7 @@ Filter Types:
 "none" = No filter  
 "prc=num1-num2" = returns searched products with prices between num1 and num2(Example "prc=100-200")  
 "pr=num1" = returns searched products with rating equals to num1 or higher (Example "pr=3")  
-"br=brand1" = returns searched products whose brands are brand1 (Example "br=Nike")  
+"br=brand1" = returns searched products whose brands are brand1 (Example "br=Ibrahim-Textile")  
 "ss=num1-num2" = returns searched products with stock numbers are between num1 and num2 (Example "ss=100-200")  
 
 For multiple filters use "&" between queries (Example "prc=100-200&br=Nike")
