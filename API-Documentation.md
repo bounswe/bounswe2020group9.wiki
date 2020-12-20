@@ -298,7 +298,75 @@ GET {{url}}/api/product/vendor/2/
     ...
 ]
 ```
+### /api/product/search/<str:filter_type>/<str:sort_type>/ [GET]
+* returns the list of products according to searched word
+```
+GET /api/product/search/<str:filter_type>/<str:sort_type>/
+```
+Filter Types:
+```
+"none" = No filter  
+"prc=num1-num2" = returns searched products with prices between num1 and num2(Example "prc=100-200")  
+"pr=num1" = returns searched products with rating equals to num1 or higher (Example "pr=3")  
+"br=brand1" = returns searched products whose brands are brand1 (Example "br=Nike")  
+"ss=num1-num2" = returns searched products with stock numbers are between num1 and num2 (Example "ss=100-200")  
 
+For multiple filters use "&" between queries (Example "prc=100-200&br=Nike")
+"
+```
+Sort Types:
+```
+"none" = No sorting
+"bs" = sorts products according to their sell counter. Best sellers on top
+"mf" = sorts products according to their rating. Most Favorite on top
+"pr_des" = sorts products according to their price in descending order
+"pr_asc" = sorts products according to their price in ascending order
+```
+Example Usage
+```
+/api/product/search/prc=100-300&br=Spalding/bs/
+```
+```
+HEADER "Authorization":"Token ..."  
+BODY : 
+{
+   "searched" : "word"
+}
+```
+```
+[
+...
+    {
+        "id": 24,
+        "name": "Basketball Ball",
+        "detail": "Basketball For Street Size 5",
+        "brand": "Spalding",
+        "price": 250.0,
+        "stock": 100,
+        "rating": 0.0,
+        "sell_counter": 0,
+        "release_date": "2020-12-20T12:10:35Z",
+        "picture": "",
+        "category_id": 35,
+        "vendor_id": 2
+    },
+    {
+        "id": 25,
+        "name": "FootBall",
+        "detail": "Football For Street Size 5",
+        "brand": "Spalding",
+        "price": 250.0,
+        "stock": 100,
+        "rating": 0.0,
+        "sell_counter": 0,
+        "release_date": "2020-12-20T12:11:02Z",
+        "picture": "",
+        "category_id": 35,
+        "vendor_id": 2
+    }
+...
+]
+```
 
 
 
@@ -542,6 +610,7 @@ GET /api/product/categories/
 ...
 ]
 ```
+
 
 
 ## Cart Calls
