@@ -176,9 +176,10 @@ GET {{url}}/api/product/
         "brand": "Apple",
         "labels": ["10% off"],
         "category": {
-             "name":"Mobile Devices",
-             "parent":"Electronics",
-        }
+            "name": "Electronics",
+            "parent": "Categories",
+            "id": 3
+        },
         "price": 11211.52,
         "stock": 48,
         "sell_counter": 0,
@@ -216,7 +217,8 @@ BODY:
     "detail": "",
     "category": {
         "name": "Categories",
-        "parent": ""
+        "parent": "",
+        "id":<int>
     },
     "price": 3.95,
     "stock": 10000,
@@ -283,8 +285,9 @@ GET {{url}}/api/product/vendor/2/
         "brand": "Apple",
         "labels": ["10% off"],
         "category": {
-             "name":"Mobile Devices",
-             "parent":"Electronics",
+            "name":"Mobile Devices",
+            "parent":"Electronics",
+            "id": 44
         }
         "price": 11211.52,
         "stock": 48,
@@ -324,8 +327,9 @@ GET {{url}}/api/user/6/lists/
                 "labels": [],
                 "detail": "",
                 "category": {
-                    "name": "Categories",
-                    "parent": ""
+                    "name": "Books",
+                    "parent": "Categories",
+                    "id": 8
                 },
                 "price": 29.02,
                 "stock": 2842,
@@ -386,8 +390,9 @@ GET {{url}}/api/user/6/list/1/
             "labels": [],
             "detail": "",
             "category": {
-                "name": "Categories",
-                "parent": ""
+                "name": "Books",
+                "parent": "Categories",
+                "id": 8
             },
             "price": 29.02,
             "stock": 2842,
@@ -514,6 +519,30 @@ BODY:
     "products": []
 }
 ```
+
+### /api/product/categories/ [GET]
+* returns the list of available categories
+* it does not return the default category, named `Categories`
+```
+GET /api/product/categories/
+```
+```
+[
+...
+    {
+        "name": "Electronics",
+        "parent": "Categories",
+        "id": 3
+    },
+    {
+        "name": "Home",
+        "parent": "Categories",
+        "id": 4
+    },
+...
+]
+```
+
 
 ## Cart Calls
 
