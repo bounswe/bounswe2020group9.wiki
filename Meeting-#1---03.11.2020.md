@@ -26,6 +26,6 @@
 
 ###  Actions
 ***
-|  #	|  Action	|  Assignee 	| 
-|:-:	|:-:	|---	|
-|  1	|  Watch Tutorial | Beste Göger, Şadi Uysal | 
+|  #	|  Action	|  Assignee 	| Deadline 	| 
+|:-:	|:-:  |:-:	|---	|
+|  1	|  Watch Tutorial | Beste Göger, Şadi Uysal | 10.11.2020, 17:00 |
