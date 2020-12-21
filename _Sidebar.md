@@ -53,6 +53,7 @@
 - [iOS Meeting #1 - 03.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---03.11.2020)
 - [iOS Meeting #2 - 08.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%232---8.11.2020)
 - [iOS Meeting #3 - 02.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%233---02.12.2020)
+- [iOS Meeting #5 - 21.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%235---21.12.2020)
 
 ### <img width="36" alt="resim" src="https://www.shareicon.net/data/32x32/2016/12/03/860837_documents_512x512.png">Documents
 - [Repository Research](https://github.com/bounswe/bounswe2020group9/wiki/Repository-Research)
