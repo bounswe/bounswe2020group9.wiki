@@ -29,9 +29,9 @@
 
 ###  Actions
 ***
-|  #	|  Action	|  Assignee 	| 
-|:-:	|:-:	|---	|
-|  1	|  Google Sign Up, Login View, User Profiles | Muhsin Etki | 
-|  2	|  Search Functionality, Product Detail Page | Alcan Ünsal | 
-|  3	|  Categories Page | Şadi Uysal | 
-|  4	|  Wishlist Page | Beste Göger | 
+|  #	|  Action	|  Assignee 	| Deadline 	| 
+|:-:	|:-:	|:-: |---	|
+|  1	|  Google Sign Up, Login View, User Profiles | Muhsin Etki | 09.12.2020, 18:00 |
+|  2	|  Search Functionality, Product Detail Page | Alcan Ünsal | 09.12.2020, 18:00 |
+|  3	|  Categories Page | Şadi Uysal | 09.12.2020, 18:00 |
+|  4	|  Wishlist Page | Beste Göger | 09.12.2020, 18:00 |
