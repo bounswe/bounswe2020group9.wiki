@@ -32,6 +32,6 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Looking up Google Authorization and implementing | İbrahim |  29.12.2020(7 days)	|
-|  2	|  Creating the message system | Backend |  29.12.2020(7 days)	|
+|  2	|  Creating the message system | - |  Delayed for post-milestone2	|
 |  3	|  Creating Unit Tests | Backend |  29.12.2020(7 days)	|
 |  4	|  Error handling, immediate bugfixes | Anyone available on Slack |  29.12.2020(7 days)	|
