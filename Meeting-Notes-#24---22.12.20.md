@@ -34,6 +34,7 @@
 | **3- Design elements**  | Discussion of what should be done to make frontend and mobile more integrated design-wise. | 
 | **4- user_id data type**  | Necessary type changes are made in mobile app in order to make it adapt to the latest backend data type changes. | 
 | **5- Demos**  | Mobile and frontend demos are presented to the whole team, backend progress review is done. | 
+| **6- Google Sign-In Flow**  | Confusions about the UI and backend of Google Sign-In is discussed, what to do with user type when Google Sign-In is done.| 
 
 ###  Actions
 ***
