@@ -44,4 +44,4 @@
 |  1	|  Project Plan updates	| Beste |  22.12.2020 23.59	|
 |  3	|  [Backend tasks](https://github.com/bounswe/bounswe2020group9/wiki/Backend-Meeting-%234---22.12.2020) |  İbrahim, Ömer, Gökhan, Mehmet Berk | 28.12.2020 23.59|
 |  4	|  Frontend tasks: | Hasan, Fırat, Ahmet, Mehmet Can | 28.12.2020 23.59|
-|  5	|  [Mobile tasks](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%234---22.12.2020) | Muhsin, Alcan, Beste, Şadi | 28.12.2020 23.59|
+|  5	|  [Mobile tasks](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%236---22.12.2020) | Muhsin, Alcan, Beste, Şadi | 28.12.2020 23.59|
