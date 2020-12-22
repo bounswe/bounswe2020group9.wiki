@@ -9,7 +9,7 @@
 * [x] Ömer Cihan Benzer
 * [x] Mehmet Berk Kemaloğlu
 * [x] Halil İbrahim Orhan
-* [ ] Gökhan Tekel
+* [x] Gökhan Tekel
 
 
 ###  Agenda
