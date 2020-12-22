@@ -1,0 +1,34 @@
+###  Information 
+***
+**Date**: 21.12.2020
+<br>**Time**: 17:00 - 18:00
+<br>**Location**: Discord - Mobile Team Channel
+
+###  Attendees
+***
+* [x] Muhsin Etki
+* [x] Beste Göger
+* [x] Şadi Uysal
+* [x] Emine Alcan Ünsal
+
+###  Agenda
+***
+1. Division of the new tasks before the Customer Milestone #2.
+2. Assesment of the customer feedback.
+
+###  Discussions
+***
+| Item  | Notes  |
+|-|-|
+| **1- New Tasks**  | New tasks are divided among the teammates, the related issues to be created today.  |
+| **2- Customer Feedback**  |  Assesment of the customer feedback, discussion of the necessary enhancements. | 
+
+
+###  Actions
+***
+|  #	|  Action	|  Assignee 	| 
+|:-:	|:-:	|---	|
+|  1	|   | Muhsin Etki | 
+|  2	| Design changes in MainViewController, ProductDetailViewController. Semantic searching and filtering throughout the app. Cart should be enabled for the guest users.  | Alcan Ünsal | 
+|  3	|   | Şadi Uysal | 
+|  4	|   | Beste Göger | 
