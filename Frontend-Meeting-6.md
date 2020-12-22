@@ -9,7 +9,7 @@
 * [x] Fırat Bulut
 * [x] Hasan Demirkıran
 * [x] Mehmet Can Ünal
-* [] Ahmet Bilal Uçan
+* [ ] Ahmet Bilal Uçan
 
 ###  Agenda
 ***
