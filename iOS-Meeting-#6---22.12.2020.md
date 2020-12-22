@@ -28,7 +28,7 @@
 ***
 |  #	|  Action	|  Assignee 	| 
 |:-:	|:-:	|---	|
-|  1	|   | Muhsin Etki | 
+|  1	| Complete Design of My Account Page, Vendor Sign Up Page (Design&Implementation), Update Google Sign In (remove reset password button & send user informations after sign in)   | Muhsin Etki | 
 |  2	| Design changes in MainViewController, ProductDetailViewController. Semantic searching and filtering throughout the app. Cart should be enabled for the guest users.  | Alcan Ünsal | 
 |  3	|   | Şadi Uysal | 
 |  4	|   | Beste Göger | 
