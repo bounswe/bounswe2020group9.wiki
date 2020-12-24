@@ -153,7 +153,44 @@ BODY:
     "message": "An mail has been sent to your email, please check it"
 }
 ```
+### /api/user/googleuser/ [POST]
+signup and signin request for google users. Only customers can signup with google. Vendors should signup via signup API
+* requires "username", "password"
+* returns 400 if requirements not satisfied
+* returns 201 if succesful, sends mail to the given email(username)  
 
+```
+POST {{url}}/api/user/googleuser/
+BODY:
+{
+    "username": "username",
+    "password": "password",
+    "first_name" : "first_name",
+    "last_name" : "last_name"
+}
+```
+If user not signed up before response will be 
+```
+{
+    "id": id,
+    "email": "email",
+    "first_name": "first_name",
+    "last_name": "last_name",
+    "date_joined": "2020-12-24T17:51:26.160826Z",
+    "last_login": null,
+    "user_type": 1,
+    "bazaar_point": 0,
+    "company": ""
+}
+```
+If user signed up before and tries to login response will be 
+```
+{
+    "token": "some_token",
+    "user_id": id,
+    "user_type": 1
+}
+```
 ### /api/user/activate/\<uidb64\>/ [GET]
 account activation link for the specified user
 * returns 200 if verification complete
