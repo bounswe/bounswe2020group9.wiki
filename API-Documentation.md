@@ -157,7 +157,7 @@ BODY:
 signup and signin request for google users. Only customers can signup with google. Vendors should signup via signup API
 * requires "username", "password"
 * returns 400 if requirements not satisfied
-* returns 201 if succesful, sends mail to the given email(username)  
+* returns 201 if succesful  
 
 ```
 POST {{url}}/api/user/googleuser/
