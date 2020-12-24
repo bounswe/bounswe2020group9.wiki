@@ -140,13 +140,29 @@ signup request which sends an email to activate the user later
 * requires "username", "password", "user_type"
 * returns 400 if requirements not satisfied
 * returns 201 if succesful, sends mail to the given email(username)
+For customer signup body must be
 ```
 POST {{url}}/api/user/signup/
 BODY:
 {
     "username": "username",
     "password": "password",
-    "user_type": "2"
+    "user_type": 1
+}
+```
+For vendor signup body must be
+```
+POST {{url}}/api/user/signup/
+BODY:
+{
+    "username": "username",
+    "password": "password",
+    "user_type": 2,
+    "address_name" : "address_name",
+    "address" : "address",
+    "postal_code" : postal_code(integer),
+    "longitude" : logitude(Float),
+    "latitude" : latitude(Float),
 }
 ```
 ```
