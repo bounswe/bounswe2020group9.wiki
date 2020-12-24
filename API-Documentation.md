@@ -70,7 +70,15 @@ HEADER "Authorization":"Token ..."
     "bazaar_point": 0
 }
 ```
-
+### /api/user/profile/ [PUT]
+detailed description user, specified via token
+```
+PUT {{url}}/api/user/profile/
+HEADER "Authorization":"Token ..."
+```
+```
+"field" : "value"
+```
 ### /api/user/login/ [POST]
 login request that returns the user and the token
 * requires "username", "password" to authenticate
