@@ -125,6 +125,7 @@ POST {{url}}/api/user/resetpw/
 BODY:
 {
     "new_password": "new_password",
+    "old_password" : "old_password",  <-- Optional
 }
 ```
 ```
