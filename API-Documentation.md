@@ -420,33 +420,24 @@ BODY :
 [
 ...
     {
-        "id": 24,
-        "name": "Basketball Ball",
-        "detail": "Basketball For Street Size 5",
-        "brand": "Spalding",
-        "price": 250.0,
-        "stock": 100,
-        "rating": 0.0,
+        "id": 3,
+        "name": "Iphone XS 64GB",
+        "brand": "Apple",
+        "labels": ["10% off"],
+        "category": {
+            "name": "Electronics",
+            "parent": "Categories",
+            "id": 3
+        },
+        "price": 11211.52,
+        "stock": 48,
         "sell_counter": 0,
-        "release_date": "2020-12-20T12:10:35Z",
-        "picture": "",
-        "category_id": 35,
-        "vendor_id": 2
+        "rating": 0.0,
+        "vendor": 2
     },
     {
-        "id": 25,
-        "name": "FootBall",
-        "detail": "Football For Street Size 5",
-        "brand": "Spalding",
-        "price": 250.0,
-        "stock": 100,
-        "rating": 0.0,
-        "sell_counter": 0,
-        "release_date": "2020-12-20T12:11:02Z",
-        "picture": "",
-        "category_id": 35,
-        "vendor_id": 2
-    }
+        some product
+    },
 ...
 ]
 ```
