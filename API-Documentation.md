@@ -417,8 +417,8 @@ BODY :
 }
 ```
 ```
-[
-...
+{
+  "product_list" : [
     {
         "id": 3,
         "name": "Iphone XS 64GB",
@@ -438,8 +438,8 @@ BODY :
     {
         some product
     },
-...
-]
+   ]
+}
 ```
 
 
