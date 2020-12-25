@@ -125,7 +125,27 @@ POST {{url}}/api/user/resetpw/
 BODY:
 {
     "new_password": "new_password",
-    "old_password" : "old_password",  <-- Optional
+}
+```
+```
+{
+     'status': 'success',
+    'code': status.HTTP_200_OK,
+    'message': 'Password updated successfully',
+}
+```
+### /api/user/resetpwprofile/ [POST]
+for users want to set new password from profile page
+* requires "new_password"
+* returns 400 if failed
+* returns 201 
+```
+POST {{url}}/api/user/resetpwprofile/
+BODY:
+{
+    "new_password": "new_password",
+    "old_password" : "old_password",
+    "user_id" : id(int)
 }
 ```
 ```
