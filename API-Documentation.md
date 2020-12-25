@@ -193,6 +193,7 @@ BODY:
 ### /api/user/googleuser/ [POST]
 signup and signin request for google users. Only customers can signup with google. Vendors should signup via signup API
 * requires "username", "password"
+* returns {"token": ["token is not valid"]} and 400 if token is not valid
 * returns 400 if requirements not satisfied
 * returns 201 if succesful  
 
