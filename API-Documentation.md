@@ -201,7 +201,7 @@ POST {{url}}/api/user/googleuser/
 BODY:
 {
     "username": "username",
-    "password": "password",
+    "token" : "some_token",
     "first_name" : "first_name",
     "last_name" : "last_name"
 }
