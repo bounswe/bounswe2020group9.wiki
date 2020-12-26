@@ -381,10 +381,10 @@ GET {{url}}/api/product/vendor/2/
     ...
 ]
 ```
-### /api/product/search/<str:filter_type>/<str:sort_type>/ [GET]
+### /api/product/search/<str:filter_type>/<str:sort_type>/ [POST]
 * returns the list of products according to searched word
 ```
-GET /api/product/search/<str:filter_type>/<str:sort_type>/
+POST /api/product/search/<str:filter_type>/<str:sort_type>/
 ```
 Filter Types:
 ```
