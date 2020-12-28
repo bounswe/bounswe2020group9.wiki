@@ -36,6 +36,7 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [Meeting #19 - 17.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2319-17.11.2020)
 - [Meeting #20 - 01.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-Notes-%2320---01.12.20)
 - [Meeting #24 - 22.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-Notes-%2324---22.12.20)
+- [Meeting #25 - 28.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2325---28.12.2020)
 
 
 
