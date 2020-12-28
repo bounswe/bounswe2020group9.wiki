@@ -11,12 +11,12 @@
 * [X] Hasan Demirkıran
 * [x] Muhsin Etki
 * [x] Beste Göger
-* [x] Mehmet Berk Kemaloğlu
+* [ ] Mehmet Berk Kemaloğlu
 * [x] Halil İbrahim Orhan
 * [ ] Ahmet Bilal Uçan
 * [x] Şadi Uysal
 * [x] Emine Alcan Ünsal
-* [x] Gökhan Tekel
+* [ ] Gökhan Tekel
 * [x] Mehmet Can Ünal
 ###  Agenda
 ***
