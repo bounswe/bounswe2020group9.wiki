@@ -3,7 +3,7 @@
 **Date**: 22.12.2020
 <br>**Time**: 21.00
 <br>**Location**: Discord
-<br>**Duration**: 3 hours
+<br>**Duration**: 5 hours
 ###  Attendees
 ***
 * [x] Ömer Cihan Benzer
