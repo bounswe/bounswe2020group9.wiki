@@ -31,7 +31,7 @@
 | Item  | Notes  |
 |-|-|
 | **1- Scenario**  | Making necessary additions to the database as scenario needs |
-| **2- Presentation**  | Discussion of what should be done for the milestone in next week, review of the progress so far. | 
+| **2- Presentation**  | Deciding on which functionalities to be presented to the customer. Deciding on the presentors. | 
 | **3- What to do next**  | Discussing the future of the project.| 
 
 ###  Actions
@@ -39,4 +39,5 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer|  28.12.2020 23.59	|
-|  1	|  Preparing for Presentation | Hasan |  29.12.2020 13.00	|
+|  2	|  Preparing for Deployment| Everyone|  28.12.2020 23.59	|
+|  3	|  Preparing for Presentation | Hasan |  29.12.2020 13.00	|
