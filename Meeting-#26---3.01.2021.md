@@ -26,9 +26,9 @@
 ***
 | Item  | Notes  |
 |-|-|
-| **1- Milestone Report **  | Making necessary additions to the database as scenario needs |
+| **1- Milestone Report**  | Making necessary additions to the database as scenario needs |
 | **2- Presentation**  | Deciding on which functionalities to be presented to the customer. Deciding on the presentors. | 
-| **3- Future Actions **  | Discussing the future of the project. |
+| **3- Future Actions**  | Discussing the future of the project. |
 
 ###  Actions
 ***
