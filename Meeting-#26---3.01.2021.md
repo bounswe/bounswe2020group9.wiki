@@ -34,7 +34,8 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Meeting Notes	| Ömer |  28.12.2020 23.59	|
-|  2	|  Dividing responsibilities among members| Beste - Fırat - İbrahim - Mehmet Berk - Ömer|  28.12.2020 23.59	|
-|  3	|  API Documentation | Ömer |  29.12.2020 13.00	|
-|  4	|  Swapping from Backend to Frontend | Ömer |  29.12.2020 13.00	|
+|  1	|  Meeting Notes	| Ömer |  3.01.2020 23.59	|
+|  2	|  Dividing responsibilities among members| Beste - Fırat - İbrahim - Mehmet Berk - Ömer|  5.01.2020 13.00	|
+|  3	|  API Documentation | Ömer |  5.01.2020 13.00	|
+|  4	|  Swapping from Backend to Frontend | Ömer |  As of today	|
+|  4	|  API Documentation | Ömer |  5.01.2020 13.00	|
