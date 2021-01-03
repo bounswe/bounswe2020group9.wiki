@@ -6,9 +6,10 @@ GET {{url}}/api/
 ```
 {
     "user": "{{url}}/api/user/",
-    "vendor": "{{url}}/api/vendor/",
-    "customer": "{{url}}/api/customer/",
+    "customer": "{{url}}/api/user/customer/",
+    "vendor": "{{url}}/api/user/vendor/",
     "product": "{{url}}/api/product/",
+    "categories": "{{url}}/api/product/categories/"
 }
 ```
 ## User Calls
@@ -342,7 +343,7 @@ GET {{url}}/api/product/<id>/ [GET]
 **DELETE**:
 
 deletes the product
-*must be logged in as the owner of the product
+* must be logged in as the owner of the product
 ```
 DELETE{{url}}/api/product/<id>/
 HEADER "Authorization":"Token ..."
@@ -353,7 +354,7 @@ HEADER "Authorization":"Token ..."
 }
 ```
 
-###  /api/product/vendor/<id>/ [GET]
+###  /api/product/vendor/\<id\>/ [GET]
 
 list of all products of the vendor
 ```
@@ -799,7 +800,7 @@ HEADER "Authorization":"Token ..."
     }
 ```
 ### /api/location/byuser/ [POST]
-* ongitude and latitude fields can be used for google maps
+* longitude and latitude fields can be used for google maps
 ```
 POST {{url}}/api/location/byuser/
 HEADER "Authorization":"Token ..."
