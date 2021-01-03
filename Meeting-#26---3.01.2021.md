@@ -38,4 +38,3 @@
 |  2	|  Dividing responsibilities among members| Beste - Fırat - İbrahim - Mehmet Berk - Ömer|  5.01.2020 13.00	|
 |  3	|  API Documentation | Ömer |  5.01.2020 13.00	|
 |  4	|  Swapping from Backend to Frontend | Ömer |  As of today	|
-|  4	|  API Documentation | Ömer |  5.01.2020 13.00	|
