@@ -89,3 +89,5 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [Milestone#1 Report](https://github.com/bounswe/bounswe2020group9/blob/master/Media/CMPE451_Milestone_1_Report.pdf)
 - [Milestone#1 Feedback](https://github.com/bounswe/bounswe2020group9/wiki/Customer-Milestone-%231-Feedback)
 
+- [Milestone#2 Report](https://github.com/bounswe/bounswe2020group9/blob/master/Media/CMPE451_Milestone_2_Report.pdf)
+
