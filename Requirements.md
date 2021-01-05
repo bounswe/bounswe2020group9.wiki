@@ -34,7 +34,7 @@
 * **1.1.1.1.** Guests shall sign up by providing their email address, name, surname and by also providing a valid email-password pair.
 * **1.1.1.2.** Guests shall sign up either as a vendor or a customer.
 * **1.1.1.3.** Guests who want to register as a vendor are expected to specify the location of their store(s) through Google Maps as well as the specifications specified at **1.1.1.1.**.
-* **1.1.1.4.** Guests should be able to sign up with their Google account.
+* **1.1.1.4.** Guests should be able to sign up as a Customer with their Google account.
 * **1.1.1.5.** All users should delete their accounts if they want.
 * **1.1.1.6**  In order to fulfill the registration process, users shall verify their email addresses and aggreeing the Bazaar contract, a contract where users approve to the legal terms of the website.
 
