@@ -31,7 +31,8 @@
 | **4- API address**  | Change of the API address due to the end of free trial. |
 | **5- Change of semantic search API**  | Changes that need to be happen in frontend and mobile due to the search api change. |
 | **6- Notification engine**  | Discuss on how to implement the notification engine. A seperate feature or using messaging system for notifications? |
-| **5- Redirect after signup via Google**  | We decided that the customer should be redirected to the home page after Google signup. |
+| **7- Redirect after signup via Google**  | We decided that the customer should be redirected to the home page after Google signup. |
+| **8- Account verification**  | Discuss when to ask the customer to verify the account. After signing up or when he/she tries to order. |
 
 ###  Actions
 ***
