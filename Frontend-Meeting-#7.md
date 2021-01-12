@@ -1,21 +1,22 @@
 ###  Information 
 ***
-**Date**: 22.12.2020
-<br>**Time**: 15:00 
+**Date**: 12.1.2020
+<br>**Time**: 22:00 
 <br>**Location**: Discord
-<br>**Duration**: 30 mins
+<br>**Duration**: 2 hours
 ###  Attendees
 ***
 * [x] Fırat Bulut
 * [x] Hasan Demirkıran
 * [x] Mehmet Can Ünal
+* [x] Ömer Cihan Benzer
 * [ ] Ahmet Bilal Uçan
 
 ###  Agenda
 ***
 1. Review of the frontend part so far
 2. Dividing new tasks
-3. Preparing for the milestone presentation next week.
+3. Getting our new member Ömer up to speed with the frontend part.
 
 ###  Discussions
 ***
@@ -28,11 +29,10 @@
 ***
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
-|  1	|  Signin with Google | Mehmet Can Ünal |  27.12.2020	|
-|  2	|  Search&Sort Functionality |  Fırat Bulut |  27.12.2020	|
-|  3	|  Categories in main page header |  Fırat Bulut |  27.12.2020	|
-|  4	|  Update Product Page |  Hasan Demirkıran |  27.12.2020    |
-|  5	|  Create product lists for customer |  Hasan Demirkıran |  27.12.2020   |
-|  6	|  Create Shopping Cart |  Hasan Demirkıran |  27.12.2020   |
-|  7	|  Create Comment Section |  Hasan Demirkıran | 27.12.2020    |
+|  1	|  Recommendation engine | Mehmet Can Ünal |  19.1.2021	|
+|  2	|  Filter&Sort mechanism |  Fırat Bulut |  19.1.2021	|
+|  3	|  Comment&Review |  Fırat Bulut |  19.1.2021	|
+|  4	|  Order mechanism |  Hasan Demirkıran |  19.1.2021    |
+|  5	|  Improving cart, lists |  Hasan Demirkıran |  19.1.2021   |
+|  7	|  Fix Google signup |  Mehmet Can Ünal | 19.1.2021    |
 |  8	|  Writing Meeting Notes |  Fırat Bulut |     |
