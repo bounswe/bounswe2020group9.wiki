@@ -36,5 +36,4 @@
 |  5	|  Improving cart, lists |  Hasan Demirkıran |  19.1.2021   |
 |  7	|  Fix Google signup |  Mehmet Can Ünal | 19.1.2021    |
 |  8	|  Getting up to date with frontend |  Ömer Cihan Benzer | 19.1.2021    |
-
-|  9	|  Writing Meeting Notes |  Fırat Bulut |     |
+|  9	|  Writing Meeting Notes |  Fırat Bulut ||
