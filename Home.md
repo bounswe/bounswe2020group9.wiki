@@ -53,6 +53,9 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [Frontend Meeting #2 - 10.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-2)
 - [Frontend Meeting #3 - 04.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-3)
 - [Frontend Meeting #6 - 22.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-6)
+- [Frontend Meeting #7 - 12.1.2021](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-%237)
+
+
 
 ## CMPE451  IOS Meeting Notes
 - [iOS Meeting #1 - 03.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---03.11.2020)
