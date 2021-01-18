@@ -31,7 +31,7 @@
 ***
 |  #	|  Action	|  Assignee 	| Deadline 	| 
 |:-:	|:-:	|:-: |---	|
-|  1	|  Customer Address settings, Vendor Profile Page, Delete Account , Customer payment page | Muhsin Etki | 24.01.2021, 18:00 |
+|  1	|  Customer Address settings, Vendor Profile Page, Delete Account , Customer My Credit Cards page , Terms, Data Policy and Cookies Policy | Muhsin Etki | 24.01.2021, 18:00 |
 |  2	|  My Products Page for Vendor (required features: adding new product, modifying/ deleting existing products), Search for Vendors | Alcan Ünsal | 24.01.2021, 18:00 |
 |  3	|  Orders Page for Vendor and Customer (required features: updating order status, cancel order), Initial notifications design (corresponding TableViewCell.xib design) | Şadi Uysal | 24.01.2021, 18:00 |
 |  4	|  Messaging design, Customer Reviews (required features: adding reviews), Payment page  | Beste Göger | 24.01.2021, 18:00 |
