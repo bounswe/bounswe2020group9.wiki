@@ -65,7 +65,7 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [iOS Meeting #5 - 21.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%235---21.12.2020)
 - [iOS Meeting #6 - 22.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%236---22.12.2020)
 - [iOS Meeting #7 - 11.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%237---11.01.2021)
-- [iOS Meeting #8 - 18.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%238---17.01.2021)
+- [iOS Meeting #8 - 17.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/iOS-Meeting-%238---17.01.2021)
 
 ## CMPE352 Meeting Notes	
 - [Meeting #1 - 14.02.2020](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%231---14.02.2020)
