@@ -789,15 +789,26 @@ GET {{url}}/api/location/byuser/
 HEADER "Authorization":"Token ..."
 ```
 ```
-{
-        "id": 9,
+[
+    {
+        "id": 1,
         "address_name": "address_name",
-        "address": "address",
+        "address": "address_1",
         "postal_code": 12345,
         "longitude": 0.0,
         "latitude": 0.0,
-        "user": 1
+        "user": 3
+    },
+    {
+        "id": 2,
+        "address_name": "address_name",
+        "address": "address_2",
+        "postal_code": 12345,
+        "longitude": 0.0,
+        "latitude": 0.0,
+        "user": 3
     }
+]
 ```
 ### /api/location/byuser/ [POST]
 * longitude and latitude fields can be used for google maps
