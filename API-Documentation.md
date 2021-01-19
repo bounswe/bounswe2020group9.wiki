@@ -1136,5 +1136,3 @@ HEADER "Authorization":"Token ..."
 POST {{url}}/api/message/notifications/
 HEADER "Authorization":"Token ..."
 ```
-
-```
