@@ -443,6 +443,114 @@ BODY :
 }
 ```
 
+###  /api/product/payment/ [GET, POST, PUT, DELETE]
+**GET**:
+
+List of credit cards saved
+
+```
+GET {{url}}/api/product/payment/ [GET]
+```
+```
+BODY:
+{
+   "owner" : <user_id>(int)
+}
+```
+```
+[
+  {
+         "id": 1,
+        "owner_id": 1,
+        "card_name": "name",(unique)
+        "card_id": "1234567812345678",
+        "date_month": "12",
+        "date_year": "23",
+        "cvv": "123"
+  },
+  {
+        "id": 2,
+        "owner_id": 1,
+        "card_name": "name2",
+        "card_id": "1234567812345678",
+        "date_month": "12",
+        "date_year": "23",
+        "cvv": "123"
+  }
+]
+```
+
+**POST**
+```
+POST {{url}}/api/product/payment/ [POST]
+```
+```
+BODY:
+{
+    "owner" : 1,
+    "card_name" : "name3",
+    "card_id" : "1234567812345678",
+    "date_month" : "12",
+    "date_year" : "27",
+    "cvv" : "123"
+}
+```
+Response status HTTP_200_OK
+```
+{
+    "owner" : 1,
+    "card_name" : "name3",
+    "card_id" : "1234567812345678",
+    "date_month" : "12",
+    "date_year" : "27",
+    "cvv" : "123"
+}
+```
+**PUT**
+```
+PUT {{url}}/api/product/payment/ [PUT]
+```
+```
+BODY:
+{
+    "owner" : 1,
+    "card_name" : "name3",
+    "card_id" : "1234567812345678",
+    "date_month" : "12",
+    "date_year" : "23",
+    "cvv" : "123"
+}
+```
+Response status HTTP_200_OK
+```
+{
+    "owner" : 1,
+    "card_name" : "name3",
+    "card_id" : "1234567812345678",
+    "date_month" : "11",
+    "date_year" : "27",
+    "cvv" : "143"
+}
+```
+**DELETE**:
+
+deletes the card
+```
+DELETE {{url}}/api/product/payment/ [DELETE]
+```
+```
+BODY:
+{
+   "owner" : <user_id>(int),
+   "card_name" : "name3"
+}
+```
+Response status : 
+```
+{
+"message": "An mail has been sent to your email, please check it"
+}
+```
 
 
 ## Product List Calls
