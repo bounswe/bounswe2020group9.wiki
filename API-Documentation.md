@@ -989,7 +989,7 @@ HEADER "Authorization":"Token ..."
 * "new_messages" means number of unvisited conversations
 * each conversation block includes information of the last message of the conversation
 ```
-GET {{url}}/api/message/conversation/
+GET {{url}}/api/message/conversations/
 HEADER "Authorization":"Token ..."
 ```
 ```
@@ -1105,4 +1105,36 @@ BODY:
         "customer": 28,
         "product": 9
 }
+```
+## Notification Calls
+### /api/message/notifications/ [GET]
+* list of all the notifications of  the user
+* "new_notifications" means number of unvisited notifications
+```
+GET {{url}}/api/message/notifications/
+HEADER "Authorization":"Token ..."
+```
+```
+{
+    "new_notifications": 0,
+    "notifications": [
+        {
+            "id": 1,
+            "body": "Orders is delivered to cargo",
+            "timestamp": "2021-01-19T04:20:36Z",
+            "type": "Order-Status",
+            "is_visited": true,
+            "user": 2
+        }
+    ]
+}
+```
+### /api/message/notifications/ [POST]
+* make all notifications of the user visited
+* returns 202
+```
+POST {{url}}/api/message/notifications/
+HEADER "Authorization":"Token ..."
+```
+
 ```
