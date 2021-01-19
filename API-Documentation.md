@@ -983,3 +983,126 @@ BODY:
 DELETE {{url}}/api/product/comment/update/<id>/ 
 HEADER "Authorization":"Token ..."
 ```
+## Messaging Calls
+### /api/message/conversations/ [GET]
+* list of all the conversations of  the user
+* "new_messages" means number of unvisited conversations
+* each conversation block includes information of the last message of the conversation
+```
+GET {{url}}/api/message/conversation/
+HEADER "Authorization":"Token ..."
+```
+```
+{
+    "new_messages": 0,
+    "conversations": [
+        {
+            "id": 3,
+            "last_message_body": "Hello user1",
+            "last_message_timestamp": "2021-01-18T13:51:51.522905Z",
+            "user_id": 3,
+            "email": "",
+            "first_name": "",
+            "last_name": "",
+            "date_joined": "2021-01-18T04:17:40Z",
+            "last_login": "2021-01-18T04:17:49Z",
+            "user_type": 1,
+            "bazaar_point": 0,
+            "company": "",
+            "is_visited": true
+        },
+        {
+            "id": 4,
+            "last_message_body": "Hello vendor1",
+            "last_message_timestamp": "2021-01-18T13:53:32.812412Z",
+            "user_id": 4,
+            "email": "",
+            "first_name": "",
+            "last_name": "",
+            "date_joined": "2021-01-18T04:18:12Z",
+            "last_login": null,
+            "user_type": 2,
+            "bazaar_point": 0,
+            "company": "",
+            "is_visited": true
+        }
+    ]
+}
+```
+### /api/message/\<id\>/ [GET]
+* list of all messages between two users
+* "body" means message body
+* each message block includes information of the user who send it
+* each conversation has 2 users. Therefore the user send this request might be user1 or user2. 
+* "is_user1" is True when the sender of that message is user1
+* "am_I_user1" is True when the user who send the request is user1 in the conversation.
+
+```
+GET {{url}}/api/message/<id>/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 2,
+        "timestamp": "2021-01-18T13:47:31.091976Z",
+        "body": "I am user2",
+        "is_user1": true,
+        "is_visited_by_user1": true,
+        "is_visited_by_user2": false,
+        "conversation": 3,
+        "am_I_user1": true,
+        "email": "myuser1",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2021-01-18T01:23:14Z",
+        "last_login": "2021-01-18T01:23:22Z",
+        "user_type": 1,
+        "bazaar_point": 0,
+        "company": "",
+        "user_id": 2
+    },
+    {
+        "id": 3,
+        "timestamp": "2021-01-18T13:51:51.522905Z",
+        "body": "Hello user1",
+        "is_user1": false,
+        "is_visited_by_user1": true,
+        "is_visited_by_user2": true,
+        "conversation": 3,
+        "am_I_user1": true,
+        "email": "myuser2",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2021-01-18T04:17:40Z",
+        "last_login": "2021-01-18T04:17:49Z",
+        "user_type": 1,
+        "bazaar_point": 0,
+        "company": "",
+        "user_id": 3
+    }
+]
+```
+### /api/message/ [POST]
+* Send message to a user
+* Returns 201
+```
+POST {{url}}/api/message/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "receiver_username": "myvendor1",
+    "body": "Hello vendor1"
+}
+```
+```
+{
+        "id": 4,
+        "timestamp": "2020-12-07T06:34:28.693269Z",
+        "body": "my comment 4",
+        "rating": 3,
+        "is_anonymous": false,
+        "customer": 28,
+        "product": 9
+}
+```
