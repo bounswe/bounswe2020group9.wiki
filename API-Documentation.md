@@ -462,7 +462,8 @@ BODY:
   {
          "id": 1,
         "owner_id": 1,
-        "card_name": "name",(unique)
+        "name_on_card" : "name surname",
+        "card_name": "name",
         "card_id": "1234567812345678",
         "date_month": "12",
         "date_year": "23",
@@ -471,6 +472,7 @@ BODY:
   {
         "id": 2,
         "owner_id": 1,
+        "name_on_card" : "name surname",
         "card_name": "name2",
         "card_id": "1234567812345678",
         "date_month": "12",
@@ -488,6 +490,7 @@ POST {{url}}/api/product/payment/ [POST]
 BODY:
 {
     "owner" : 1,
+    "name_on_card" : "name surname",
     "card_name" : "name3",
     "card_id" : "1234567812345678",
     "date_month" : "12",
@@ -499,6 +502,7 @@ Response status HTTP_200_OK
 ```
 {
     "owner" : 1,
+    "name_on_card" : "name surname",
     "card_name" : "name3",
     "card_id" : "1234567812345678",
     "date_month" : "12",
@@ -514,6 +518,7 @@ PUT {{url}}/api/product/payment/ [PUT]
 BODY:
 {
     "owner" : 1,
+    "name_on_card" : "name surname",
     "card_name" : "name3",
     "card_id" : "1234567812345678",
     "date_month" : "12",
@@ -525,6 +530,7 @@ Response status HTTP_200_OK
 ```
 {
     "owner" : 1,
+    "name_on_card" : "name surname",
     "card_name" : "name3",
     "card_id" : "1234567812345678",
     "date_month" : "11",
