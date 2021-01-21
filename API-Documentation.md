@@ -1208,6 +1208,70 @@ HEADER "Authorization":"Token ..."
     }
 ]
 ```
+### /api/message/all/ [GET]
+* list of all the conversations of  the user with all the message is inluded in conversation
+* "new_messages" means number of unvisited conversations
+* each conversation block includes information of the last message of the conversation
+* each conversation has 2 users. Therefore the user send this request might be user1 or user2. 
+* "is_user1" is True when the sender of that message is user1
+* "am_I_user1" is True when the user who send the request is user1 in the conversation.
+* "is_visited" property will be True if the user sends a request to the previous API. 
+```
+GET {{url}}/api/message/conversations/
+HEADER "Authorization":"Token ..."
+```
+```
+{
+    "new_messages": 1,
+    "conversations": [
+        {
+            "id": 5,
+            "last_message_body": "Are you there?",
+            "last_message_timestamp": "2021-01-20T08:06:43.295024Z",
+            "am_I_user1": false,
+            "user_id": 2,
+            "email": "myuser1@a.com",
+            "first_name": "",
+            "last_name": "",
+            "date_joined": "2021-01-18T01:23:14Z",
+            "last_login": "2021-01-18T01:23:22Z",
+            "user_type": 1,
+            "bazaar_point": 0,
+            "company": "",
+            "is_visited": false,
+            "messages": [
+                {
+                    "id": 11,
+                    "timestamp": "2021-01-20T08:06:43.295024Z",
+                    "body": "Are you there?",
+                    "is_user1": true,
+                    "is_visited_by_user1": true,
+                    "is_visited_by_user2": false,
+                    "conversation": 5
+                },
+                {
+                    "id": 9,
+                    "timestamp": "2021-01-20T08:05:40.730297Z",
+                    "body": "How are you?",
+                    "is_user1": true,
+                    "is_visited_by_user1": true,
+                    "is_visited_by_user2": false,
+                    "conversation": 5
+                },
+                {
+                    "id": 8,
+                    "timestamp": "2021-01-20T08:04:50.057176Z",
+                    "body": "Hello user2",
+                    "is_user1": true,
+                    "is_visited_by_user1": true,
+                    "is_visited_by_user2": false,
+                    "conversation": 5
+                }
+            ]
+        }
+    ]
+}
+```
 ### /api/message/ [POST]
 * Send message to a user
 * Returns 201
