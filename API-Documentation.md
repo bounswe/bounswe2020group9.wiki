@@ -1217,7 +1217,7 @@ HEADER "Authorization":"Token ..."
 * "am_I_user1" is True when the user who send the request is user1 in the conversation.
 * "is_visited" property will be True if the user sends a request to the previous API. 
 ```
-GET {{url}}/api/message/conversations/
+GET {{url}}/api/message/all/
 HEADER "Authorization":"Token ..."
 ```
 ```
