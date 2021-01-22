@@ -452,10 +452,7 @@ List of credit cards saved
 GET {{url}}/api/product/payment/ [GET]
 ```
 ```
-BODY:
-{
-   "owner" : <user_id>(int)
-}
+HEADER "Authorization":"Token ..."
 ```
 ```
 [
@@ -548,7 +545,7 @@ DELETE {{url}}/api/product/payment/ [DELETE]
 BODY:
 {
    "owner" : <user_id>(int),
-   "card_name" : "name3"
+   "id" : <id<(int)
 }
 ```
 Response status : 
@@ -558,7 +555,158 @@ Response status :
 }
 ```
 
-
+### /api/product/order/ [GET, POST, PUT]
+**GET:**
+```
+HEADER "Authorization":"Token ..."
+```
+Response:
+```
+[
+    {
+        "id": 8,
+        "customer_id": 6,
+        "timestamp": "2021-01-21T00:23:16.639825Z",
+        "deliveries": [
+            {
+                "id": 15,
+                "product_id": 3,
+                "timestamp": "2021-01-21T00:23:16.654786Z",
+                "delivery_time": "2021-01-21T00:23:16.654786Z",
+                "current_status": 1,
+                "order_id": 8,
+                "customer_id": 6,
+                "amount": 2,
+                "vendor": 2
+            },
+            {
+                "id": 16,
+                "product_id": 8,
+                "timestamp": "2021-01-21T00:23:16.667750Z",
+                "delivery_time": "2021-01-21T00:23:16.667750Z",
+                "current_status": 1,
+                "order_id": 8,
+                "customer_id": 6,
+                "amount": 2,
+                "vendor": 2
+            }
+        ]
+    },
+    {
+    ...
+    }
+]
+```
+**POST:**
+```
+HEADER "Authorization":"Token ..."
+```
+BODY:
+```
+{
+    "user_id" : 6,
+    "deliveries" : [
+        {
+           "product" : 3,
+           "amount" : 2 
+        },
+        {
+            "product" : 8,
+            "amount" : 2
+        }
+    ]
+}
+```
+Response:
+```
+[
+    {
+        "product": 3,
+        "amount": 2,
+        "timestamp": "2021-01-22T17:08:35.573845Z",
+        "customer": 6,
+        "order": 12,
+        "delivery_time": "Not Yet Decided"
+    },
+    {
+        "product": 8,
+        "amount": 2,
+        "timestamp": "2021-01-22T17:08:35.592795Z",
+        "customer": 6,
+        "order": 12,
+        "delivery_time": "Not Yet Decided"
+    }
+]
+```
+**PUT:**
+```
+HEADER "Authorization":"Token ..."
+```
+BODY:
+```
+{
+    "delivery_id" : 7,
+    "status" : 4  (Customers can only cancel the delivery)
+}
+```
+Response:
+```
+{
+    "message": "Updated Successfully"
+}
+```
+### /api/product/vendor_order/ [GET, PUT]
+**GET:**
+```
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 5,
+        "product_id": 3,
+        "timestamp": "2021-01-21T00:21:13.301062Z",
+        "delivery_time": "2021-01-21T00:21:13.301062Z",
+        "current_status": 1,
+        "order_id": 3,
+        "customer_id": 6,
+        "amount": 2
+    },
+    {
+        "id": 9,
+        "product_id": 3,
+        "timestamp": "2021-01-21T00:21:42.632969Z",
+        "delivery_time": "2021-01-21T00:21:42.632969Z",
+        "current_status": 1,
+        "order_id": 5,
+        "customer_id": 6,
+        "amount": 2
+    }
+]
+```
+**PUT:**
+```
+HEADER "Authorization":"Token ..."
+```
+BODY:
+Status and delivery_time keys are optional. No need to give them both
+```
+{
+    "delivery_id" : 3,
+    "status" : 3,          (Vendors can change status to all status but cancelling)
+    "delivery_time" : {    (This can be set as Estimated delivery time or it can be set when it is delivered)
+        "year" : 2020,
+        "month" : 8,
+        "day" : 18
+    }
+}
+```
+Response:
+```
+{
+    "message": "Updated Successfully"
+}
+```
 ## Product List Calls
 ### /api/user/<user_id>/lists/ [GET, POST]
 **GET:**
