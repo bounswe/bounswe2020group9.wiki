@@ -1047,6 +1047,38 @@ BODY:
 Note that object with `product = 5` is deleted
 
 ## Location Calls
+### /api/location/vendor/\<id\>/ [GET]
+* gets locations of the vendor
+* this will not work for other user types
+```
+GET {{url}}/api/location/vendor/<id>/ 
+```
+```
+[
+    {
+        "id": 1,
+        "address_name": "address_name",
+        "address": "address_1",
+        "country" : "country1",
+        "city" : "city1",
+        "postal_code": 12345,
+        "longitude": 0.0,
+        "latitude": 0.0,
+        "user": 3
+    },
+    {
+        "id": 2,
+        "address_name": "address_name",
+        "address": "address_2",
+        "country" : "country2",
+        "city" : "city2",
+        "postal_code": 12345,
+        "longitude": 0.0,
+        "latitude": 0.0,
+        "user": 3
+    }
+]
+```
 ### /api/location/byuser/ [GET]
 ```
 GET {{url}}/api/location/byuser/ 
