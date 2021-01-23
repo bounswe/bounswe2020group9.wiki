@@ -181,6 +181,8 @@ BODY:
     "user_type": 2,
     "address_name" : "address_name",
     "address" : "address",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code" : postal_code(integer),
     "longitude" : logitude(Float),
     "latitude" : latitude(Float),
@@ -1056,6 +1058,8 @@ HEADER "Authorization":"Token ..."
         "id": 1,
         "address_name": "address_name",
         "address": "address_1",
+        "country" : "country1",
+        "city" : "city1",
         "postal_code": 12345,
         "longitude": 0.0,
         "latitude": 0.0,
@@ -1065,6 +1069,8 @@ HEADER "Authorization":"Token ..."
         "id": 2,
         "address_name": "address_name",
         "address": "address_2",
+        "country" : "country2",
+        "city" : "city2",
         "postal_code": 12345,
         "longitude": 0.0,
         "latitude": 0.0,
@@ -1081,6 +1087,8 @@ BODY:
 {
     "address_name": "address_new name",
     "address": "address_user2",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code": 12345,
     "user": 2
 }
@@ -1090,6 +1098,8 @@ BODY:
     "id": 11,
     "address_name": "address_new name",
     "address": "address_user2",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code": 12345,
     "longitude": 0.0,
     "latitude": 0.0,
@@ -1105,6 +1115,8 @@ BODY:
 {
     "address_name": "address_name",
     "address": "address_2",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code": 12345,
     "user": "2"
 }
@@ -1114,6 +1126,8 @@ BODY:
     "id": 11,
     "address_name": "address_name",
     "address": "address_2",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code": 12345,
     "longitude": 0.0,
     "latitude": 0.0,
@@ -1132,6 +1146,8 @@ HEADER "Authorization":"Token ..."
     "id": 11,
     "address_name": "address_name",
     "address": "address_2",
+    "country" : "country1",
+    "city" : "city1",
     "postal_code": 12345,
     "longitude": 0.0,
     "latitude": 0.0,
