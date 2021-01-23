@@ -55,7 +55,7 @@
 - [Frontend Meeting #3 - 04.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-3)
 - [Frontend Meeting #6 - 22.12.2020](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-6)
 - [Frontend Meeting #7 - 12.1.2021](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-%237)
-- [Frontend Meeting #8 - 23.1.20201](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-%238)
+- [Frontend Meeting #8 - 23.1.2021](https://github.com/bounswe/bounswe2020group9/wiki/Frontend-Meeting-%238)
 
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> IOS Meeting Notes
