@@ -35,11 +35,12 @@
 |  3	|  Complete order mechanism |  Fırat Bulut ||
 |  4	|  Implement my addresses and my credit cards pages |  Mehmet Can Ünal ||
 |  5	|  Implement my cart design |  Hasan Demirkıran ||
-|  6	|  My orders page for vendor and customer |  Fırat Bulut ||
-|  7	|  Implement my orders page for customer and vendor |  Hasan Demirkıran ||
-|  8	|  Sort & filter mechanism for search and category pages |  Ahmet Bilal Uçar ||
-|  9	|  Recommendation |  Mehmet Can Ünal ||
-|  10	|  Vendor profile page |  Ömer Cihan Benzer ||
-|  11	|  Change logo in browser tab |  Everyone ||
+|  6	|  Implement my comments design |  Hasan Demirkıran ||
+|  7	|  My orders page for vendor and customer |  Fırat Bulut ||
+|  8	|  Implement comment/review structure |  Hasan Demirkıran ||
+|  9	|  Sort & filter mechanism for search and category pages |  Ahmet Bilal Uçar ||
+|  10	|  Recommendation |  Mehmet Can Ünal ||
+|  11	|  Vendor profile page |  Ömer Cihan Benzer ||
+|  12	|  Change logo in browser tab |  Everyone ||
 
 
