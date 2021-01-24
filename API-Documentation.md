@@ -581,7 +581,7 @@ Response:
                 "amount": 2,
                 "location_id_id": 2,
                 "vendor": 2,
-                "delivery_adress": {
+                "delivery_address": {
                     "id": 2,
                     "address_name": "deneme",
                     "address": "abc",
@@ -608,6 +608,7 @@ BODY:
 ```
 {
     "user_id" : 6,
+    "location" : 3,
     "deliveries" : [
         {
            "product" : 3,
