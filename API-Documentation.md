@@ -566,31 +566,32 @@ Response:
 ```
 [
     {
-        "id": 8,
-        "customer_id": 6,
-        "timestamp": "2021-01-21T00:23:16.639825Z",
+        "id": 1,
+        "customer_id": 3,
+        "timestamp": "2021-01-24T00:06:40.626017Z",
         "deliveries": [
             {
-                "id": 15,
-                "product_id": 3,
-                "timestamp": "2021-01-21T00:23:16.654786Z",
-                "delivery_time": "2021-01-21T00:23:16.654786Z",
+                "id": 1,
+                "product_id": 2,
+                "timestamp": "2021-01-24T00:06:40.642974Z",
+                "delivery_time": "2021-01-24T00:06:40.642974Z",
                 "current_status": 1,
-                "order_id": 8,
-                "customer_id": 6,
+                "order_id": 1,
+                "customer_id": 3,
                 "amount": 2,
-                "vendor": 2
-            },
-            {
-                "id": 16,
-                "product_id": 8,
-                "timestamp": "2021-01-21T00:23:16.667750Z",
-                "delivery_time": "2021-01-21T00:23:16.667750Z",
-                "current_status": 1,
-                "order_id": 8,
-                "customer_id": 6,
-                "amount": 2,
-                "vendor": 2
+                "location_id_id": 2,
+                "vendor": 2,
+                "delivery_adress": {
+                    "id": 2,
+                    "address_name": "deneme",
+                    "address": "abc",
+                    "postal_code": 123,
+                    "country": "abc",
+                    "city": "abc",
+                    "longitude": 0.0,
+                    "latitude": 0.0,
+                    "user_id": 3
+                }
             }
         ]
     },
@@ -623,12 +624,13 @@ Response:
 ```
 [
     {
-        "product": 3,
+        "product": 2,
         "amount": 2,
-        "timestamp": "2021-01-22T17:08:35.573845Z",
-        "customer": 6,
-        "order": 12,
-        "delivery_time": "Not Yet Decided"
+        "timestamp": "2021-01-24T00:06:40.634956Z",
+        "customer": 3,
+        "order": 1,
+        "delivery_time": "Not Yet Decided",
+        "location_id": 2
     },
     {
         "product": 8,
@@ -636,7 +638,8 @@ Response:
         "timestamp": "2021-01-22T17:08:35.592795Z",
         "customer": 6,
         "order": 12,
-        "delivery_time": "Not Yet Decided"
+        "delivery_time": "Not Yet Decided",
+        "location_id": 2
     }
 ]
 ```
@@ -672,17 +675,21 @@ HEADER "Authorization":"Token ..."
         "current_status": 1,
         "order_id": 3,
         "customer_id": 6,
-        "amount": 2
+        "amount": 2,
+        "delivery_address": {
+                    "id": 2,
+                    "address_name": "deneme",
+                    "address": "abc",
+                    "postal_code": 123,
+                    "country": "abc",
+                    "city": "abc",
+                    "longitude": 0.0,
+                    "latitude": 0.0,
+                    "user_id": 3
+         }
     },
     {
-        "id": 9,
-        "product_id": 3,
-        "timestamp": "2021-01-21T00:21:42.632969Z",
-        "delivery_time": "2021-01-21T00:21:42.632969Z",
-        "current_status": 1,
-        "order_id": 5,
-        "customer_id": 6,
-        "amount": 2
+     ...
     }
 ]
 ```
