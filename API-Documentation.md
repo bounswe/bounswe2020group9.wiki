@@ -1252,6 +1252,25 @@ HEADER "Authorization":"Token ..."
     }
 ]
 ```
+### /api/product/comment/user/all/ [GET]
+* list of all comments of a user
+```
+GET {{url}}/api/product/comment/user/all/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 1,
+        "timestamp": "2021-01-19T11:48:20.537485Z",
+        "body": "my comment updated",
+        "rating": 2,
+        "is_anonymous": true,
+        "customer": null,
+        "product": 1
+    }
+]
+```
 ### /api/product/comment/ [POST]
 * You should check whether user has a comment on that product.
 * If user has a comment on that product, use put request to update it.
