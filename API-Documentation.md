@@ -1252,11 +1252,12 @@ HEADER "Authorization":"Token ..."
     }
 ]
 ```
-### /api/product/comment/user/all/ [GET]
+### /api/product/comment/user/\<id\>/all/ [GET]
 * list of all comments of a user
+* if a comment is anonymous, it will not be in the response. 
+* id in the path is user id.
 ```
-GET {{url}}/api/product/comment/user/all/
-HEADER "Authorization":"Token ..."
+GET {{url}}/api/product/comment/user/<id>/all/
 ```
 ```
 [
@@ -1265,7 +1266,7 @@ HEADER "Authorization":"Token ..."
         "timestamp": "2021-01-19T11:48:20.537485Z",
         "body": "my comment updated",
         "rating": 2,
-        "is_anonymous": true,
+        "is_anonymous": false,
         "customer": null,
         "product": 1
     }
