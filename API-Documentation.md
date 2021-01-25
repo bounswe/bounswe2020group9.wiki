@@ -1532,13 +1532,13 @@ HEADER "Authorization":"Token ..."
     "new_notifications": 0,
     "notifications": [
         {
-            "id": 1,
-            "body": "Orders is delivered to cargo",
-            "timestamp": "2021-01-19T04:20:36Z",
-            "type": "Order-Status",
+            "id": 5,
+            "body": "Your delivery with id 6 is now Preparing",
+            "timestamp": "2021-01-25T16:01:02.786339Z",
+            "type": "",
             "is_visited": true,
-            "delivery_id": 6,
-            "user": 2
+            "user": 3,
+            "delivery_id": 6
         }
     ]
 }
