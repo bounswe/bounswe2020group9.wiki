@@ -1538,7 +1538,20 @@ HEADER "Authorization":"Token ..."
             "type": "",
             "is_visited": true,
             "user": 3,
-            "delivery_id": 6
+            "delivery_id": 6,
+            "delivery": [
+                {
+                    "id": 6,
+                    "product_id": 1,
+                    "timestamp": "2021-01-25T15:55:22.171269Z",
+                    "delivery_time": "2021-02-01T15:55:22.165278Z",
+                    "current_status": 1,
+                    "order_id": 6,
+                    "customer_id": 3,
+                    "amount": 1,
+                    "location_id": 1
+                }
+            ]
         }
     ]
 }
