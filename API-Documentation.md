@@ -1537,6 +1537,7 @@ HEADER "Authorization":"Token ..."
             "timestamp": "2021-01-19T04:20:36Z",
             "type": "Order-Status",
             "is_visited": true,
+            "delivery_id": 6,
             "user": 2
         }
     ]
