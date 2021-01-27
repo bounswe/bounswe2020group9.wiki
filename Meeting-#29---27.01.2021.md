@@ -1,0 +1,36 @@
+###  Information 
+***
+**Date**: 27.01.2021
+<br>**Time**: 21.45
+<br>**Location**: Discord
+<br>**Duration**: 90 minutes
+###  Attendees
+***
+* [x] Ömer Cihan Benzer
+* [x] Fırat Bulut
+* [X] Hasan Demirkıran
+* [ ] Muhsin Etki
+* [x] Beste Göger
+* [x] Mehmet Berk Kemaloğlu
+* [ ] Halil İbrahim Orhan
+* [x] Ahmet Bilal Uçan
+* [x] Şadi Uysal
+* [x] Emine Alcan Ünsal
+* [ ] Gökhan Tekel
+* [x] Mehmet Can Ünal
+
+###  Agenda
+***
+1. Final changes for backend, frontend and mobile
+
+###  Discussions
+***
+| Item  | Notes  |
+|-|-|
+| **1- Final Deliverables**  | Sharing the deliverables among team members |
+
+###  Actions
+***
+|  #	|  Action	|  Assignee 	|  Deadline	|
+|:-:	|:-:	|:-:	|---	|
+|  1	|  Meeting Notes	| Ömer| |
