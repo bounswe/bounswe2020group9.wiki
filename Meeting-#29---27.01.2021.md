@@ -34,4 +34,4 @@
 |  #	|  Action	|  Assignee 	|  Deadline	|
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer| |
-|  2	|  Recommendation system enhancements for iOS, assessment of presentation, user manual for searching and vendors	| Alcan Ünsal| |
+|  2	|  Recommendation system enhancements for iOS, assessment of presentation, user manual for searching and vendors	| Alcan Ünsal|31.01.2021 |
