@@ -1626,3 +1626,93 @@ BODY:
     "message": "Report is deleted."
 }
 ```
+### /api/message/admin/comment/ [GET]
+* list of all of the comments in the system
+* only admin tokens can reach this response
+```
+GET {{url}}/api/message/admin/comment/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 6,
+        "timestamp": "2021-01-30T17:23:52.317154Z",
+        "body": "my comment",
+        "rating": 5,
+        "is_anonymous": false,
+        "customer": 3,
+        "product": 1
+    }
+]
+```
+### /api/message/admin/comment/ [DELETE]
+* only admin tokens can use this endpoint
+```
+DELETE {{url}}/api/message/admin/report/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "comment_id": 5
+}
+```
+```
+{
+    "message": "Comment is deleted."
+}
+```
+### /api/message/admin/ban/ [GET]
+* list of all of the users with "is_banned" field.
+* only admin tokens can use this endpoint
+```
+GET {{url}}/api/message/admin/ban/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 1,
+        "email": "admin@admin.com",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2021-01-18T01:22:04Z",
+        "last_login": "2021-01-18T01:22:40Z",
+        "user_type": 3,
+        "bazaar_point": 0,
+        "company": "",
+        "is_banned": true
+    },
+    {
+        "id": 3,
+        "email": "myuser2@a.com",
+        "first_name": "",
+        "last_name": "",
+        "date_joined": "2021-01-18T04:17:40Z",
+        "last_login": "2021-01-18T04:17:49Z",
+        "user_type": 1,
+        "bazaar_point": 0,
+        "company": "",
+        "is_banned": false
+    }
+]
+```
+### /api/message/admin/ban/ [POST]
+* only admin tokens can use this endpoint
+* it toggles the "is_banned" field of the user
+```
+POST {{url}}/api/message/admin/ban/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "user_id": 1
+}
+```
+```
+{
+    "message": "User is banned."
+}
+or
+{
+    "message": "Ban of the user is removed."
+}
+```
