@@ -1563,3 +1563,66 @@ HEADER "Authorization":"Token ..."
 POST {{url}}/api/message/notifications/
 HEADER "Authorization":"Token ..."
 ```
+## Admin Calls
+### /api/message/admin/report/ [GET]
+* list of all of the reports in the system
+* only admin tokens can reach this response
+```
+GET {{url}}/api/message/admin/report/
+HEADER "Authorization":"Token ..."
+```
+```
+[
+    {
+        "id": 5,
+        "report_type": 1,
+        "timestamp": "2021-01-30T17:21:42.337013Z",
+        "user": 5,
+        "reported_user": 1,
+        "comment": null
+    },
+    {
+        "id": 6,
+        "report_type": 2,
+        "timestamp": "2021-01-30T17:24:03.926777Z",
+        "user": 5,
+        "reported_user": null,
+        "comment": 6
+    }
+]
+```
+### /api/message/admin/report/ [POST]
+* report_type = 1 means reporting user.
+* report_type = 2 means reporting comment
+* reported_id is evaluated according to report_type. It is the id of what you reported.
+```
+POST {{url}}/api/message/admin/report/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "report_type": 2,
+    "reported_id": 6
+}
+```
+```
+{
+    "message": "You have already reported this issue."
+}
+```
+### /api/message/admin/report/ [DELETE]
+* report_type = 1 means reporting user.
+* report_type = 2 means reporting comment
+* reported_id is evaluated according to report_type. It is the id of what you reported.
+```
+DELETE {{url}}/api/message/admin/report/
+HEADER "Authorization":"Token ..."
+BODY:
+{
+    "report_id": 7
+}
+```
+```
+{
+    "message": "Report is deleted."
+}
+```
