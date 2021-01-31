@@ -1649,7 +1649,7 @@ HEADER "Authorization":"Token ..."
 ### /api/message/admin/comment/ [DELETE]
 * only admin tokens can use this endpoint
 ```
-DELETE {{url}}/api/message/admin/report/
+DELETE {{url}}/api/message/admin/comment/
 HEADER "Authorization":"Token ..."
 BODY:
 {
