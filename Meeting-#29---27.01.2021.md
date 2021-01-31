@@ -36,3 +36,4 @@
 |:-:	|:-:	|:-:	|---	|
 |  1	|  Meeting Notes	| Ömer| |
 |  2	|  Recommendation system enhancements for iOS, assessment of presentation, user manual for searching and vendors	| Alcan Ünsal| 31.01.2021 |
+|  3	|  Missing reviews functionalities for iOS, status of deliverables for final report, user manual for implemented features| Beste Göger | 31.01.2021 |
