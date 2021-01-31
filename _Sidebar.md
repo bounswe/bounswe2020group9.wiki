@@ -43,7 +43,7 @@
 - [Meeting #27 - 12.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-Notes-%2327---12.01.21)
 - [Meeting #28 - 25.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2328---25.01.2021)
 - [Meeting #29 - 27.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2329---27.01.2021)
-
+- [Meeting #30 - 31.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2330---31.01.2021)
 
 
 ### <img width="36" alt="resim1" src="https://www.shareicon.net/data/32x32/2016/07/01/789459_document_512x512.png"> Backend Meeting Notes
