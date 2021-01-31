@@ -43,7 +43,7 @@ Group plans to communicate through face-to-face or online meetings at designated
 - [Meeting #27 - 12.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-Notes-%2327---12.01.21)
 - [Meeting #28 - 25.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2328---25.01.2021)
 - [Meeting #29 - 27.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2329---27.01.2021)
-
+- [Meeting #30 - 31.01.2021](https://github.com/bounswe/bounswe2020group9/wiki/Meeting-%2330---31.01.2021)
 
 ## CMPE451  Backend Meeting Notes
 - [Backend Meeting #1 - 3.11.2020](https://github.com/bounswe/bounswe2020group9/wiki/Backend-Meeting-1)
