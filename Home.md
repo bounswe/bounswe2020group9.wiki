@@ -4,6 +4,8 @@
 
 Hello and welcome to our GitHub Wiki Page.  
 
+[Deploying Bazaar](https://github.com/bounswe/bounswe2020group9/wiki/Deploying-Bazaar)
+
 [Development Teams](https://github.com/bounswe/bounswe2020group9/wiki/Development-Teams)
 ## Project
 - [Requirements](https://github.com/bounswe/bounswe2020group9/wiki/Requirements)
